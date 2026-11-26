@@ -78,7 +78,7 @@ Data are not stored here. Each notebook downloads its input from GEO, SRA, Zenod
 
 ## Citation
 
-Perik-Zavodskaia O., Perik-Zavodskii R., Alrhmoun S., Vasilev E., Sennikov S. IsoChat enables isoform-resolved analysis of cell–cell communication in single-cell and spatial transcriptomes (submitted).
+Perik-Zavodskaia O., Perik-Zavodskii R., Alrhmoun S., Vasilev E., Sennikov S. IsoChat enables isoform-resolved analysis of cell–cell communication in single-cell and spatial transcriptomes.
 
 ## Licence
 
