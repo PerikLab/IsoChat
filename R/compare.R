@@ -364,7 +364,7 @@ isochat_isoform_pairs <- function(object, cc, db, pathways, layer, group.by = "c
   max(6, 3 + 1.8 * max(nchar(labs)))   # mm; each block's own pretty() range can need a different label width
 }
 
-isochat_isoform_role_heatmap <- function(ip, cell_types = NULL, title = NULL) {
+isochat_isoform_role_heatmap <- function(ip, cell_types = NULL, title = NULL, cell_size = NULL) {
   cell_types <- if (is.null(cell_types)) sort(unique(c(ip$source, ip$target))) else cell_types
   classes <- names(ISOCHAT_CLASS_COLOURS)[names(ISOCHAT_CLASS_COLOURS) %in% c(ip$ligand_class, ip$receptor_class)]
   strengths <- list()
@@ -375,7 +375,8 @@ isochat_isoform_role_heatmap <- function(ip, cell_types = NULL, title = NULL) {
     rel <- m / pmax(apply(m, 1, max), 1e-12); rel[rel == 0] <- NA
     k <- tapply(ip[[cls]], ip[[iso]], `[`, 1)[rownames(m)]
     strengths[[name]] <<- rowSums(m)
-    ComplexHeatmap::Heatmap(rel, name = name, col = circlize::colorRamp2(c(0, 0.5, 1), cols), na_col = "white",
+    size <- if (is.null(cell_size)) list() else list(width = ncol(rel) * cell_size, height = nrow(rel) * cell_size)
+    do.call(ComplexHeatmap::Heatmap, c(list(rel, name = name, col = circlize::colorRamp2(c(0, 0.5, 1), cols), na_col = "white",
       cluster_rows = FALSE, cluster_columns = FALSE, row_names_side = "left", row_names_gp = grid::gpar(fontsize = 7),
       column_names_gp = grid::gpar(fontsize = 8), rect_gp = grid::gpar(col = "white", lwd = 0.5),
       row_title = name, row_title_gp = grid::gpar(fontsize = 9, fontface = "bold"), show_heatmap_legend = FALSE,
@@ -384,7 +385,8 @@ isochat_isoform_role_heatmap <- function(ip, cell_types = NULL, title = NULL) {
                                                       simple_anno_size = grid::unit(3, "mm")),
       right_annotation = ComplexHeatmap::rowAnnotation(strength = ComplexHeatmap::anno_barplot(rowSums(m), border = FALSE,
                            width = grid::unit(1.8, "cm"), gp = grid::gpar(fill = "grey55", col = NA),
-                           axis_param = list(side = "bottom", gp = grid::gpar(fontsize = 6))), show_annotation_name = FALSE))
+                           axis_param = list(side = "bottom", gp = grid::gpar(fontsize = 6))), show_annotation_name = FALSE)),
+      size))
   }
   h_out <- block("ligand_isoform", "source", "ligand_class", "Outgoing", c("#FFFFCC", "#FD8D3C", "#BD0026"))
   h_in  <- block("receptor_isoform", "target", "receptor_class", "Incoming", c("#F7FCF0", "#7BCCC4", "#084081"))
@@ -416,6 +418,44 @@ isochat_draw <- function(ht, title = NULL) {
               merge_legend = TRUE, annotation_legend_list = pk, padding = grid::unit(c(4, 4, 4, 10), "mm"))
   if (!is.null(ht_gap)) args$ht_gap <- ht_gap
   do.call(ComplexHeatmap::draw, args)
+}
+
+#' Size in inches (c(width, height)) of what `draw` draws for x, to fit the figure to a heatmap instead of leaving
+#' white space around it. Works for heatmaps with fixed cell or body sizes: the IsoChat heatmaps (`cell_size`) and
+#' CellChat's netAnalysis_signalingRole_heatmap(); otherwise `fallback`. `draw`: isochat_draw (default) or another
+#' function that draws x and returns the drawn HeatmapList, e.g. function(h) ComplexHeatmap::draw(h); `...` go to it.
+#' In Jupyter: s <- isochat_draw_size(x); options(repr.plot.width = s[1], repr.plot.height = s[2]); isochat_draw(x)
+isochat_draw_size <- function(x, ..., draw = isochat_draw, fallback = c(width = 10, height = 8)) {
+  old <- grDevices::dev.cur()
+  f <- tempfile(fileext = ".pdf")
+  grDevices::pdf(f, width = 50, height = 50)
+  dev <- grDevices::dev.cur()
+  on.exit({ grDevices::dev.off(dev); if (old > 1) grDevices::dev.set(old); unlink(f) }, add = TRUE)
+  d <- draw(x, ...)
+  s <- tryCatch({                                   # ComplexHeatmap's (unexported) width() / height() of a drawn list
+    w <- utils::getFromNamespace("width", "ComplexHeatmap"); h <- utils::getFromNamespace("height", "ComplexHeatmap")
+    c(width = grid::convertWidth(w(d), "inch", valueOnly = TRUE),
+      height = grid::convertHeight(h(d), "inch", valueOnly = TRUE))
+  }, error = function(e) NULL)
+  if (is.null(s) || any(!is.finite(s)) || any(s < 0.5) || any(s > 49)) return(fallback)
+  round(s + 0.1, 2)
+}
+
+#' Save x at the size of its content (isochat_draw_size): PDF, PNG (`res` dpi) or SVG, by the file extension.
+isochat_save <- function(x, file, ..., draw = isochat_draw, res = 300) {
+  s <- isochat_draw_size(x, ..., draw = draw)
+  ext <- tolower(sub(".*\\.", "", basename(file)))
+  if (ext == "png") {
+    grDevices::png(file, width = s[["width"]], height = s[["height"]], units = "in", res = res)
+  } else if (ext == "svg") {
+    grDevices::svg(file, width = s[["width"]], height = s[["height"]])
+  } else {
+    grDevices::pdf(file, width = s[["width"]], height = s[["height"]])
+  }
+  dev <- grDevices::dev.cur()
+  on.exit(grDevices::dev.off(dev), add = TRUE)
+  draw(x, ...)
+  invisible(file)
 }
 
 

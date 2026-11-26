@@ -2,9 +2,7 @@
 
 These notebooks reproduce the figures and numbers of the IsoChat paper. There is one folder per dataset: `pbmc/`, `placenta/` and `brain/`.
 
-Data are not stored in the repository. Each notebook has a **Data** cell near the top that downloads the inputs it needs from Zenodo into the relative paths the notebook reads. Files that are already present are skipped. Open and run each notebook from its own folder, which is the Jupyter default.
-
-> **Zenodo record pending.** Every Data cell contains `ZENODO_RECORD = "TODO"`. Set it to the record number once the record is published. A Data cell stops with a message only if one of its files is missing.
+Data are not stored in the repository or in the IsoChat Zenodo record, which holds the code only. The first notebook of each dataset downloads the data from their original sources (GEO, ENA / SRA, the PBMC authors' Zenodo record); every later notebook reads the outputs of the one before it and stops with a message if they are missing. Files that are already present are never downloaded again. Open and run each notebook from its own folder, which is the Jupyter default.
 
 ## Requirements
 
@@ -20,11 +18,12 @@ Data are not stored in the repository. Each notebook has a **Data** cell near th
 
 ## Notebooks, in run order
 
-Each notebook can also be run on its own. Its Data cell downloads the outputs of the notebooks before it.
+Run the notebooks of a dataset in this order.
 
 ### `pbmc/`: human PBMC, ONT + PIPseq (Doyle et al., two donors)
 
 1. **`Doyle_PBMC_prepare.ipynb`** (Python)
+   - Downloads the authors' Bambu quantification from their Zenodo record (1.1 GB, md5 checked) and the Ensembl 113 annotation.
    - Converts the authors' Bambu quantification (Ensembl 113) into IsoCaller-style isoform matrices with the Ensembl 113 annotation, and detects the release.
    - Writes `ONT/Doyle_PBMC/IsoChat_input/PBMC{1,2}/`: `filtered_isoform_matrix/`, `isoform_annotation.tsv.gz`, `barcode_counts.tsv.gz` and `conversion_report.json`.
 2. **`Scrubblet.ipynb`** (Python)
@@ -48,7 +47,14 @@ Each notebook can also be run on its own. Its Data cell downloads the outputs of
 
 ### `placenta/`: mouse placenta E12.5, scFAST-seq, syngeneic vs semi-allogeneic
 
-1. **`Placenta_IsoChat.ipynb`** (R)
+1. **`Placenta_download.ipynb`** (Python)
+   - Downloads, for E12.5 Syn (GSM9642097 / SRR37910644) and E12.5 Semi-Allo (GSM9642096 / SRR37910645) of GEO GSE326887: the FASTQ files from ENA (md5 checked; about 95 and 60 GB) and the SeekSoul cell × gene matrix from GEO.
+   - Puts the cell annotation of the published analysis next to them (`metadata.csv`, `origin.csv`, `umap.csv`, kept in `annotation/` of this folder).
+   - Writes per condition: `FASTQ/`, `filtered_feature_bc_matrix/` and the three annotation files.
+2. **`IsoCaller-fry.ipynb`** (Python)
+   - Quantifies the isoforms of the SeekSoul cells with IsoCaller-fry (salmon + alevin-fry) against Mouse GRCm39, Ensembl 115, as in the paper. About 2 h per sample.
+   - Writes per condition: `filtered_isoform_matrix/`, `isoform_annotation.tsv.gz`, `isocaller_qc/` and `isocaller_manifest.json`. The FASTQ files can be deleted afterwards.
+3. **`Placenta_IsoChat.ipynb`** (R)
    - Analysis steps:
      - IsoCaller-fry isoform matrices (GRCm39, Ensembl 115) with the cell annotation of the published analysis;
      - overview plots;
@@ -67,6 +73,7 @@ Each notebook can also be run on its own. Its Data cell downloads the outputs of
 ### `brain/`: mouse brain, SiT (Visium + Nanopore; Lebrigand et al., section CBS1)
 
 1. **`SiT_prepare.ipynb`** (Python)
+   - Downloads section CBS1 from GEO GSE153859: the SiT isoform and gene matrices (GSM4656183) and the Space Ranger `spatial/` folder of the Illumina library (GSM4656180); only these files are taken from the samples' supplementary folders.
    - Detects the GENCODE release of the deposited SiT isoform matrix (M24).
    - Converts section CBS1 to Space Ranger layout with isoform features. Housekeeping genes are kept as gene-level rows, and the isoform annotation is stored inside the h5.
    - Gives the H&E images a white background.
@@ -93,56 +100,33 @@ Each notebook can also be run on its own. Its Data cell downloads the outputs of
 
 Figure panels are given as they are labelled in the notebooks.
 
-## Input files (Zenodo record)
+## Downloads
 
-The table lists every file in the record and where its Data cell puts it, relative to the dataset folder.
+| Notebook | What | From |
+|---|---|---|
+| `pbmc/Doyle_PBMC_prepare` | `PBMC_bambu_quant_files.tar.gz` (1.1 GB, md5 `489d10851457a0d0305ba76bc08c0620`) | Zenodo [10.5281/zenodo.17372869](https://doi.org/10.5281/zenodo.17372869) (Doyle et al.) |
+| `pbmc/Doyle_PBMC_prepare` | Ensembl 113 human GTF and protein FASTA | Ensembl FTP (through the IsoChat Python package) |
+| `pbmc/PBMC_Seurat` | `CellChatDB.human.rda` (CellChat 2.2.0) | GitHub, jinworks/CellChat at commit 623f48f |
+| `placenta/Placenta_download` | FASTQ of SRR37910644 and SRR37910645 (about 155 GB) | ENA (mirror of SRA), GEO GSE326887 |
+| `placenta/Placenta_download` | SeekSoul cell × gene matrices of GSM9642097 and GSM9642096 | GEO GSE326887 |
+| `placenta/IsoCaller-fry` | Ensembl 115 mouse GTF, cDNA, ncRNA and protein FASTA | Ensembl FTP |
+| `placenta/Placenta_IsoChat` | `CellChatDB.mouse.rda` (CellChat 2.2.0) | GitHub, jinworks/CellChat at commit 623f48f |
+| `brain/SiT_prepare` | `CBS1_isomatrix.txt`, `CBS1_genematrix.txt`, Visium `spatial/` of CBS1 | GEO GSE153859 (GSM4656183, GSM4656180) |
+| `brain/SiT_prepare` | GENCODE mouse M18–M25 GTFs (release detection) | EBI FTP |
 
-- Sizes are in MB (10⁶ bytes) as uploaded.
-- Each `.tar.gz` holds the content of its destination folder at the top level (`tar -czf <file> -C <folder> .`). An archive with a single top-level folder also works.
-- Total: about 800 MB.
-
-| File | Size (MB) | Destination | Read by | Content |
-|---|---:|---|---|---|
-| `pbmc_Doyle_PBMC1_filtered_isoform_matrix.tar.gz` | 109.3 | `pbmc/ONT/Doyle_PBMC/IsoChat_input/PBMC1/filtered_isoform_matrix/` | `Scrubblet` | isoform × barcode matrix (10x MEX), output of `Doyle_PBMC_prepare` |
-| `pbmc_Doyle_PBMC2_filtered_isoform_matrix.tar.gz` | 115.0 | `pbmc/ONT/Doyle_PBMC/IsoChat_input/PBMC2/filtered_isoform_matrix/` | `Scrubblet` | as above |
-| `pbmc_Doyle_PBMC1_singlets_isoform_matrix.tar.gz` | 88.5 | `pbmc/ONT/Doyle_PBMC/IsoChat_input/PBMC1/singlets_isoform_matrix/` | `PBMC_Seurat` | singlet barcodes only, output of `Scrubblet` |
-| `pbmc_Doyle_PBMC2_singlets_isoform_matrix.tar.gz` | 85.4 | `pbmc/ONT/Doyle_PBMC/IsoChat_input/PBMC2/singlets_isoform_matrix/` | `PBMC_Seurat` | as above |
-| `pbmc_Doyle_PBMC1_isoform_annotation.tsv.gz` | 3.7 | `pbmc/ONT/Doyle_PBMC/IsoChat_input/PBMC1/isoform_annotation.tsv.gz` | `Scrubblet`, `PBMC_Seurat` | Ensembl 113 annotation of the features |
-| `pbmc_Doyle_PBMC2_isoform_annotation.tsv.gz` | 3.5 | `pbmc/ONT/Doyle_PBMC/IsoChat_input/PBMC2/isoform_annotation.tsv.gz` | `Scrubblet`, `PBMC_Seurat` | as above |
-| `CellChatDB.human.rds` | 2.1 | `pbmc/cellchatdb/CellChatDB.human.rds` | `PBMC_Seurat` | CellChatDB, exported unchanged from CellChat 2.2.0 (commit 623f48f) |
-| `placenta_E12.5_Syn_filtered_isoform_matrix.tar.gz` | 251.4 | `placenta/E12.5 Syn/filtered_isoform_matrix/` | `Placenta_IsoChat` | IsoCaller-fry isoform matrix (10x MEX, GRCm39 / Ensembl 115) |
-| `placenta_E12.5_Syn_isoform_annotation.tsv.gz` | 5.0 | `placenta/E12.5 Syn/isoform_annotation.tsv.gz` | `Placenta_IsoChat` | isoform annotation |
-| `placenta_E12.5_Syn_metadata.csv` | 3.3 | `placenta/E12.5 Syn/metadata.csv` | `Placenta_IsoChat` | cell annotation of the published analysis (singlets, QC, `CellType`, `CellTypeDeep`) |
-| `placenta_E12.5_Syn_origin.csv` | 0.8 | `placenta/E12.5 Syn/origin.csv` | `Placenta_IsoChat` | maternal or fetal origin per cell |
-| `placenta_E12.5_Syn_umap.csv` | 0.9 | `placenta/E12.5 Syn/umap.csv` | `Placenta_IsoChat` | UMAP coordinates of the published analysis |
-| `placenta_E12.5_Semi-Allo_filtered_isoform_matrix.tar.gz` | 56.9 | `placenta/E12.5 Semi-Allo/filtered_isoform_matrix/` | `Placenta_IsoChat` | as for Syn |
-| `placenta_E12.5_Semi-Allo_isoform_annotation.tsv.gz` | 5.0 | `placenta/E12.5 Semi-Allo/isoform_annotation.tsv.gz` | `Placenta_IsoChat` | as for Syn |
-| `placenta_E12.5_Semi-Allo_metadata.csv` | 1.9 | `placenta/E12.5 Semi-Allo/metadata.csv` | `Placenta_IsoChat` | as for Syn |
-| `placenta_E12.5_Semi-Allo_origin.csv` | 0.4 | `placenta/E12.5 Semi-Allo/origin.csv` | `Placenta_IsoChat` | as for Syn |
-| `placenta_E12.5_Semi-Allo_umap.csv` | 0.5 | `placenta/E12.5 Semi-Allo/umap.csv` | `Placenta_IsoChat` | as for Syn |
-| `CellChatDB.mouse.rds` | 1.8 | `placenta/cellchatdb/CellChatDB.mouse.rds` | `Placenta_IsoChat` | CellChatDB, exported unchanged from CellChat 2.2.0 (commit 623f48f) |
-| `brain_GSM4656183_CBS1-SiT.tar.gz` | 18.9 (370.8 unpacked) | `brain/GSE153859_RAW/GSM4656183_CBS1-SiT/` | `SiT_prepare` | `CBS1_isomatrix.txt` and `CBS1_genematrix.txt` from GEO GSE153859 (GSM4656183) |
-| `brain_GSM4656180_CBS1-illumina_spatial.tar.gz` | 5.6 | `brain/GSE153859_RAW/GSM4656180_CBS1-illumina/spatial/` | `SiT_prepare` | Space Ranger `spatial/` of the Illumina Visium library (GSM4656180) |
-| `brain_Mouse_Brain.tar.gz` | 22.3 | `brain/Mouse Brain/` | `CoexpressDeconvolve`, `Seurat Spatial` | output of `SiT_prepare` |
-| `brain_slice_Mouse_Brain.tar.gz` | 18.4 | `brain/slice_Mouse Brain/` | `Seurat Spatial` | codeconv export of the paper, output of `CoexpressDeconvolve` |
-
-Not in the record; downloaded from their original sources by the notebooks:
-
-- `PBMC_bambu_quant_files.tar.gz`: 1,142.7 MB, md5 `489d10851457a0d0305ba76bc08c0620`, from Zenodo [10.5281/zenodo.17372869](https://doi.org/10.5281/zenodo.17372869) (Doyle et al.). Read by `Doyle_PBMC_prepare`.
-- Ensembl 113 human GTF and protein FASTA (`Doyle_PBMC_prepare`, through the IsoChat Python package).
-- GENCODE mouse M18–M25 GTFs, from the EBI FTP (`SiT_prepare`).
+The only data kept in this repository are the cell annotation of the published placenta analysis (`placenta/annotation/<condition>/{metadata,origin,umap}.csv.gz`, 2 MB).
 
 ## Original data
 
 | Dataset | Source |
 |---|---|
 | PBMC | Doyle et al., Front. Genet. 2026, [10.3389/fgene.2026.1782221](https://doi.org/10.3389/fgene.2026.1782221). Bambu quantification: Zenodo [10.5281/zenodo.17372869](https://doi.org/10.5281/zenodo.17372869). Reads: SRA SRR37807425 (PRJNA1432415). |
-| Placenta | scFAST-seq reads and SeekSoul output: GEO [GSE326887](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326887). |
+| Placenta | scFAST-seq reads and SeekSoul output: GEO [GSE326887](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326887); E12.5 Syn GSM9642097 (SRR37910644), E12.5 Semi-Allo GSM9642096 (SRR37910645). |
 | Brain | SiT, Lebrigand et al.: GEO [GSE153859](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153859). Section CBS1: GSM4656183 (SiT), GSM4656180 (Illumina Visium). |
 
 ## Notes
 
-- **Hard-coded cluster labels.** The labels in `PBMC_Seurat.ipynb` (`annot`) and `Seurat Spatial.ipynb` (`new_cluster_ids`) belong to the clusterings of the paper. Those clusterings were made from the singlet matrices and the codeconv export in the record.
-  - Re-running Scrublet or codeconv, for example with other package versions, can change the cells or the cluster numbers.
-  - To reproduce the paper, run these two notebooks on the files from the record. Otherwise, check the labels against the marker tables first.
+- **Hard-coded cluster labels.** The labels in `PBMC_Seurat.ipynb` (`annot`) and `Seurat Spatial.ipynb` (`new_cluster_ids`) belong to the clusterings of the paper.
+  - Scrublet and codeconv run with fixed seeds, so the same package versions (the pinned environment of the Zenodo code record) give the same cells and clusters.
+  - With other versions the cluster numbers can change: check the labels against the marker tables first. `Seurat Spatial.ipynb` stops by itself when its clusters no longer match its marker table.
 - **Nothing from the notebooks goes into git.** Downloaded and generated files stay in the dataset folders and are ignored by git (`manuscript/.gitignore`).

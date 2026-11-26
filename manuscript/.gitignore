@@ -5,3 +5,5 @@
 !*.ipynb
 !README.md
 !.gitignore
+# cell annotation of the published placenta analysis (read by Placenta_download.ipynb)
+!placenta/annotation/*/*.csv.gz

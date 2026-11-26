@@ -1,15 +1,22 @@
-# Spatial vignette: human tonsil, Visium HD 3′ + PacBio Kinnex, at cell level
+# Spatial vignette: mouse brain, SiT (Visium + Nanopore), in-silico cells
 
 | Notebook | Kernel | What it does |
 |---|---|---|
-| `1. Prepare data.ipynb` | Python | Downloads the public data and sums the PacBio isoform UMIs over the 2 µm squares of every segmented cell. Writes `tonsil_cells/`: isoforms × cells as 10x HDF5, isoform annotation, cell positions (µm), the 10x short-read matrix of the same cells, and an overview image. Peak memory is about 6–8 GB |
-| `2. IsoChat spatial.ipynb` | R | Loads all cells into BPCells (on disk) and annotates cell types (10x clusters + markers). Runs spatial CellChat and IsoChat sequentially (interaction range 100 µm). Then shows the pathways found, the isoform roles of a pathway in cells and in the tissue, CellChat's own plots on the IsoChat object, and what changes between the two runs |
+| `1. Prepare SiT data.ipynb` | Python | Reads the GENCODE M24 annotation (the release of the deposited IDs, as in the paper). Converts section CBS1 to Space Ranger layout with isoform features (`Mouse Brain/`), and gives the H&E a white background. About 40 s and 2.5 GB RAM |
+| `2. Deconvolve spots into cells.ipynb` | Python | codeconv: splits every 55 µm Visium spot into in-silico cells with isoform counts and positions (`slice_Mouse Brain/`, about 7,300 cells) |
+| `3. IsoChat spatial.ipynb` | R | Clusters and annotates the cells, then runs spatial CellChat and IsoChat on the same cells (interaction range 100 µm). Then shows: the pathways found; which isoforms carry a pathway (TrkB.T1 in astrocytes for NT signalling); CellChat's own plots on the IsoChat object; and what changes between the two runs |
 
-| Data | Source | Licence |
-|---|---|---|
-| Isoform × 2 µm-square UMIs, pigeon isoform classification (GENCODE v39 = Ensembl 105) | PacBio, `downloads.pacbcloud.com/public/dataset/Kinnex-single-cell-RNA/DATA-RevioSPRQ-Kinnex-VisiumHD-humanTonsil` | PacBio public dataset |
-| Cell segmentation (2 µm square → cell), short-read cell × gene matrix, graph-based clusters | 10x Genomics, Visium HD 3′ Human Tonsil (Fresh Frozen), Space Ranger 4.1.0 | CC BY 4.0 |
+| Data | Source |
+|---|---|
+| SiT isoform × spot matrix and gene matrix, section CBS1 (`CBS1_isomatrix.txt`, `CBS1_genematrix.txt`) | GEO GSE153859, GSM4656183 (Lebrigand et al.) |
+| Space Ranger `spatial/` folder of the Illumina Visium library of the same section | GEO GSE153859, GSM4656180 |
+| GENCODE mouse M24 GTF (transcript names, biotypes, incomplete-model flags) | EBI FTP, downloaded by notebook 1 |
 
-`downloads/` (~7 GB) can be deleted after notebook 1. `tonsil_cells/` is the folder deposited on Zenodo. With it, notebook 2 runs without notebook 1.
+Notebook 1 downloads the supplementary files of the two samples from GEO (about 0.5 GB) and keeps the six files that are needed; `LOCAL_RAW` can point to a `GSE153859_RAW/` folder you already have instead. Notebooks 2 and 3 read the outputs of the notebook before them, so run them in order.
 
-Notebook 1 checks that the PacBio reads come from the same section as the 10x segmentation: it computes the Spearman ρ of UMIs per cell between the two, and stops if ρ is low.
+Requirements:
+
+- **Python ≥ 3.10:** numpy, pandas, scipy, h5py and Pillow; `pip install codeconv` for notebook 2.
+- **R ≥ 4.3:** Seurat 5, BPCells, CellChat 2, IsoChat, png, jsonlite and patchwork.
+
+**Why not Visium HD.** The public Visium HD 3′ long-read datasets (PacBio tonsil and mouse brain, ONT mouse brain) were released without the high-resolution H&E image that cell segmentation needs. 10x's segmented tonsil and mouse brain are different sections from those long reads. Segmentation from the long-read transcript density alone does not separate cells from noise at this depth (about 7 UMIs per 2 µm square). With a Visium HD library of your own and its H&E image, see section 12 of notebook 3.

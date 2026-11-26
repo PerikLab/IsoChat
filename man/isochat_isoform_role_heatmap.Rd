@@ -3,12 +3,13 @@
 \alias{isochat_isoform_role_heatmap}
 \title{Isoform-level signalling roles of one pathway}
 \usage{
-isochat_isoform_role_heatmap(ip, cell_types = NULL, title = NULL)
+isochat_isoform_role_heatmap(ip, cell_types = NULL, title = NULL, cell_size = NULL)
 }
 \arguments{
 \item{ip}{Isoform-pair table as returned by \code{\link{isochat_isoform_pairs}}.}
 \item{cell_types}{Cell types (columns) to show; \code{NULL} for all.}
 \item{title}{Plot title.}
+\item{cell_size}{Size of one heatmap cell (a grid unit).}
 }
 \value{
 list(heatmap, legends): draw with \code{\link{isochat_draw}()} (all legends in one block under the

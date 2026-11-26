@@ -61,8 +61,8 @@ cmp <- isochat_compare(classic, iso)       # every edge: probabilities, p-values
 
 ## Tutorials (`vignettes/`)
 
-- `vignettes/scRNA-seq/`: a full scFAST-seq PBMC run, from FASTQ (IsoCaller-fry) through doublet removal, clustering and IsoChat.
-- `vignettes/Spatial/`: human tonsil, Visium HD 3′ with PacBio Kinnex long reads, at the level of segmented cells. It runs spatial CellChat and IsoChat.
+- `vignettes/scRNA-seq/`: a full scFAST-seq PBMC run. It downloads the public demo, then goes from FASTQ (IsoCaller-fry) through doublet removal and clustering to IsoChat.
+- `vignettes/Spatial/`: mouse brain, SiT (Visium + Nanopore). The spots are deconvolved into in-silico cells with codeconv, then spatial CellChat and IsoChat run on them (interaction range 100 µm).
 
 ## Repository
 

@@ -57,7 +57,7 @@ adjust_prob_for_traps <- function(prob, lr, group_sizes, avg_sol, avg_mem, avg_i
     fac$sink_mean[k] <- mean(f_sink); fac$membrane_mean[k] <- mean(f_mem); fac$intracellular_mean[k] <- mean(f_int)
   }
   fac$total_after <- apply(adj, 3, sum)
-  fac$reduction <- 1 - fac$total_after / pmax(fac$total_before, .Machine$double.eps)
+  fac$reduction <- ifelse(fac$total_before > 0, 1 - fac$total_after / fac$total_before, 0)   # no signal before: 0
   list(prob = adj, factors = fac)
 }
 
