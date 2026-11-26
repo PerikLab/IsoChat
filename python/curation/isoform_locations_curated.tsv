@@ -1,0 +1,2 @@
+species	gene	tx_id_base	location	class	pmids	note
+mus_musculus	H2-Bl	ENSMUST00000194244;ENSMUST00000195833	intracellular (ER-retained)	no_signal	12902470	alpha2-less Bl transcripts (H2-Bl-209 = TrEMBL Bl.2, H2-Bl-210 = Bl.2a; the bc2 form of the paper) are retained inside the cell; incomplete alpha1/alpha2 groove -> loss_of_function (spec 2026-11-12). Without this row the Ensembl-reference fallback (C6) would call both competent. Authors to check the retention claim in the full text. Added 2026-11-12 (decision D3, minimal).

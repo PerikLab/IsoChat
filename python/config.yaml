@@ -1,0 +1,138 @@
+# IsoChat tool config — reference pins and competence classes (v2.4, 2026-11-02)
+# Dataset-specific parameters live in the notebook next to each dataset (scRNA-seq/, Visium/).
+
+project:
+  seed: 20261009
+  resources_dir: resources        # relative to this folder: references, prepared transcriptomes, indices (gitignored)
+
+# References with a full transcriptome (salmon index) for quantifying OUR single-cell experiments:
+#   human e113 (GENCODE 47): the release of the Doyle et al. ONT PBMC data (one annotation for both PBMC platforms),
+#     before e115/e116 added ~190k protein-coding + NMD models without TSL;
+#   mouse e115 (GENCODE M38): last release before e116 added ~200k such models.
+# The IsoChat DBs are NOT pinned: every release of db_catalog is downloaded, built and used, and the release of
+# a dataset is detected from its transcript IDs (e.g. SiT mouse brain stays on its own GENCODE M24 = Ensembl 99).
+# quant = quantification reference; test = builder validation / legacy datasets
+references:
+  Human_GRCh38_e113:
+    role: quant                   # scFAST-seq PBMC demo (same release as Doyle et al. ONT)
+    species: homo_sapiens
+    assembly: GRCh38
+    source: ensembl
+    release: 113                  # = GENCODE 47
+    base_url: https://ftp.ensembl.org/pub/release-113
+    prefix: Homo_sapiens.GRCh38
+    gtf: gtf/homo_sapiens/Homo_sapiens.GRCh38.113.gtf.gz
+  Mouse_GRCm39_e115:
+    role: quant                   # scFAST-seq placenta
+    species: mus_musculus
+    assembly: GRCm39
+    source: ensembl
+    release: 115                  # = GENCODE M38
+    base_url: https://ftp.ensembl.org/pub/release-115
+    prefix: Mus_musculus.GRCm39
+    gtf: gtf/mus_musculus/Mus_musculus.GRCm39.115.gtf.gz
+  Mouse_GRCm38_e102:              # T1: legacy mm10 + placenta build-concordance number
+    role: test
+    species: mus_musculus
+    assembly: GRCm38
+    source: ensembl
+    release: 102                  # = GENCODE M25, last for GRCm38
+    base_url: https://ftp.ensembl.org/pub/release-102
+    prefix: Mus_musculus.GRCm38
+    gtf: gtf/mus_musculus/Mus_musculus.GRCm38.102.gtf.gz
+  Human_GRCh38_g44:               # T2: release drift (GENCODE 44 = Ensembl 110)
+    role: test
+    species: homo_sapiens
+    assembly: GRCh38
+    source: gencode
+    release: 44
+    base_url: https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_44
+    gtf: gencode.v44.annotation.gtf.gz
+    transcripts: gencode.v44.transcripts.fa.gz
+    pep: gencode.v44.pc_translations.fa.gz
+
+# IsoChat DB release catalog: any Ensembl release can be named <Human|Mouse>_<assembly>_e<release>
+# (e.g. Human_GRCh38_e113, Mouse_GRCm38_e99 = GENCODE M24); only GTF + pep are needed per release.
+# Protein evidence is keyed by sequence MD5, so extra releases cost only their few new sequences.
+db_catalog:
+  homo_sapiens: [98, 116]         # GENCODE 32-50 (10x 2020-A = e98, 2024-A = e110)
+  mus_musculus: [98, 116]         # GENCODE M23-M39; GRCm38 up to e102, GRCm39 from e103
+
+# Protein annotation through public APIs (isochat.annotate), resumable; cache in resources/annotation/
+annotation:
+  email: "perik.zavodskaia@gmail.com" # REQUIRED by EBI Job Dispatcher (used only for the InterProScan jobs of misses)
+  matches_api: https://www.ebi.ac.uk/interpro/matches/api    # precomputed InterProScan 6 per UniParc MD5
+  job_dispatcher: https://www.ebi.ac.uk/Tools/services/rest/iprscan6
+  uniprot: https://rest.uniprot.org/uniprotkb/search
+  max_jobs: 25                    # EBI fair use: no more than 30 jobs at a time
+  # reference protein of a gene (canonical-relative comparisons) = Ensembl_canonical of the newest catalog release,
+  # the same for every release (the canonical set is nearly constant from e111 on)
+  reference_for_canonical: {homo_sapiens: Human_GRCh38_e116, mus_musculus: Mouse_GRCm39_e116}
+
+# ensembl layout: fasta/<species>/{dna,cdna,ncrna,pep}/<prefix>.<kind>.fa.gz
+fasta_kinds:
+  dna: dna.primary_assembly
+  cdna: cdna.all
+  ncrna: ncrna
+  pep: pep.all
+
+refprep:
+  primary_assembly_only: true     # keep only transcripts annotated in the main GTF (drops haplotypes/patches)
+  salmon_index: cdna+ncrna
+  inherit_metadata_from: {mus_musculus: Mouse_GRCm39_e116, homo_sapiens: Human_GRCh38_e116}
+
+classes:                          # weights of the M4 classes (mirrored in IsoChat/R/IsoChat_R.ipynb, ISOCHAT_CLASS_WEIGHTS)
+  competent: 1
+  no_signal: 0                    # binding / ligand core / catalytic core / core lost, or not exported
+  decoy_soluble: 0                # with createIsoChat(mode = "decoy"): antagonist cofactor; AdjustSignalling: tissue sink
+  decoy_membrane: 0               # mode = "decoy": co_I_receptor cofactor; AdjustSignalling: receiver factor
+  trap_intracellular: 0           # AdjustSignalling: sender-side sequestration of leaderless ligands
+  non_coding: 0
+  unresolved: 1                   # incomplete CDS models / no reference; lower-bound default (sensitivity: 0)
+decoy_mode:
+  decoy_soluble: antagonist       # CellChat cofactor, sender + receiver
+  decoy_membrane: co_I_receptor   # CellChat cofactor, receiver
+  trap_intracellular: none        # AdjustSignalling (optional)
+
+rules:
+  file: rules/rules.yaml
+  domain_coverage_min: 0.8        # reference choice: candidates must keep the reference's domains (db.functional_reference)
+
+matrices:                         # isochat.matrices: element kept by an isoform (fixed a priori; sensitivity: notebook 4 §8)
+  domain_coverage: 0.9            # share of the reference domain's residues in blocks shared with the reference
+  hmm_ratio: 0.9                  # HMM model coverage of the same signature, relative to the reference
+  interface_kept: 0.9             # share of PDB interface residues (with the CellChatDB partners) kept, same residue
+  tm_coverage: 0.9
+  sp_coverage: 0.9                # reference signal peptide kept as the protein's own N-terminus (start <= 3)
+  gpi_coverage: 0.9               # GPI signal (omega site to the C-terminus)
+  tail_coverage: 0.8              # cytoplasmic tail, when no domain / motif / site describes the signalling module
+  # rule changes accepted 2026-11-12 (curation/gold_standard_misses_review.md "authors' decisions"); false = old rule
+  partial_interface: true         # C1: interface kept on an intact overlapping binding domain ...
+  interface_module: 0.25          #     ... when >= this share of its residues remains
+  tm_window: true                 # C2: predicted-helix rescue of a partial TM helix needs a same-length segment (M2 iso_window)
+  homologous_exon: true           # C3: alternative-exon rescues need a homologous replacing segment (M2 alt_homology) ...
+  alt_exon_homology: 0.5          #     ... aligned share of that segment
+  enzyme_cofactors: true          # C4: agonist / antagonist enzymes (PORCN, NOTUM) judged by their catalytic core (before C5)
+  cofactor_partners: [agonist, antagonist, co_A_receptor, co_I_receptor]   # C5: cofactor-only genes take ligand + receptor subunits as partners ([] = off)
+  reference_fallback: true        # C6: no reviewed UniProt entry -> interface transfer onto the Ensembl reference protein
+  lof_first_stop: true            # C8: translations with internal stops (protein_coding_LoF) read up to the first stop
+  receptor_trap: true             # C9: receptor intact except its SP / signal anchor -> trap_intracellular (not exported)
+  # C10 (authors' decision 2026-11-13): an isoform predicted GPI-anchored by NetGPI 1.1 on its OWN sequence keeps a
+  # membrane anchor (M3 own_gpi_anchor) although the reference's TM / GPI elements are lost (Ncam2 O35136-2);
+  # needs annotate.netgpi_for_species (resources/annotation/<species>/netgpi.jsonl); no NetGPI call = old rule
+  isoform_gpi: true
+  netgpi_min_likelihood: null     #     NetGPI likelihood a GPI call needs (null = the server's GPI / Not call)
+  # rule changes of 2026-11-19 (known-case review: VEGFA, ADGRE5 / CD97, MT-RNR2; CD22 = curated binding residues)
+  n_terminal_extension: true      # C11: reference SP (with its initiator Met) kept after an in-frame N-terminal extension
+                                  #      (models annotated from an upstream / CUG start: L-VEGF) counts as kept
+  multipass_ecd_binding: true     # C12: extracellular domains of multi-pass receptors are binding modules (the partner
+                                  #      interface decides when known), not 7TM core; GPS / GAIN stay core (needs M2 rebuild)
+  noncoding_peptide_genes: [MT-RNR2]   # CellChatDB peptides encoded in a non-coding RNA (humanin): unresolved, weight 1
+
+cellchat:
+  version: TODO                   # pinned by 2. Export_CellChatDB.ipynb (resources/cellchatdb/VERSION.txt)
+  type: triMean
+  trim: 0.1
+  population_size: true
+  nboot: 100
+  min_cells: 10

@@ -1,0 +1,7 @@
+# Data downloaded or written by the notebooks stay out of git: only the notebooks and the README are tracked
+*
+!*/
+.ipynb_checkpoints/
+!*.ipynb
+!README.md
+!.gitignore

@@ -1,0 +1,6 @@
+# only the notebooks and READMEs are tracked; data and outputs stay local
+*
+!*/
+!*.ipynb
+!README.md
+!.gitignore

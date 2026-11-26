@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- R ----
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# ---- notebooks / OS ----
+.ipynb_checkpoints/
+.DS_Store
+
+# ---- data: lives on GEO / SRA / Zenodo, never in git (the IsoChat DB in inst/extdata is the exception) ----
+tonsil_roi/
+*.h5
+*.h5ad
+*.mtx
+*.mtx.gz
+*.rds
+*.parquet
+*.tar.gz
+*.bam
+*.pod5
+*.fastq.gz
+
+# ---- python/: downloaded references, caches and generated figures of the DB builder ----
+python/resources/
+python/figures/

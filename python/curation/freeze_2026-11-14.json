@@ -1,0 +1,26 @@
+{
+ "frozen": "2026-11-14",
+ "label": "IsoChat rules v1.1 (resplit, rules unchanged from v1.0)",
+ "sha256": {
+  "isochat/matrices.py": "4161ed2a061db844f099d26678aec3124a030e6ad061082f7c427a1ad9480a65",
+  "isochat/annotate.py": "98d5ffd0692394494cecaf1af822cce30cbebe43d3217b9211a8c40de1a6117e",
+  "isochat/db.py": "d0e756c0bf134dd1dd180ee1e783246f451805b563abe97b9526109186a7eef3",
+  "isochat/modes.py": "9dfc7849d1083410b1e0b4a62fa420f3bc06c7d3c0ab8c006671aff029bf461b",
+  "isochat/candidates.py": "9a4e6356801fbdc0449caa5235a4475b0e0d70d821aaf74dd9a5a4f751e43cf9",
+  "config.yaml": "8ce156ff93bac3358156f0dd463beeade97340642bef9ffae0a9112c13f45e81",
+  "curation/GOLD_STANDARD_SPEC.md": "88b980cd15c51e265d584643e9d69d11af4f77244d7e5606a52a48871b1378ef",
+  "curation/gold_standard_receptors.tsv": "fbc4be416c4ed7fecaf6c8ca836edfb64243c0d9c0262c87718e9e6f1f5408d7",
+  "curation/gold_standard_ligands.tsv": "1fb41cc3f960f501b54ba8e0e1badaf6547b60513089b088501490a49d30d5cd",
+  "curation/heldout_receptors.tsv": "658b3e7e7292c0595045f3477e3d3cd9a385d82845d85140df1796edbd7722ef",
+  "curation/heldout_ligands.tsv": "4b5d3653351db32f0deeb23fad150de77449b0c3ed1c62b0fe48091a47512161",
+  "curation/binding_sites_curated.tsv": "27dc83b4f719aa800a7cdc28ed5a118bba563f0422ada291f043649f384090e6",
+  "curation/isoform_locations_curated.tsv": "1cced9f9c04b30979337017d58612f3a9aab819918bed957c927171938c8e76d",
+  "curation/secretion_modes_curated_ligands.tsv": "0dd4c025ca896a3d873358ffc10aa65b9aa44b8ccdb19dc26baf6796288b727e",
+  "curation/secretion_modes_curated_receptors.tsv": "b109fef6d8c4112c1c5622a061b8a90178ac32972cd461bef6c5c548ec70a4e0",
+  "curation/secretion_modes_curated_round2.tsv": "843aff251bf7f20647d8cc639c2d763eb8a44a30c692a35abe3c65307fbdf8b6",
+  "resources/isochat_db/homo_sapiens/m4_classes.tsv.gz": "2528cb9b6f30d1390eac20c92f776f25fcf42427406e7dadcd7bd962311c5c21",
+  "resources/isochat_db/mus_musculus/m4_classes.tsv.gz": "244e935cfcbee1d8e25951b056813ce313c0bd06f74afccf52bcdb92a3ab93d9",
+  "resources/isochat_db/homo_sapiens/manifest.json": "ddc0cc7adacbdc4b4b4262418de790ff0121f0497786d6a8d968b958adfda562",
+  "resources/isochat_db/mus_musculus/manifest.json": "3c8aeeb9de8bba10924ceeee2f0f085bd5071f45444f0d0ce9eeaba983722451"
+ }
+}

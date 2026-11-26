@@ -1,0 +1,10 @@
+^tools$
+^python$
+^manuscript$
+^vignettes$
+^LICENSE\.md$
+^README\.md$
+^\.github$
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.DS_Store$

@@ -1,0 +1,53 @@
+Package: IsoChat
+Type: Package
+Title: Isoform-Resolved Cell-Cell Communication with CellChat
+Version: 0.1.0
+Authors@R: c(
+    person("Olga", "Perik-Zavodskaia", role = "aut"),
+    person("Roman", "Perik-Zavodskii", role = "aut"),
+    person("Saleh", "Alrhmoun", role = "aut"),
+    person("Egor", "Vasilev", role = "aut"),
+    person("Sergey", "Sennikov", role = c("aut", "cre"), email = "sennikov@niikim.ru"))
+Description: An add-on to 'CellChat' for isoform-resolved single-cell and spatial
+    transcriptomes. Every transcript of a 'CellChatDB' gene is assigned a signalling-competence
+    class (competent, no signal, soluble or membrane decoy, intracellular trap, non-coding,
+    unresolved) from protein domains, membrane topology, signal peptides and binding interfaces,
+    precomputed for human and mouse across Ensembl releases 98-116. The expression that 'CellChat'
+    receives is the sum of the isoforms of each gene weighted by their class; the 'CellChatDB'
+    database, the communication model and the permutation test of 'CellChat' are unchanged.
+    Optional decoy and trap modes, edge-level comparison with conventional 'CellChat' and
+    isoform-level signalling-role maps are included.
+License: MIT + file LICENSE
+URL: https://github.com/PerikLab/IsoChat
+BugReports: https://github.com/PerikLab/IsoChat/issues
+Encoding: UTF-8
+Depends:
+    R (>= 4.3)
+Imports:
+    CellChat (>= 2.1.0),
+    circlize,
+    ComplexHeatmap,
+    ggplot2,
+    grDevices,
+    grid,
+    jsonlite,
+    Matrix,
+    methods,
+    Seurat (>= 5.0.0),
+    SeuratObject (>= 5.0.0),
+    stats,
+    utils
+Suggests:
+    BPCells,
+    data.table,
+    decoupleR,
+    ggrepel,
+    hdf5r,
+    patchwork,
+    presto,
+    progeny
+Remotes:
+    jinworks/CellChat,
+    immunogenomics/presto,
+    bnprks/BPCells/r
+biocViews: SingleCell, Transcriptomics, Spatial, Software
