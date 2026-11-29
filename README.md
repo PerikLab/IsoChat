@@ -29,7 +29,7 @@ install.packages("remotes")
 remotes::install_github("PerikLab/IsoChat")
 ```
 
-This installs CellChat from GitHub (`jinworks/CellChat`) and the Bioconductor dependencies if they are missing. Tested with R 4.5.2, Seurat 5.4.0 and CellChat 2.2.0 on macOS (Apple silicon). No special hardware is needed; 16 GB RAM is enough for the tutorials. A typical installation, with CellChat already present, takes a few minutes.
+This installs CellChat from GitHub (`jinworks/CellChat`) and the Bioconductor dependencies if they are missing. Tested with R 4.5.2, Seurat 6.0.1 and CellChat 2.2.0.9001 (GitHub) on macOS (Apple silicon). No special hardware is needed; 16 GB RAM is enough for the tutorials. A typical installation, with CellChat already present, takes a few minutes.
 
 ## Quick start
 

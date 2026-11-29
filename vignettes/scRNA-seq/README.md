@@ -1,6 +1,6 @@
 # scRNA-seq vignette: scFAST-seq PBMC, from FASTQ to IsoChat
 
-The data are sample 1 of SeekGene's public scFAST-seq PBMC demo (https://www.seekgene.com/datasetsdetail/scFAST-seq-Human-PBMC-Demo-Dataset-1.html). The donor is not healthy: about 46% of the cells are MEP-like progenitors. The sample only demonstrates the tool, and nothing in it is a biological finding.
+The data are sample 1 of SeekGene's public scFAST-seq PBMC demo (https://www.seekgene.com/datasetsdetail/scFAST-seq-Human-PBMC-Demo-Dataset-1.html). The donor is not healthy: about 45% of the cells are MEP-like progenitors and about 92% are progenitor-like. The sample only demonstrates the tool, and nothing in it is a biological finding.
 
 | Notebook | Kernel | What it does |
 |---|---|---|

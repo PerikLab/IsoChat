@@ -434,14 +434,33 @@ isochat_draw_size <- function(x, ..., draw = isochat_draw, fallback = c(width = 
   d <- draw(x, ...)
   s <- tryCatch({                                   # ComplexHeatmap's (unexported) width() / height() of a drawn list
     w <- utils::getFromNamespace("width", "ComplexHeatmap"); h <- utils::getFromNamespace("height", "ComplexHeatmap")
-    c(width = grid::convertWidth(w(d), "inch", valueOnly = TRUE),
-      height = grid::convertHeight(h(d), "inch", valueOnly = TRUE))
+    out <- c(width = grid::convertWidth(w(d), "inch", valueOnly = TRUE),
+             height = grid::convertHeight(h(d), "inch", valueOnly = TRUE))
+    # legends packed in one row under the heatmap (isochat_draw) can be wider than the heatmap itself
+    if (is.list(x) && !inherits(x, "HeatmapList") && length(x$legends)) {
+      pk <- ComplexHeatmap::packLegend(list = x$legends, direction = "horizontal", column_gap = grid::unit(8, "mm"))
+      out[["width"]] <- max(out[["width"]], grid::convertWidth(w(pk), "inch", valueOnly = TRUE) + 14 / 25.4)
+    }
+    out
   }, error = function(e) NULL)
   if (is.null(s) || any(!is.finite(s)) || any(s < 0.5) || any(s > 49)) return(fallback)
   round(s + 0.1, 2)
 }
 
-#' Save x at the size of its content (isochat_draw_size): PDF, PNG (`res` dpi) or SVG, by the file extension.
+#' PDF device for figures: Quartz on macOS, cairo_pdf elsewhere. cairo rounds glyph positions to whole points, which
+#' gives uneven letter spacing at small font sizes (macOS builds of R); Quartz lays text out with CoreText. Both embed
+#' the fonts and handle Unicode (→, ≥). Use it like pdf(): isochat_pdf("f.pdf", 7, 5); ...; dev.off(), or as
+#' ggsave(..., device = isochat_pdf).
+isochat_pdf <- function(filename, width = 7, height = 7, bg = "white", family = "sans", ...) {
+  if (identical(Sys.info()[["sysname"]], "Darwin") && isTRUE(capabilities("aqua"))) {
+    grDevices::quartz(type = "pdf", file = filename, width = width, height = height, bg = bg, family = family)
+  } else {
+    grDevices::cairo_pdf(filename, width = width, height = height, bg = bg, family = family)
+  }
+}
+
+#' Save x at the size of its content (isochat_draw_size): PDF (isochat_pdf), PNG (`res` dpi) or SVG, by the file
+#' extension.
 isochat_save <- function(x, file, ..., draw = isochat_draw, res = 300) {
   s <- isochat_draw_size(x, ..., draw = draw)
   ext <- tolower(sub(".*\\.", "", basename(file)))
@@ -450,7 +469,7 @@ isochat_save <- function(x, file, ..., draw = isochat_draw, res = 300) {
   } else if (ext == "svg") {
     grDevices::svg(file, width = s[["width"]], height = s[["height"]])
   } else {
-    grDevices::pdf(file, width = s[["width"]], height = s[["height"]])
+    isochat_pdf(file, width = s[["width"]], height = s[["height"]])
   }
   dev <- grDevices::dev.cur()
   on.exit(grDevices::dev.off(dev), add = TRUE)

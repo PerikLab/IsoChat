@@ -13,6 +13,6 @@ isochat_save(x, file, ..., draw = isochat_draw, res = 300)
 \item{res}{See Description.}
 }
 \description{
-Save x at the size of its content (isochat_draw_size): PDF, PNG (\code{res} dpi) or SVG, by the file
-extension.
+Save x at the size of its content (isochat_draw_size): PDF (isochat_pdf), PNG (\code{res} dpi) or
+SVG, by the file extension.
 }
