@@ -1,0 +1,41 @@
+{
+  "title": "IsoChat: isoform-resolved cell-cell communication analysis for CellChat",
+  "description": "IsoChat (R package with the human and mouse IsoChat databases for CellChatDB genes, Ensembl releases 98-116), the Python package that builds the databases, tutorials for single-cell and spatial data, and the notebooks of the manuscript \"IsoChat enables isoform-resolved analysis of cell-cell communication in single-cell and spatial transcriptomics\".",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Perik-Zavodskaia, Olga",
+      "affiliation": "Research Institute of Fundamental and Clinical Immunology, Novosibirsk, Russia",
+      "orcid": "0000-0003-4911-1994"
+    },
+    {
+      "name": "Perik-Zavodskii, Roman",
+      "affiliation": "Research Institute of Fundamental and Clinical Immunology, Novosibirsk, Russia",
+      "orcid": "0000-0002-5055-4859"
+    },
+    {
+      "name": "Alrhmoun, Saleh",
+      "affiliation": "Research Institute of Fundamental and Clinical Immunology, Novosibirsk, Russia",
+      "orcid": "0000-0003-0788-5385"
+    },
+    {
+      "name": "Vasilev, Egor",
+      "affiliation": "Research Institute of Fundamental and Clinical Immunology, Novosibirsk, Russia"
+    },
+    {
+      "name": "Sennikov, Sergey",
+      "affiliation": "Research Institute of Fundamental and Clinical Immunology, Novosibirsk, Russia"
+    }
+  ],
+  "keywords": [
+    "cell-cell communication",
+    "CellChat",
+    "transcript isoforms",
+    "alternative splicing",
+    "single-cell RNA-seq",
+    "spatial transcriptomics",
+    "long-read sequencing"
+  ],
+  "notes": "Supported by the Russian Science Foundation, award no. 25-15-00095."
+}
