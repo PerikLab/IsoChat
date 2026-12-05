@@ -1,0 +1,1311 @@
+gene	uniprot	isoform	canonical	protein_md5	uniprot_location	in_db	predicted_location	agree	pmids
+Abca1	P41233	canonical	True	DA3108EA4DD2C1052AD9709B2B0CC213	intracellular+surface	True	surface	True	
+Ackr1	Q9QUI6	canonical	True	662AAF571F2D751C162AF29798B76E00	intracellular+surface	False		False	
+Ackr2	O08707	canonical	True	532BB49BB8ACF6C5876223D01C5A09F7	intracellular+surface	True	surface	True	
+Ackr3	P56485	canonical	True	696E426B6811DA0F95CC7DE9F48C8B68	intracellular+surface	True	surface	True	21220100
+Ackr4	Q924I3	canonical	True	E2A5491617E297A04B6119DEBBE1606E	intracellular+surface	True	surface	True	
+Acvr1	P37172	canonical	True	D5BA80FC8F84DC7ECDE11A3DE6874CC4	surface	True	surface	True	
+Acvr1b	Q61271	canonical	True	70459D570B4A46494D9796B9488D657B	surface	True	surface	True	
+Acvr1c	Q8K348	canonical	True	12DA90B0CAC2771F589C8FEE9098019B	surface	True	surface	True	32641645
+Acvr2a	P27038	canonical	True	69403208FD454988253456CC05DA838A	surface	True	surface	True	1646080
+Acvr2b	P27040	canonical	True	2E3BB708D35D6F5006BB67A38B2CED69	surface	True	surface	True	
+Acvrl1	Q61288	canonical	True	2D53807CFBC8BBD0BF5C5B764C48C02B	surface	True	surface	True	
+Adcyap1	O70176	canonical	True	61EDEE053CDA0158A5EA01EC76666076	secreted	True	secreted	True	
+Adcyap1r1	P70205	canonical	True	081797F4110C1A97FC7BF6FCA629D2DF	surface	True	surface	True	
+Adgra2	Q91ZV8	canonical	True	21AF47A1CC4E104C42363695FC0007CC	surface	True	surface	True	25558062;28803732
+Adgrb1	Q3UHD1	canonical	True	FF186DB01EE0E9C91F1C9A8CCD8603EE	intracellular+surface	True	surface	True	17960134;20888903;23595754;23782696
+Adgrb2	Q8CGM1	canonical	True	1BD1F7C9C394074B50E0AB468FFF70F6	secreted+surface	True	surface	True	
+Adgrb3	Q80ZF8	canonical	True	5386E3B8A4756B137149940A289F37F0	surface	True	surface	True	
+Adgre5	Q9Z0M6	canonical	True	8C9B1C118BAFA67DC9C5D4A41B204DCA	surface	False		False	10540231
+Adgrg1	Q8K209	canonical	True	D49B4087D2AB93B86B0409CE338F6371	surface	True	surface	True	17576745;22238662
+Adgrg1	Q8K209	Q8K209-2	False	2AF1211B16E6C9CA6702D134D7994770	surface	False		False	27657451
+Adgrg6	Q6F3F9	canonical	True	14FA2AA705512745A187616B76DAA140	surface	True	surface	True	39087467
+Adgrl1	Q80TR1	canonical	True	D181C81156B052C9E8CA6A2FC3C17564	surface	True	surface	True	
+Adgrl2	Q8JZZ7	canonical	True	FE95D0B2BF504558911AC68449CFD115	surface	True	surface	True	28972101;30792275
+Adgrl3	Q80TS3	canonical	True	A9886015AB82356A7CEB923D3C51C771	surface	True	surface	True	22405201;24739570;30792275;36244455
+Adipoq	Q60994	canonical	True	4202934D9CA13E8D9AE644F8CCAAA778	secreted	True	secreted	True	23209641
+Adipor1	Q91VH1	canonical	True	EA75338ED725CF1F197E6809F57F31BD	surface	True	surface	True	17268472
+Adipor2	Q8BQS5	canonical	True	2055C0E518CD34F38623DC0DB5DBFA1B	surface	True	surface	True	
+Adm	P97297	canonical	True	7F622ED4B0A0C94636036658D21BB2B8	secreted	True	secreted	True	
+Adora1	Q60612	canonical	True	D148F14F6B3AC94CB52DD72FD2D1995C	surface	True	surface	True	
+Adora2a	Q60613	canonical	True	D1369EFF968EB50A0237511CAD8F1F5C	surface	True	surface	True	
+Adora2b	Q60614	canonical	True	B088CF630211F7D0F1EEFA3A955E113D	surface	True	surface	True	
+Adora3	Q61618	canonical	True	8BFCB748A8E2139E62D9691A56B4A6AB	surface	False		False	12817016
+Adra1a	P97718	canonical	True	2A783A6A1A7AA4B8A58EAF9EA74CAB08	intracellular+surface	True	surface	True	
+Adra1b	P97717	canonical	True	170417C1DCB1C9B60027D8FBDABAF137	intracellular+surface	False		False	22120526
+Adra1d	P97714	canonical	True	B260C1BD627794DBBD98C116985B1C37	surface	False		False	
+Adra2a	Q01338	canonical	True	0043F4EE5EA45E23061358E28D5C7E4C	surface	True	surface	True	
+Adra2b	P30545	canonical	True	A478BE456AF1E0E19177E571B5DFC0C4	surface	True	surface	True	
+Adra2c	Q01337	canonical	True	0D848AE5B6A39CE3E7EA9CFE0E681808	surface	True	surface	True	
+Adrb1	P34971	canonical	True	1B28BDDC9E6A494E790E3F99D40FD02A	surface	True	surface	True	
+Adrb2	P18762	canonical	True	8D9424EAFD30053B33B292422F3A9DF6	intracellular+surface	True	surface	True	18056263;2834198
+Adrb3	P25962	canonical	True	276D62914059A957BBF560A8D9E328D5	surface	True	surface	True	
+Agrn	A2ASQ1	canonical	True	ADB289AFB69388C3DB0AEB9A5B82DBD0	surface	True	surface	True	10402191;11018052;11161480;12796478;17611272;18230682;8653787
+Agrp	P56473	canonical	True	6861DEE709EC731CC060A8376AF489E9	intracellular+secreted	True	secreted	True	
+Agt	P11859	canonical	True	2555D5B32962876937502FC6EF51B465	secreted	False		False	
+Agtr1a	P29754	canonical	True	655BE7667160B75CB2A41FE22440DC83	surface	True	surface	True	
+Agtr1b	P29755	canonical	True	1F9228A7FCD32E710C6F60A81B2ECA14	surface	True	surface	True	
+Agtr2	P35374	canonical	True	F481DD337078F66D78028EA687708CEB	surface	True	surface	True	15539617
+Alcam	Q61490	canonical	True	E186774F3569D98F4506C87265AD262C	surface	True	surface	True	15345243;16914752;23169771;9209500
+Alk	P97793	canonical	True	FE3357E3E9AFF731A45BD58FFB188CF4	surface	True	surface	True	
+Amh	P27106	canonical	True	9A8D743F60BA30799F2BCBA64374F2A9	secreted	False		False	
+Amhr2	Q8K592	canonical	True	CE57056FE505D14DB7467BDD85683BA8	surface	True	surface	True	
+Amn	Q99JB7	canonical	True	D8AB47A8FAEF32F67C3399898E84EC15	intracellular+surface	True	surface	True	15342463
+Angpt1	O08538	canonical	True	F0653FEC9CD3F7590CA06AE850C0A83D	secreted	True	secreted	True	8980223
+Angpt2	O35608	canonical	True	BE544F11B556104A2B10E2955178DFCB	secreted	True	secreted	True	
+Angptl1	Q640P2	canonical	True	2933A2C0720EFC6E3A7EAA3A7866F0A6	secreted	True	secreted	True	
+Angptl2	Q9R045	canonical	True	F1D5A14F663D3256DF38CD7EBC920D5E	secreted	True	secreted	True	
+Angptl3	Q9R182	canonical	True	6BCC063066A74B392F49D1524FD0FEFA	secreted+surface	True	secreted	True	23918928;25710887
+Angptl4	Q9Z1P8	canonical	True	FB517D533F3E83860BC9B8B522FCB6ED	secreted	True	secreted	True	14583458;15837923
+Angptl7	Q8R1Q3	canonical	True	33976475E0EAA46C6A31567C807D2563	secreted	True	secreted	True	
+Anxa1	P10107	canonical	True	84E8FCC30AB19F87EFAEFFB4062A6823	intracellular+secreted+surface	True	intracellular	True	14506282;17384087;18802107;21245195;23727357;25664854
+Apcdd1	Q3U128	canonical	True	5A7BAD5FD727087B608016EA3EB27660	surface	True	surface	True	
+Apela	P0DMC4	canonical	True	9D44B76CEE34823589E6096B236E8004	secreted	True	secreted	True	28663440
+Apln	Q9R0R4	canonical	True	1584A055E02711025A3DD002A59E03AB	secreted	True	secreted	True	
+Aplnr	Q9WV08	canonical	True	0FA8F254CCC86359453FCA5418A050F3	surface	True	surface	True	
+Apoa1	Q00623	canonical	True	2A7056D211547685AD35A7D544C76A99	secreted	True	secreted	True	
+Apoa2	P09813	canonical	True	2AF41570CF01A7B1DB010951351287AE	secreted	True	secreted	True	
+Apob	E9Q414	canonical	True	080AF54ACB49A258DBA0BFBF348329A5	intracellular+secreted	True	secreted	True	
+Apobr	Q8VBT6	canonical	True	FC0B42F7A40110F0A465CDE51115D93C	surface	True	intracellular	False	
+Apoe	P08226	canonical	True	12FD25344C87E458B9BC5EE4D7848130	intracellular+secreted	True	secreted	True	
+App	P12023	canonical	True	DF98CD267952B8789150CF7C8CA39D96	intracellular+surface	True	surface	True	23931995;25592972;26260791
+Ar	P19091	canonical	True	1D508E9EDC4E446563A06911BFFB130B	intracellular	True	intracellular	True	
+Areg	P31955	canonical	True	BBA72AE9A99CD5C59035CD3B07DF911F	surface	True	surface	True	
+Artn	Q9Z0L2	canonical	True	4291EB9AF40987F49827B011DB4C02A1	secreted	True	secreted	True	15204970
+Avp	P35455	canonical	True	1441F3BC84590D0B98FD80DDFB942260	intracellular	True	secreted	False	
+Avpr1a	Q62463	canonical	True	503F73A87040714ABC389A0C7EF72743	surface	True	surface	True	
+Avpr1b	Q9WU02	canonical	True	F0F48EF23662911957A6299B2F15B141	surface	True	surface	True	
+Avpr2	O88721	canonical	True	1E5B7C8B50A851D403E484A792654193	surface	True	surface	True	
+Axl	Q00993	canonical	True	5220AA07A3078758FE481865787460BA	surface	True	surface	True	
+Bag6	Q9Z1R2	canonical	True	4531958FFC5617543ECD065FB52A9045	intracellular+secreted	True	secreted	True	18056262
+Bambi	Q9D0L6	canonical	True	3C592FC77CA2BEF9F16026CC514950C0	surface	True	surface	True	
+Bcr	Q6PAJ1	canonical	True	6062D424E6C4D0EF48F796AFB32A8F9E	intracellular+surface	True	intracellular	True	20962234;25331951
+Bdkrb1	Q61125	canonical	True	35D07D77235361CE36459D9EC0A0702F	surface	True	surface	True	
+Bdkrb2	P32299	canonical	True	82311EF5B7C3202576D47B0DC07D4D96	surface	True	surface	True	
+Bdnf	P21237	canonical	True	A8D0B03C4931FF959C20CA00EE768534	secreted	True	secreted	True	
+Bmp10	Q9R229	canonical	True	A2752B65C399CF515A86352FD0B36DC5	secreted	True	secreted	True	
+Bmp15	Q9Z0L4	canonical	True	59646A28B97535A5114A43135E4AA282	secreted	True	secreted	True	
+Bmp2	P21274	canonical	True	073482F565AB5EE50084E6E61A7A62C3	secreted	True	secreted	True	
+Bmp3	Q8BHE5	canonical	True	9ED6DCE01529DF21ABDC8556F8B8A815	secreted	True	secreted	True	
+Bmp4	P21275	canonical	True	FC064A0817595A7665CD15C5482722EB	secreted	True	secreted	True	
+Bmp5	P49003	canonical	True	5EFCA0E80A4B9ECA3A88C36647C71EEB	secreted	False		False	
+Bmp6	P20722	canonical	True	775F670A2ECA2D9F1C466B6F01C7151F	secreted	True	secreted	True	
+Bmp7	P23359	canonical	True	677FA340FC40B44F7E449173D1F0EC56	secreted	True	secreted	True	
+Bmp8a	P34821	canonical	True	D82EF6E26C6FF5AFE804C07AF4D2FD70	secreted	True	secreted	True	
+Bmp8b	P55105	canonical	True	00846F957C5460BE69D551CA5C09F340	secreted	True	secreted	True	
+Bmpr1a	P36895	canonical	True	017F848F88CDE69DF31C00B8CB5EFE4E	surface	True	surface	True	29415997
+Bmpr1b	P36898	canonical	True	313BFCE82B915AD1907D2B58AD8A09AF	surface	True	surface	True	14523231;24129431;26105076
+Bmpr2	O35607	canonical	True	CF318A12C5FA12BE00C08EAAFFAA0DB4	surface	True	surface	True	
+Boc	Q6AZB0	canonical	True	0C875BC8F86A38C4CE646016331A3630	surface	False		False	
+Bsg	P18572	P18572-1	True	4998775BCABC63F40A1670B73EA8CB3C	intracellular+surface	True	surface	True	11273674;11853760;25957687
+Bsg	P18572	P18572-2	False	6388E7691E629A0722A7FEB369BCA7BA	intracellular+surface	True	surface	True	12601063
+Bst2	Q8R2Q8	canonical	True	9A83E44E30B1F5AE478CBB64D4D7B74D	intracellular+surface	True	surface	True	
+Btla	Q7TSA3	canonical	True	8E5F7890DA3795B06D129B444151EEDF	surface	False		False	12796776
+C1ql1	O88992	canonical	True	F2650D7EB308565787F0D2456B71703E	secreted	True	secreted	True	
+C1ql2	Q8CFR0	canonical	True	E9D6186F1EC7135840ED272F1A564DF8	secreted	True	secreted	True	18783346
+C1ql3	Q9ESN4	canonical	True	4ABA5EBF954625C9F4E1BF9B4B633AD3	secreted	True	secreted	True	21378161
+C1ql4	Q4ZJM9	canonical	True	272F4AA1A793A417658F8E9C25D8DD72	secreted	True	secreted	True	23449976
+C3	P01027	canonical	True	7813F322D77429AF7E4C858B14D7EDEB	secreted	True	secreted	True	
+C3ar1	O09047	canonical	True	6496EAF0D45E5DA88DCE6695D0CDC99E	surface	True	surface	True	
+C4a	A0AAQ4VMX2	canonical	True	BB36FBF9CFB41CC9764DCFFFB1A67F93	secreted+surface	True	secreted	True	
+C4b	P01029	canonical	True	5F23274E7C25D3B9801EFBDDB28A426F	secreted	True	secreted	True	
+C5ar1	P30993	canonical	True	AF7D485918345EDCDDC9D4ED1909F634	intracellular+surface	True	surface	True	
+Cadm1	Q8R5M8	canonical	True	D2A159A8BA4C888FF32E6F6D033F4265	intracellular+surface	True	surface	True	12826663;19752223;20739279;23209303;24687959
+Cadm3	Q99N28	canonical	True	7C0EDF818AA0F292C59957CA486C9105	surface	True	surface	True	14659875;15741237;15893517;33889941;39327467
+Cadm4	Q8R464	canonical	True	228F7FD7518502C92C013682C9786EEE	intracellular+surface	True	surface	True	39327467
+Calca	Q99JA0	canonical	True	897DFA903BAE2F077BD2ACBF8CACAB39	secreted	True	secreted	True	
+Calcb	Q99MP3	canonical	True	4DE2DAF19E60E3148969DD1A2864B120	secreted	False		False	
+Calcr	Q60755	canonical	True	DC76F9CA30CFC269FA0A67674B698166	surface	True	surface	True	
+Cap1	P40124	canonical	True	A9550B5B375CA0732E144F22F7F30D75	surface	True	intracellular	False	
+Catsper1	Q91ZR5	canonical	True	B0DC38527A0E61D02EB602FC5DFF1A55	surface	True	surface	True	11595941;34225353;34998468
+Catsper2	A2ARP9	canonical	True	31E6967F3DCE12E9BAA422ED9AF04B29	surface	False		False	11675491;34225353
+Catsper3	Q80W99	canonical	True	37655270F6E735213E83148A46CB6C8A	surface	True	surface	True	16107607;17227845;34225353
+Catsper4	Q8BVN3	canonical	True	11A558F12A7083FF85D05425FF59BD18	surface	True	surface	True	16107607;17227845;34225353
+Catsperb	A2RTF1	canonical	True	6C10E08B9077FAEEB2B600AB0C343750	surface	True	surface	True	17478420;34225353
+Catsperd	E9Q9F6	canonical	True	CB01E5C13617ADCEE192A9345577823C	surface	True	surface	True	21224844;34225353
+Cck	P09240	canonical	True	06F7987C8E5A4862915C88CCC7C20D33	secreted	True	secreted	True	23863714
+Cckar	O08786	canonical	True	A56375357B0D5E74F8C79CB4C6B75228	surface	True	surface	True	
+Cckbr	P56481	canonical	True	4B21D0BAED20F6C7D2BA0C3044BB4870	surface	True	surface	True	
+Ccl11	P48298	canonical	True	ACB969D5D8F6A50303E64DFBD8982588	secreted	True	secreted	True	7568052
+Ccl12	Q62401	canonical	True	4299D710BCA84E5CCF7DFECEDD6440C7	secreted	True	secreted	True	
+Ccl17	Q9WUZ6	canonical	True	23F2B339D987775AB41ADECBD4D53DE5	secreted	False		False	29871928;30277599
+Ccl19	O70460	canonical	True	D1C489212B41F663330426428FFBD883	secreted	True	secreted	True	
+Ccl2	P10148	canonical	True	C2107567D0074DD6710630810AEED8CE	secreted	True	secreted	True	
+Ccl20	O89093	canonical	True	BFADEE4CD4B8BED398C9ECF721DB1418	secreted	True	secreted	True	
+Ccl21a	P84444	canonical	True	9FD4E354E1B8CDFE9436A83DE2AF6327	secreted	True	secreted	True	
+Ccl21b	P86792	canonical	True	5F09BC8A8E29FCF265DF2116F028FA70	secreted	True	secreted	True	
+Ccl22	O88430	canonical	True	B81FCB8FA938D50A27CFA3AB0BC24A43	secreted	True	secreted	True	
+Ccl24	Q9JKC0	canonical	True	AE11331D7AB977D6E4A89C866AF5A6FC	secreted	True	secreted	True	
+Ccl25	O35903	canonical	True	22FE1ABE41FD85D825C0B85E2F9E17A5	secreted	True	secreted	True	
+Ccl28	Q9JIL2	canonical	True	E92FA06F8A90A5213AF9726B66AF3F69	secreted	True	secreted	True	
+Ccl3	P10855	canonical	True	37C545574621B65AE78A9204F18F54B4	secreted	True	secreted	True	
+Ccl4	P14097	canonical	True	FE04DFF689748AC12316877985F27055	secreted	True	secreted	True	
+Ccl5	P30882	canonical	True	BCAB139D4AD728CC541F54E019760B89	secreted	True	secreted	True	
+Ccl6	P27784	canonical	True	D2EB15B792844242C3021AB72F4535B9	secreted	True	secreted	True	
+Ccl7	Q03366	canonical	True	DD626AF86323DF9D6F2C41EE805EB5F8	secreted	True	secreted	True	
+Ccl8	Q9Z121	canonical	True	CCB31D0BDBCA0CB9B83B971B6FA71227	secreted	True	secreted	True	
+Ccl9	P51670	canonical	True	570229183009C1694C70546973964FD2	secreted	True	secreted	True	
+Ccr1	P51675	canonical	True	0968A73BFD474B00344BBDAE605EBD15	surface	True	surface	True	
+Ccr10	Q9JL21	canonical	True	BC93B66304C8529D9CF3104B3ACA1A47	surface	True	surface	True	
+Ccr1l1	P51676	canonical	True	C2E3F3B70F3EFB1DD9AE1FBF20367627	surface	True	surface	True	
+Ccr2	P51683	canonical	True	A6E05C77AF6408AEC3E26F3776604480	surface	True	surface	True	8996246
+Ccr3	P51678	canonical	True	DE4015CEE52914F018F85A30F0496CEA	surface	True	surface	True	
+Ccr4	P51680	canonical	True	370EA47091B3D942D24A169FE189F25B	surface	True	surface	True	
+Ccr5	P51682	canonical	True	F1C14499A49BDEE43F30D2F8389101E2	surface	True	surface	True	
+Ccr6	O54689	canonical	True	E1F92ED6AADEEB610E42E6F22FF75291	surface	True	surface	True	23765988
+Ccr7	P47774	canonical	True	C45DD7E71693B788CB938DA5AABE8195	surface	True	surface	True	
+Ccr8	P56484	canonical	True	EABC7333476164A91924EC52E317D0DC	surface	True	surface	True	
+Ccr9	Q9WUT7	canonical	True	BF7434D5427741E471F2607FAF0DCC27	surface	True	surface	True	
+Cd177	Q8R2S8	canonical	True	C4ABE5369BE844189854C05A671AC971	surface	True	surface	True	25359465
+Cd1d1	P11609	canonical	True	ED2B5E59B7CFFBEE03E3694033646C92	intracellular+surface	False		False	11754812
+Cd1d2	P11610	canonical	True	888CC501304B4942917838AF380CCCBF	intracellular+surface	False		False	
+Cd200	O54901	canonical	True	5E7038F04B19229D9CCC860C01BDE2FF	surface	False		False	
+Cd200r1	Q9ES57	canonical	True	6C6BEE0C5FBA803748E2FED1F5F3EEC6	surface	True	surface	True	
+Cd200r1l	Q6XJV6	canonical	True	89B8AE9BD86276A6D32C08CFC3FBDC96	surface	False		False	
+Cd200r3	Q5UKY4	canonical	True	31BE75FF5A14E144E1DB50A0A019E6BE	surface	True	surface	True	
+Cd200r4	Q6XJV4	canonical	True	3F53C9725B809793C0CE7B58F0579340	surface	True	surface	True	
+Cd209a	Q91ZX1	canonical	True	33D7CB9499F9407C08278D1F49E2B30C	surface	True	surface	True	
+Cd209b	Q8CJ91	canonical	True	97EF4730E4C6966AE2EBA68A23AB1850	surface	True	surface	True	
+Cd209d	Q91ZW8	canonical	True	E9154391059181D46E4899AF09691231	surface	True	surface	True	
+Cd209e	Q91ZW7	canonical	True	140861B2453B37AC1291BEB9603B3EB5	surface	True	surface	True	
+Cd22	P35329	canonical	True	035107115795FC4A3B24E39B4646235A	surface	True	surface	True	
+Cd226	Q8K4F0	canonical	True	267410CB4CD5A001DE85EDA9BD81B044	surface	True	surface	True	
+Cd244a	Q07763	canonical	True	19D62E7CA6884E382DAD300AE034A6AB	surface	True	surface	True	
+Cd27	P41272	canonical	True	231EB012022C9AEC5F3AB5D831DD8450	surface	True	surface	True	
+Cd274	Q9EP73	canonical	True	3E0DF14D61191480313009E3F0AF1089	intracellular+surface	True	surface	True	
+Cd276	Q8VE98	canonical	True	2779A8864838290F5A305701A6F3F013	surface	True	surface	True	
+Cd28	P31041	canonical	True	DD9072440D8748AE3AD89784C394F537	surface	True	surface	True	27460989
+Cd34	Q64314	canonical	True	780C1A4B0EAD0C2CC277BBEBACFCC58F	surface	True	surface	True	
+Cd36	Q08857	canonical	True	B6DE97F6A098414BCB6F36FD89495378	intracellular+surface	True	surface	True	16276419;21610069;23395392;30605677
+Cd38	P56528	canonical	True	6AF2052A275E96A92E23AB4B1EE5685C	surface	True	surface	True	11829748;8376770
+Cd4	P06332	canonical	True	72E90CCD1789718A851010AC78E06609	surface	True	surface	True	
+Cd40	P27512	P27512-1	True	651D16B66481B0334E85872CC1CE5D0F	surface	True	surface	True	
+Cd40	P27512	P27512-3	False	33E319B63420E7B41D52105008A19CF2	surface	True	surface	True	
+Cd40	P27512	P27512-4	False	B37DFDADE64F217AF6B236EC043C6E1A	surface	True	surface	True	
+Cd40	P27512	P27512-5	False	97757B7AE9416044959DBD2BF67CB2E0	surface	True	secreted	False	
+Cd40	P27512	P27512-2	False	95FB0341F66886C4AC97E2715D7F3329	secreted	True	secreted	True	
+Cd40lg	P27548	canonical	True	BA2D87F85C4554A29A2DABF7FD604B10	surface	True	surface	True	
+Cd44	P15379	canonical	True	1D997580C9717B788ED8A21C1CEA1C76	secreted+surface	False		False	17403031;25065622;9472040
+Cd46	O88174	O88174-1	True	7BFFCF3DB0A122FFB4512B04325CCA14	intracellular	True	surface	False	
+Cd46	O88174	O88174-2	False	21D10DBAB5C966DB2CCCC2A3325A3DDF	secreted	False		False	
+Cd47	Q61735	canonical	True	8A145CA3674E8382871EF7C33CB94B7B	surface	True	surface	True	7691831
+Cd48	P18181	canonical	True	49A6F193E46842F471DB7205A4ADC621	secreted+surface	True	surface	True	1383383;1693656
+Cd52	Q64389	canonical	True	D2B0C95C454E546EB180DAD91ABEDADF	surface	True	surface	True	
+Cd55	Q61475	canonical	True	589F6C68E42CEF2A9C42B9FC73D97612	surface	True	surface	True	
+Cd55b	Q61476	canonical	True	4E1BAB46DBAEA4E0487526F6BE9500F6	surface	False		False	
+Cd6	Q61003	canonical	True	9712339DE5A07EA22DA7784F665A65FC	surface	True	surface	True	16914752
+Cd70	O55237	canonical	True	016FF85D89152A4979BC76E8CF679793	surface	True	surface	True	9366422;9620608
+Cd72	P21855	canonical	True	4C712C453D8B0E43526EE682AA84BB85	surface	True	surface	True	
+Cd74	P04441	P04441-1	True	4F6ECD317DE4312FD4F7E9450F7270C1	intracellular+secreted+surface	True	surface	True	11483509
+Cd80	Q00609	canonical	True	60CB30A716F9420E57296552C46269AC	surface	True	surface	True	16339518
+Cd86	P42082	canonical	True	E344ACCE2B0F589A46803B2F46305FE6	surface	True	surface	True	
+Cd8a	P01731	canonical	True	3D62CF71D30C33AC447D3638494C1CBA	surface	True	surface	True	
+Cd8b1	P10300	canonical	True	75AA657E384114669E71FD2C235EF92D	surface	True	surface	True	
+Cd96	Q3U0X8	canonical	True	354BA7B88768B7F9CDBA13C778746D70	surface	True	surface	True	
+Cd99	Q8VCN6	canonical	True	E63BFDF1FB728ECB2F0817B331CC4D38	surface	False		False	
+Cdh1	P09803	canonical	True	C5EA00EE761B0DF12B58C0FE495B3F2A	intracellular+surface	False		False	12494996;27375112;27760340;30639848;9864371
+Cdh11	P55288	canonical	True	7E69E970C452E06EFFACC418C2C27B7E	surface	True	surface	True	
+Cdh12	Q5RJH3	canonical	True	E8444FDEBA32C05E217D5C8BF36EF77E	surface	True	surface	True	
+Cdh15	P33146	canonical	True	FF7A6EA97969DAC331E407D5C084049C	surface	True	surface	True	
+Cdh2	P15116	canonical	True	207D2E7A7CD82DE24D213DAFC98AE769	surface	True	surface	True	15479741;17988630;23392350;25232112;25496840;26403541;26750727;9655503
+Cdh3	P10287	canonical	True	499A56246B5875F2C00B37F2460F0117	surface	True	surface	True	
+Cdh4	P39038	canonical	True	77B33CEEBC38C6A983DE9D7A9CB80C1F	surface	True	surface	True	
+Cdh5	P55284	canonical	True	A4550D0118D2AB11868365775EE6A740	intracellular+surface	True	surface	True	19635461;24806444;33972531
+Cdon	Q32MD9	canonical	True	71A2F46FB72C4C23C13CF36D0B9ECD2C	surface	True	surface	True	
+Ceacam1	P31809	P31809-1	True	B63BA48374E78587AB7447B975D1EFF4	intracellular+surface	False		False	19008452;25908210;8380065
+Ceacam1	P31809	P31809-2	False	851E97BB112251AB3A9048868CEEDBE8	intracellular+surface	True	surface	True	1633107;8380065
+Ceacam2	Q925P2	canonical	True	4E67774FE6E9BC7A737EFC2151A545B6	surface	True	surface	True	23070997
+Ceacam5	Q3UKK2	canonical	True	199A760FEADBBB838AD0FDEF55FBFB36	surface	True	secreted	False	
+Cer1	O55233	canonical	True	9B73756E100C76E73C022BF63D2CA411	secreted	True	secreted	True	9431803
+Cfc1	P97766	canonical	True	80300F3A18BC0CCD8705D2CCE7BC3A40	secreted+surface	True	surface	True	
+Cga	P01216	canonical	True	2DD01B0EC680237A9AE6AECBB9D58CFD	secreted	True	secreted	True	
+Chad	O55226	canonical	True	9D8FE63F1C641ABE0F7642F5F9E3DB95	secreted	True	secreted	True	
+Chrd	Q9Z0E2	canonical	True	3E936918CE15414E7FB1D77FB9BDFE2D	secreted	True	secreted	True	
+Chrm1	P12657	canonical	True	9EA885D636FA5EF118B9B06E43E22D0B	surface	True	surface	True	
+Chrm2	Q9ERZ4	canonical	True	867F2FBFD1ACCE197E055AEEC8215C3C	surface	True	surface	True	
+Chrm3	Q9ERZ3	canonical	True	10D9E029C33544F31F699477A406BBC1	intracellular+surface	True	surface	True	
+Chrm4	P32211	canonical	True	6D1CA58ECAAB05C536D1D77F0CCB5926	surface	True	surface	True	
+Chrm5	Q920H4	canonical	True	A37FD4E242A21CB29D421DA45D637310	surface	True	surface	True	
+Chrna1	P04756	canonical	True	BFD4664B57F585461E3C9E9380A79A13	surface	True	surface	True	
+Chrna2	Q91X60	canonical	True	54FC20E36B2EB415C4C77A43040D7003	intracellular+surface	True	surface	True	
+Chrna3	Q8R4G9	canonical	True	F8890CFF06AB2E3C3FA7BCE1B1F9916B	intracellular+surface	True	surface	True	21659607
+Chrna4	O70174	canonical	True	599937F9D0D36DB4ADDCAFBCEB41DD50	intracellular+surface	True	surface	True	12944511
+Chrna5	Q2MKA5	canonical	True	C8363BCB3D2EF6ED701ADB539E6FA269	intracellular+surface	True	surface	True	
+Chrna6	Q9R0W9	canonical	True	304DDB0CC281562D346434418DC72094	intracellular	True	surface	False	12944511;21325521;22836257
+Chrna7	P49582	canonical	True	F2DDC363BDD026D95528F0CEA9434B3F	surface	True	surface	True	32783947
+Chrnb1	P09690	canonical	True	A69101C277E44D0185984F1B143C4FC4	surface	True	surface	True	
+Chrnb2	Q9ERK7	canonical	True	1CC389D3AFCFC3012936D7428D590716	intracellular+surface	True	surface	True	
+Chrnb3	Q8BMN3	canonical	True	27AF7077974C6C9CDD55EB3333F21FA5	intracellular+surface	True	surface	True	
+Chrnb4	Q8R493	canonical	True	10A6DC0376434E3F67FA0402C6533272	intracellular+surface	True	surface	True	
+Chrnd	P02716	canonical	True	721DE0109C01AB418C66AD33C75BA54D	surface	True	surface	True	
+Chrne	P20782	canonical	True	EF6EE0FE51E3B0C13E0C93B26C36360D	surface	True	surface	True	
+Chrng	P04760	canonical	True	54F7FEEA6715B15CA9C260FB43555D43	surface	False		False	
+Clcf1	Q9QZM3	canonical	True	244B686615FCFDAF04B4BB77E97BD7BF	secreted	True	secreted	True	
+Cldn1	O88551	canonical	True	5B9CFCD7AC7A5D544138AB0E8E676E8A	surface	True	surface	True	10508613;10562289;11889141;30734065;9647647
+Cldn11	Q60771	canonical	True	C6137E334BEFEF442CF9CC8A1AB40305	surface	True	surface	True	30734065
+Cldn2	O88552	canonical	True	904179BCB7B7F9B5C6F1DA5782666C9E	surface	True	surface	True	11934881;12432083;23677799;32149733;9647647
+Cldn3	Q9Z0G9	canonical	True	C74E3F0DA1B44AFB177325B8423FDAFC	surface	True	surface	True	24588076;9892664
+Clec2d	Q91V08	canonical	True	2C433E7CBA1809985FFCAF8E3E9268A3	surface	True	surface	True	14990792;16751398
+Clec2e	Q80XD9	canonical	True	BA7C74DD22B798817112C30BECEDA1BC	surface	False		False	
+Clec2f	Q8VI21	canonical	True	9C53E003346EA97D4D9BDF475CD75C70	surface	False		False	
+Clec2g	Q9D676	canonical	True	366C337AA624EDE9E5A87205B4DEC6F8	surface	True	surface	True	
+Clec2h	Q8C1T8	canonical	True	03520F54F5CF2EF7B8DE0E61D27B3217	surface	True	surface	True	
+Clec2i	Q9WVF9	canonical	True	9DD85C876E8A38246F7BF30B4BA43281	surface	True	surface	True	
+Clstn1	Q9EPL2	canonical	True	E458F11E7D9DE9BB028C1819D7E1A45F	intracellular+surface	True	surface	True	12972431;17332754;24613359
+Clstn2	Q9ER65	canonical	True	50D043BD48FA771770D9955CD3654A5A	intracellular+surface	True	surface	True	12498782;24613359
+Clstn3	Q99JH7	canonical	True	E55CB260016E18D1F8F66CDE1398D2EC	intracellular+surface	True	surface	True	12498782;24613359
+Clstn3	Q99JH7	Q99JH7-2	False	FC95F251F9C280FA44C9D58CAF115B7A	intracellular	True	intracellular	True	31043739;36477540
+Cmklr1	P97468	canonical	True	E085806B7B166710C5048D93BFDC48AA	surface	True	surface	True	16863918
+Cmklr2	Q8K087	canonical	True	4AF7D4B984E48EBDCD39479B373C137C	surface	True	surface	True	29799787
+Cnr1	P47746	canonical	True	61CEC89801FA6A7C26D3036B18409F18	intracellular+surface	True	surface	True	15864349;22388959;25707796;26671069;27826249;27828947
+Cnr2	P47936	canonical	True	5717175E5F4510A10FCCBB38BA1AB4CB	intracellular+surface	True	surface	True	
+Cntf	P51642	canonical	True	87FA834F588863964A206C3B296FE96B	intracellular+secreted	True	secreted	True	
+Cntfr	O88507	canonical	True	062BCE2DDE72E6F0EA312CD108166B24	secreted+surface	True	surface	True	
+Cntn1	P12960	canonical	True	F8282429F047474A37CE4AA032B99D23	surface	True	surface	True	
+Cntn2	Q61330	canonical	True	C10EB455F327F8F49D09DB0EB3242009	surface	True	surface	True	
+Cntnap1	O54991	canonical	True	F340A8E930DABA24A0E799D721066680	surface	True	surface	True	25378149
+Cntnap2	Q9CPW0	canonical	True	53D66C985EE699CA8D3B5DB4280F5075	surface	False		False	11567047;25378149
+Col1a1	P11087	canonical	True	E61E0B6131F983F5CB71523CF87B7A6F	secreted	True	secreted	True	
+Col1a2	Q01149	canonical	True	D3BBBE497CC5F434ABFCC720BF5E24B1	secreted	True	secreted	True	
+Col2a1	P28481	canonical	True	019E6EEFC99E47663752C015C0CC2C86	secreted	True	secreted	True	
+Col3a1	P08121	canonical	True	23421D290157D0A8DCB5D35C5E8F87BE	secreted	True	secreted	True	
+Col4a1	P02463	canonical	True	392D7DAC35D01D88C4EF9377C04027EB	secreted	True	secreted	True	24368846
+Col4a2	P08122	canonical	True	85F723BDC84CC04C25AF6EAD9378C074	secreted	True	secreted	True	
+Col4a3	Q9QZS0	canonical	True	9EA394312066ECFF29F1ECBF6D9990E2	secreted	True	secreted	True	7962065
+Col4a4	Q9QZR9	canonical	True	84A321589A7BA8D9C5F4AE38B0B26FA4	secreted	True	secreted	True	7962065
+Col4a5	Q63ZW6	canonical	True	2F3F055397635889B8B0A739E0F5B73A	secreted	True	secreted	True	10965041
+Col6a1	Q04857	canonical	True	43B019F8417055B17684B94FDA842CBE	secreted	True	secreted	True	
+Col6a2	Q02788	canonical	True	FBEBB7272D2746384F62FC2D630CE9EE	secreted+surface	True	secreted	True	
+Col6a4	A2AX52	canonical	True	9EA56D1ED6F78E0967B54999C38B66A5	secreted	True	secreted	True	
+Col6a5	A6H584	canonical	True	07B80F331C1A357D5D4CCE6606145BB4	secreted	False		False	18276594
+Col6a6	Q8C6K9	canonical	True	F8490F7E16FD49A22B18A9CDBFDF4BB3	secreted	True	secreted	True	18276594
+Col9a1	Q05722	canonical	True	990F1624E27048D9D52348CA00D69BEF	secreted	False		False	
+Col9a2	Q07643	canonical	True	9824EDC1EFEC614AD2A267222F6184B5	secreted	False		False	
+Comp	Q9R0G6	canonical	True	EEA068184DD8ED6CFF21F640CB04993A	secreted	True	secreted	True	32686688
+Cort	P56469	canonical	True	58E45789559A3F8D1317B679D441029B	secreted	True	secreted	True	
+Cr2	P19070	canonical	True	CFCF4F8091E1314F14B3954BA9938379	surface	False		False	
+Crabp2	P22935	canonical	True	8E8F72F60B37D4AA386155CA46F7B041	intracellular	True	intracellular	True	10490651
+Crh	Q8CIT0	canonical	True	725B985F7FCF02949F0E13504A8517C9	secreted	True	secreted	True	37669667
+Crhr1	P35347	canonical	True	999CAC097F4016E79A71AE8D539FC06D	surface	True	surface	True	8243652
+Crhr2	Q60748	canonical	True	8FC7E13ED1441FCA274AF6F760740CB3	surface	True	surface	True	19246489
+Crhr2	Q60748	Q60748-2	False	19A44F4E4A9B91B19132A6BCF52ED163	intracellular+surface	True	surface	True	19246489
+Crhr2	Q60748	Q60748-3	False	B3421581C3EBE46260FBE8F8B3A50464	intracellular	True	surface	False	19246489
+Crlf2	Q8CII9	Q8CII9-1	True	A665E447434521F839CF2CA9ABBB4C1B	surface	False		False	
+Crlf2	Q8CII9	Q8CII9-3	False	F9E4F12D7D72A5879193D55613E2295F	surface	False		False	
+Crlf2	Q8CII9	Q8CII9-2	False	E43F5872D71460B1841B7489BA7BDD5D	secreted	False		False	
+Crtam	Q149L7	canonical	True	C8C8D41AA98649FB90C77DFC5421844F	surface	True	surface	True	18329370;19752223;24687959
+Csf1	P07141	canonical	True	01F800BC45963A1F219785435B62BD86	surface	True	surface	True	
+Csf1r	P09581	canonical	True	F12FBE0EFA381F5C491A043494B73E43	surface	True	surface	True	17353186;8007983
+Csf2	P01587	canonical	True	1422F24DD3C1B33DAA3A0A974AB3853E	secreted	True	secreted	True	
+Csf2ra	Q00941	canonical	True	2FEB717F7CC136EDB3FE775E16097657	surface	True	surface	True	17694571
+Csf2rb	P26955	canonical	True	77D8366759A4ECA566B1D07186B99CAE	surface	True	surface	True	
+Csf3	P09920	canonical	True	761A778D4800A20EEB8559DC78317B61	secreted	True	secreted	True	
+Csf3r	P40223	canonical	True	EBE2059178721DAB64F67D3C7B9BC79A	surface	True	surface	True	
+Cspg4	Q8VHY0	canonical	True	E3BCC4A09F10BEC61E62657E0B218827	surface	True	surface	True	12458226
+Ctf1	Q60753	canonical	True	D475CA6930FED708727253203AAD2124	secreted	False		False	
+Ctla4	P09793	canonical	True	F40FAE14F96E86F866A4F8C6EAE5515A	surface	False		False	
+Ctsg	P28293	canonical	True	DACEB5FF3E1805EA2FE4A02EF1777123	intracellular+secreted+surface	True	secreted	True	
+Cubn	Q9JLB4	canonical	True	A18C84FD10C3D3192C6442C898B2E6FE	intracellular+surface	True	secreted	False	15342463
+Cx3cl1	O35188	canonical	True	59DEC1992A0BD870E698B4ECADE9AE29	surface	True	surface	True	9177350
+Cx3cr1	Q9Z0D9	canonical	True	60A45C114795C172E983A13490863B87	surface	True	surface	True	10187784
+Cxcl1	P12850	canonical	True	F6A73F110A27BB10CAA89B5C291E3F0F	secreted	True	secreted	True	
+Cxcl10	P17515	canonical	True	8BB3021B6460D091F3023235544071E8	secreted	True	secreted	True	
+Cxcl11	Q9JHH5	canonical	True	93F6AAD947F729DDF02527CE6BD8EF71	secreted	False		False	
+Cxcl12	P40224	canonical	True	683C31DFE308C6955577A04F540F517E	secreted	True	secreted	True	
+Cxcl13	O55038	canonical	True	E3E221CC4EA6B4413F03232D1087EF13	secreted	True	secreted	True	
+Cxcl16	Q8BSU2	canonical	True	572998935C33E37E2006B59425BF0E52	surface	True	surface	True	
+Cxcl2	P10889	canonical	True	EB85167ADCBC32D1EAB10E02DB3454EC	secreted	True	secreted	True	
+Cxcl3	Q6W5C0	canonical	True	80FB602BD7AEF40B2028AE8C0217F2C6	secreted	True	secreted	True	
+Cxcl5	P50228	canonical	True	D5A35EFF2BBBAF65E595532006D0AC16	secreted	True	secreted	True	
+Cxcl9	P18340	canonical	True	B70A7D180333E1F78F68AECA9FA20941	secreted	True	secreted	True	
+Cxcr1	Q810W6	canonical	True	D9A3D86F86FEACF1A47A970B18AF714E	surface	True	surface	True	
+Cxcr2	P35343	canonical	True	84F10C41D990B206D02095BBBFAB4E6A	surface	True	surface	True	
+Cxcr3	O88410	canonical	True	CC740A469A4FEF75E7AA22ED3101919C	surface	True	surface	True	
+Cxcr4	P70658	canonical	True	B7167FE62B4B8478DF8759B43D9FC44F	intracellular+surface	False		False	8962122;9295051
+Cxcr5	Q04683	canonical	True	B5A8F20DF6E25F2CF4D07C00940DD2D3	surface	True	surface	True	
+Cxcr6	Q9EQ16	canonical	True	63C7C748685AE0E542C657E4764B0D49	surface	True	surface	True	
+Cyp21a1	P03940	canonical	True	C1EB9D7ACE6B9300A3F431C95B98C2A2	intracellular	False		False	
+Cysltr1	Q99JA4	canonical	True	5E503E9FDCF1F12BACE8FD4768F164FC	surface	True	surface	True	
+Cysltr2	Q920A1	canonical	True	E69557425C052DE8E6F87D2160AD7071	surface	True	surface	True	
+Dcc	P70211	canonical	True	F8410D845DE16AB3C135E0DE8983BD7E	surface	True	surface	True	
+Dcn	P28654	canonical	True	982051BADD4EAB9EED23A3ACAACE104E	secreted	True	secreted	True	
+Dkk1	O54908	canonical	True	01C71274445E734E11531839C8B2B4F0	secreted	True	secreted	True	
+Dkk2	Q9QYZ8	canonical	True	08BAA45D882B3986AFA529894CF7CF30	secreted	True	secreted	True	
+Dkk4	Q8VEJ3	canonical	True	9D492F7C8B095479F58A915816562E72	secreted	True	secreted	True	
+Dlk1	Q09163	canonical	True	062D380F5D1E6AD6EC21E483BA0A7A5F	intracellular+surface	False		False	
+Dll1	Q61483	canonical	True	3D5DAC3396AFCE8A0E3B1EF141DE4AAC	surface	True	surface	True	15908431;18676613;21985982;24715457
+Dll3	O88516	canonical	True	B6F503D07CE58C396CE763FD270BB825	surface	False		False	
+Dll4	Q9JI71	canonical	True	7E0F0B7825178341DF3DC324693D2DC5	surface	True	surface	True	
+Dmp1	O55188	canonical	True	5B08B4E25EBC89FDF42DAA5E3A6278E8	intracellular+secreted	True	secreted	True	
+Draxin	Q6PAL1	canonical	True	ACA5026F0AB0597E9E45DA89B75283B5	secreted	True	secreted	True	
+Drd1	Q61616	canonical	True	6F3A9D4F4A959FEC2A91A2CA5AB09180	intracellular+surface	True	surface	True	25865831
+Drd2	P61168	canonical	True	3998BAB1559C96A7B123C75BD8A2AAC2	intracellular+surface	True	surface	True	8530376
+Drd3	P30728	canonical	True	5CCA57F8A5A071D69222E1E858280738	surface	True	surface	True	
+Drd4	P51436	canonical	True	3E98C18A95C9453DED8EEE7CD15B1541	surface	True	surface	True	31750832
+Drd5	Q8BLD9	canonical	True	A048D98CE33D7ACE090C42608054AB28	surface	True	surface	True	
+Dsc1	P55849	canonical	True	9F57511009D3B3146C40A31091A3F2C0	surface	True	surface	True	11714727;38395410
+Dsc2	P55292	canonical	True	9ABB9587196D0957A19BE1439D5BA925	surface	True	surface	True	38395410
+Dsc3	P55850	canonical	True	893212DCAB740D7C728B449829360E8A	intracellular+surface	True	surface	True	16418220;38395410
+Dscam	Q9ERC8	canonical	True	689BBAF21AF7D4547EFCF5C4F9165B60	surface	True	surface	True	19196994;22685302
+Dsg1c	Q7TSF0	canonical	True	5E75B2B77F7877829E9F7AE808C9DB48	intracellular+surface	True	surface	True	
+Dsg2	O55111	canonical	True	A6BE6B1C9812894BB495DC66E47A9353	intracellular+surface	True	surface	True	12494996;38395410
+Dsg3	O35902	canonical	True	10661D48DEC26A4276274E0DE21070A9	intracellular+surface	False		False	18343367;9166409;9701552
+Dsg4	Q7TMD7	canonical	True	CAB30C83E3668EC35D32A67FC98B6C58	surface	True	surface	True	
+Dspp	P97399	canonical	True	2F72E3D7E884051E1C827DBB4393BD5E	secreted	False		False	
+Ebi3	O35228	canonical	True	D961848B960764B2CD92F7668C530A34	secreted	True	secreted	True	
+Eda	O54693	canonical	True	6DCFE6C8AF4114D634538B27E6F3D72D	surface	True	surface	True	10534613
+Eda2r	Q8BX35	canonical	True	73866298B77AA38991D4AD429BA9A5A0	surface	True	surface	True	
+Edar	Q9R187	canonical	True	C594791539727EEC2FE663B6E9FDDC75	surface	True	surface	True	
+Edn1	P22387	canonical	True	DE74A5C9E0D368E3910F081154A635A3	secreted	True	secreted	True	
+Edn2	P22389	canonical	True	BDE57816C1D07952810DEB053EFEACA6	secreted	True	secreted	True	
+Edn3	P48299	canonical	True	CC9704CC177707F484C1C7381E7AC417	secreted	True	secreted	True	
+Ednra	Q61614	canonical	True	C0A4C49C8D994EFD0EDBD514BF879B50	surface	True	surface	True	
+Ednrb	P48302	canonical	True	A62AF1D41F612735BD0E2CD0A0ED3C16	surface	True	surface	True	
+Efna1	P52793	canonical	True	B99E0F3A089A1A9DE564FC9F02DDFE92	surface	True	surface	True	
+Efna2	P52801	canonical	True	4BEA5216F27A36F447FC60BA51D2BA4E	surface	True	surface	True	
+Efna3	O08545	canonical	True	A4096E5536F0DAD910490793BDC271C5	surface	True	surface	True	
+Efna4	O08542	canonical	True	FB30A2725C6D1AA894A1F108CC678FD2	surface	True	surface	True	
+Efna5	O08543	canonical	True	08E2569AA32E5CB6F6253AFD2D893485	surface	True	surface	True	
+Efnb1	P52795	canonical	True	B94DA9A1C89971549DD494E6EE233E72	surface	True	surface	True	10197531;10704386;7929389
+Efnb2	P52800	canonical	True	14A65D620B0502C752DFD6F4DBCC66D9	surface	True	surface	True	30639848
+Efnb3	O35393	canonical	True	FFC68795DDC13E97A64E797A983F4CD9	surface	True	surface	True	
+Egf	P01132	canonical	True	03ACD2FB7E2060849A0006545D8FBF86	surface	True	surface	True	
+Egfr	Q01279	canonical	True	4FF85108B23AB296E3D7A3FB5B9F917C	intracellular+surface	True	surface	True	
+Emilin1	Q99K41	canonical	True	8459EDCC4EBFDC34CDA9AE422617EDCE	secreted	True	secreted	True	
+Eng	Q63961	canonical	True	2B10CBDC4CA56F52365B560BEDC21CF1	surface	True	surface	True	8125301
+Enho	Q8K1D8	canonical	True	96FBA995D0AA7719A8992F12893F2CBC	secreted	True	surface	False	19041763
+Entpd1	P55772	canonical	True	2979C5EAD4C6478C2B08DE0F54DF3E12	surface	True	surface	True	
+Epb41l1	Q9Z2H5	canonical	True	FED4DAC7A1545F94347233C5A3BF6446	intracellular	False		False	
+Epgn	Q924X1	canonical	True	3F4139668B9947A45C26FABDF0B46C63	surface	True	surface	True	
+Epha1	Q60750	canonical	True	5E9B2F9B614E8AE477000591FE83072F	surface	True	surface	True	
+Epha2	Q03145	canonical	True	ED4F74C216E7E2A7BB2FBC3E82376C6C	surface	True	surface	True	
+Epha3	P29319	P29319-1	True	6E1C9A7BEECEFDC379023C00F3302376	surface	False		False	
+Epha3	P29319	P29319-3	False	6BC3FE901873BAD2678563A56D866F5E	secreted	False		False	
+Epha4	Q03137	canonical	True	1128C91564AE42F71EC55ED27AFC33CF	intracellular+surface	True	surface	True	17143272;30639848
+Epha5	Q60629	canonical	True	0AA6BA7B129F212467535A66ACFCFD62	surface	True	surface	True	
+Epha7	Q61772	canonical	True	5B25F53FBD0501DD0E779D99F57A9D27	surface	True	surface	True	11089974
+Epha8	O09127	canonical	True	D960ABBAB8E87F3DF2E572F6F2F95E3D	intracellular+surface	True	surface	True	17875921;20496116;9053851
+Ephb1	Q8CBF3	canonical	True	153B5D73E166725E5DBB5314EC0C1C1D	intracellular+surface	True	surface	True	14691139
+Ephb2	P54763	canonical	True	DB5FC1EAC5B4D9F7971309584D5981A5	surface	True	surface	True	
+Ephb3	P54754	canonical	True	FC59A503A3DD72C8B1B56729F26E1A88	surface	True	surface	True	14691139
+Ephb4	P54761	canonical	True	353E3650217E48CC7283F4ABAE22A1D8	surface	True	surface	True	
+Ephb6	O08644	O08644-1	True	4EC99F5B1CB82804E86BFFA1D701C4F2	surface	True	surface	True	
+Ephb6	O08644	O08644-2	False	B721EF4A3B2ECE34EC56F1AECB1CCE28	secreted	False		False	
+Ephb6	O08644	O08644-3	False	9977109C10DBD5A175C92090CCD6B416	secreted	False		False	
+Epo	P07321	canonical	True	76810FDE2F1EDE7E8151CDE3177A0C92	secreted	True	secreted	True	
+Epor	P14753	canonical	True	C066E83D5658BA7EDE4EB2E442466B87	surface	True	surface	True	2175360;8341708
+Epor	P14753	P14753-2	False	4CA7704FA156291B2EAE2D247EEC2650	secreted	False		False	2175360
+Erbb2	P70424	canonical	True	07676AF3E5ED8B1437C8C7264E928934	intracellular+surface	True	surface	True	
+Erbb3	Q61526	canonical	True	45919AA7A7197B0F70955C43CA9BE22D	surface	True	surface	True	
+Erbb4	Q61527	canonical	True	A1107DB079E81DB07AC60FD14C6C2230	surface	True	surface	True	16837552
+Esam	Q925F2	canonical	True	944359C81630A8507AC8DA964DBE7280	surface	True	surface	True	
+Esr1	P19785	canonical	True	E1B4BB0545D201CC6D879112A572B430	intracellular+surface	True	intracellular	True	
+Esr2	O08537	canonical	True	E14DD8C935AB3D74D88502F2955FC925	intracellular	True	intracellular	True	
+F11r	O88792	canonical	True	00B77AE93424BB74987EC00C198BE060	surface	True	surface	True	11036763
+F2r	P30558	canonical	True	57A2687C04D556D83D332B1EFEAC169C	surface	True	surface	True	
+F2rl1	P55086	canonical	True	E5448561C2FE03E3D2E720258FD5AA61	surface	True	surface	True	
+F2rl2	O08675	canonical	True	776B0284A0D5632884FC863580E72FBB	surface	True	surface	True	
+F2rl3	O88634	canonical	True	CD9DD493BDC504EC7DF751063B9B1DCE	surface	True	surface	True	
+Fas	P25446	canonical	True	060D0C6CB3070E3732B1DB0010DAE803	surface	True	surface	True	
+Fasl	P41047	P41047-1	True	9785082E449D871A825B58B4F7714FF0	intracellular+surface	True	surface	True	19794494;7532682
+Fcer2a	P20693	canonical	True	A2A191C00B8E73E8C542331CCFE4896C	secreted+surface	True	surface	True	
+Fgf1	P61148	canonical	True	6BF2D98ACF2D7B9474813EC3D851BE5B	intracellular+secreted	True	secreted	True	
+Fgf10	O35565	canonical	True	A14D04101796B59B2646414614A9299F	secreted	True	secreted	True	
+Fgf15	O35622	canonical	True	5CBA119449513CCA8E07FCF049565B05	secreted	True	secreted	True	
+Fgf16	Q9ESL8	canonical	True	4CA1A56C2F34345F2AB5B38FD2695D5E	secreted	True	intracellular	False	
+Fgf17	P63075	canonical	True	33A36CE6A4F6EE3E685C0A2AADA51CEF	secreted	True	secreted	True	
+Fgf18	O89101	canonical	True	C3D48F0A7F277782D3A4779C6B862B8F	secreted	True	secreted	True	
+Fgf2	P15655	canonical	True	E01CEA7D7709D6B2577BF2B6B2CF5123	intracellular+secreted	True	secreted	True	
+Fgf20	Q9ESL9	canonical	True	539029A76C63E45432DEDFC3271FED7E	secreted	True	intracellular	False	
+Fgf21	Q9JJN1	canonical	True	4468909BB588355F1DA76383017D27AF	secreted	True	secreted	True	30605666
+Fgf22	Q9ESS2	canonical	True	058AE7C72B551B44D9CD7887ACAB41C7	secreted	True	secreted	True	
+Fgf23	Q9EPC2	canonical	True	F53CCF6D029A94C18F8DB7DECF0E8F6A	secreted	True	secreted	True	
+Fgf3	P05524	P05524-2	False	BCCB1B0E3F1B6B8A99624CF606F31CD4	intracellular	False		False	
+Fgf3	P05524	P05524-1	True	D52870A14A9F79C9827DBAD159192636	intracellular	False		False	
+Fgf4	P11403	canonical	True	BA1EF6F465AC0684D9EEEB2B7217F3A9	secreted	True	secreted	True	
+Fgf5	P15656	canonical	True	0DDF407C41C72CF8E557E553738A8429	secreted	True	secreted	True	
+Fgf6	P21658	canonical	True	8FAB0AD386CB4A39AF60BABB1515B927	secreted	True	secreted	True	
+Fgf7	P36363	canonical	True	A0E20892F1BFD96DC08AC37B0A5B8AF8	secreted	True	secreted	True	
+Fgf8	P37237	canonical	True	83312663950F9471552418FE6640DC2E	secreted	True	secreted	True	
+Fgf9	P54130	canonical	True	20EC6D7340EB6D8DDD640902B2C784AF	secreted	True	intracellular	False	
+Fgfr1	P16092	canonical	True	C9685E460CD487ACAD8D4CA092B26845	intracellular+surface	True	surface	True	
+Fgfr1	P16092	P16092-5	False	DF81E61EC3AB9E36FDA7866A95617F48	surface	True	surface	True	
+Fgfr2	P21803	canonical	True	54312060A1487551D3F58DB7C6862643	intracellular+surface	False		False	
+Fgfr3	Q61851	canonical	True	BFCB5AC45446355093C374AED0F8DC9B	intracellular+surface	False		False	
+Fgfr4	Q03142	canonical	True	28F7304E06C9C0928CF75AE9A6AD659E	intracellular+surface	False		False	18186042
+Flrt1	Q6RKD8	canonical	True	5C96C1DD291EE6479D08F0376FA79001	intracellular+secreted+surface	True	surface	True	16872596;20421966;21673655;22405201
+Flrt2	Q8BLU0	canonical	True	54DCB55E87C0C9977CBE04EC85F342B1	intracellular+secreted+surface	True	surface	True	16872596;21673655;22405201;24585683;25374360
+Flrt3	Q8BGT1	canonical	True	9799F00DE613A214C5B64A2E41859812	intracellular+secreted+surface	True	surface	True	16872596;21673655;22405201;24560577;25374360;30792275
+Flt1	P35969	canonical	True	DEEBF02E837C56A958650FFDDAC05A2B	intracellular+surface	True	surface	True	
+Flt3	Q00342	canonical	True	0170D872D3CB47B3B2DA16EC0DE640FC	intracellular+surface	False		False	
+Flt3l	P49772	canonical	True	123B6094016FE205DD647FDC78AA39AE	surface	True	surface	True	
+Flt3l	P49772	P49772-3	False	D56515A7ABDDB32128674442C0FBA056	secreted	False		False	
+Flt3l	P49772	P49772-4	False	B5599C420858243364DF638C954B6C89	secreted	False		False	
+Flt4	P35917	canonical	True	BBE1227C96DA0C19DE9B204752CC1970	intracellular+surface	True	surface	True	20445537
+Fmod	P50608	canonical	True	E9AC903E41B7D63B88ADF74ABCDD441A	secreted	True	secreted	True	
+Fn1	P11276	canonical	True	EC2A748D4E3FA836934D2A74CF497586	secreted	True	secreted	True	36812915
+Fpr-rs3	O88537	canonical	True	AEEA311287561D7C90057B603EED6127	surface	True	surface	True	
+Fpr-rs4	A4FUQ5	canonical	True	C33F674A21E52B297510746DDC2CB03B	surface	True	surface	True	
+Fpr-rs6	Q3SXG2	canonical	True	E610624A1E91A2C1AF3A0B609809DCBB	surface	True	surface	True	
+Fpr-rs7	Q71MR7	canonical	True	85927FC01A358FD16E13F2DF39516418	surface	True	surface	True	
+Fpr1	P33766	canonical	True	579C9460F70CE6027A59E3077ADF9073	surface	True	surface	True	8244972
+Fpr2	O88536	canonical	True	7349F5B26AF8E9143CAD73A95E36CA72	surface	True	surface	True	
+Fras1	Q80T14	canonical	True	CF8D1EF028110308091A4DEB7C1A4E48	surface	True	surface	True	12766769;32333816
+Frem1	Q684R7	canonical	True	7704FDEA54BBF4881AD7433BA2833FF4	secreted	True	secreted	True	15878328
+Frem2	Q6NVD0	canonical	True	A831130C275A8E8CA5B0D23E78A1D555	surface	True	surface	True	
+Frzb	P97401	canonical	True	91B30836C8DFCE4474730FB11B169A11	secreted	True	secreted	True	
+Fshb	Q60687	canonical	True	E046D3064C2B805CCB348CBFEEF3525F	secreted	True	secreted	True	
+Fshr	P35378	canonical	True	44CF521C209F5437BD862F4F9B2CEAEE	surface	True	surface	True	
+Fst	P47931	canonical	True	A2F26ACFDDFC5D62BB5FE26042F4180D	intracellular+secreted	True	secreted	True	
+Fzd1	O70421	canonical	True	6DCF49653BFE2C3E68D5129286ED8671	surface	True	surface	True	15923619
+Fzd10	Q8BKG4	canonical	True	B2D4227194C24441EF4D9E99F73275C1	surface	True	surface	True	15923619
+Fzd2	Q9JIP6	canonical	True	856E04BD0AEF6A39D3A3D9D77266EE96	surface	True	surface	True	
+Fzd3	Q61086	canonical	True	6192DB91BB839B1680482EB5645EB56B	surface	True	surface	True	16495441
+Fzd4	Q61088	canonical	True	8C8B06A3E542BD04121DD4D78104350F	surface	True	surface	True	10097073
+Fzd5	Q9EQD0	canonical	True	472F9D3A095D7BD7C639EB05F24F4DF3	intracellular+surface	True	surface	True	11520064;20530549
+Fzd6	Q61089	canonical	True	EBA64DABF301626BD381C65FEBCC0206	intracellular+surface	True	surface	True	10097073;16495441;31073040
+Fzd7	Q61090	canonical	True	C36C7BEFCC9E67CE8550403FE06BD72B	intracellular+surface	True	surface	True	10097073;15353129
+Fzd8	Q61091	canonical	True	FC9E118E3E25D4FBA8CFF69FF53B9037	intracellular+surface	True	surface	True	
+Fzd9	Q9R216	canonical	True	C07D0BEE3755744A68157BA2015CE599	surface	True	surface	True	24860427
+Gabbr1	Q9WV18	canonical	True	646F538C8BDCD5BBDE19A6134091D8A3	surface	True	surface	True	20400944
+Gabbr2	Q80T41	canonical	True	D05F111885F1C69FCF77266CF73F57BE	surface	True	surface	True	20400944
+Gabra1	P62812	canonical	True	937AE7AE8132C3489CD22F8955FD14A1	intracellular+surface	True	surface	True	16380713;16945976;25422464;25579817
+Gabra2	P26048	canonical	True	CE3F4958A76C20ADB9E9973A1EF3FA75	intracellular+surface	True	surface	True	11528422;28978485
+Gabra3	P26049	canonical	True	7BD09B4B7B2F8838B200100DB22E8067	surface	True	surface	True	
+Gabra4	Q9D6F4	canonical	True	6325FF73E03B2DB5C17E5FA468E6D31A	surface	True	surface	True	17005728
+Gabra5	Q8BHJ7	canonical	True	92599667790C323959997C33CA5915BD	surface	True	surface	True	
+Gabra6	P16305	canonical	True	E33AE15C3CB9C0A6EF27BC5B328640DA	surface	True	surface	True	
+Gabrb2	P63137	canonical	True	C0BE20519D342E95F7E8B93F0BD54296	intracellular+surface	True	surface	True	
+Gabrb3	P63080	canonical	True	48C0DE17A98A4E0030662007239527B6	intracellular+surface	True	surface	True	28978485
+Gabrd	P22933	canonical	True	EB57B871B10DDDE3FB819D6AE7680A4A	surface	True	surface	True	
+Gabrg2	P22723	canonical	True	D46575ACBA2DE688DC63E3826E318E58	intracellular+surface	True	surface	True	17151279;18281286;25172774;28279354
+Gabrq	Q9JLF1	canonical	True	921BB2333287E57EEEA2B444F358220F	surface	True	surface	True	
+Gal	P47212	canonical	True	0CF1E63DD06799361F17C9FBDE842522	secreted	True	secreted	True	
+Galp	Q810H5	canonical	True	4EE9612C7DA56D68F308100FEEBFA629	secreted	True	secreted	True	
+Galr1	P56479	canonical	True	03E1609486559AB371A8D020E6004654	surface	True	surface	True	
+Galr2	O88854	canonical	True	3131DAB48FF1EF75848538B07985B0F1	surface	True	surface	True	
+Galr3	O88853	canonical	True	B7CA2E022A37F508A5EA29DDC028DEEB	surface	True	surface	True	
+Gas1	Q01721	canonical	True	235687AD26216AEE8678F9DDBBE2CC12	surface	True	surface	True	21664576
+Gas6	Q61592	canonical	True	B24459F863F5CCC2F7A56888BC063C9F	secreted	True	secreted	True	
+Gast	P48757	canonical	True	FAC6335F931D9B5FA9293E373E9AA28D	secreted	True	secreted	True	
+Gcg	P55095	canonical	True	7FCCCF9B2EE40041A3A265BBDF26A628	secreted	True	secreted	True	22037645
+Gcgr	Q61606	canonical	True	405DD5E5B8B0A9AD92A682B28C7838BD	surface	True	surface	True	12552113
+Gdf1	P20863	canonical	True	751427A3726832C6679D549284C1FD79	secreted	True	secreted	True	
+Gdf10	P97737	canonical	True	B6E3AB4D83B39AE68AB9783EDD1E8D1E	secreted	True	secreted	True	21712809
+Gdf11	Q9Z1W4	canonical	True	A4A419A05465AC9EFFCC5D41BA3F390B	secreted	True	secreted	True	
+Gdf15	Q9Z0J7	canonical	True	854BDDE0F7559A628AF73652FE1D202A	secreted	True	secreted	True	28572090;29046435;32694673;35202387;36001956;36465107
+Gdf2	Q9WV56	canonical	True	C6760F9180CCF7B9A391F33627BD8411	secreted	True	secreted	True	
+Gdf3	Q07104	canonical	True	2F73E88387F3F72763AD3E7BD71AAE94	intracellular+secreted	True	secreted	True	
+Gdf5	P43027	canonical	True	14FB08791791C1394F6393A244586D5C	secreted+surface	True	secreted	True	
+Gdf6	P43028	canonical	True	7B49B29755624AFD8D9094AD86CC27F1	secreted	True	secreted	True	
+Gdf7	P43029	canonical	True	F622BF3197371BFD0A9BCB504A1ECB9C	secreted	True	secreted	True	
+Gdf9	Q07105	canonical	True	A469709AD50A534B65C6A9CCE431CFCE	secreted	True	secreted	True	
+Gdnf	P48540	canonical	True	B7BC88EE82E553A806E2A72351866145	secreted	False		False	
+Gfra1	P97785	canonical	True	AAEC3DCF38D6D27FFBEC47450D6B2BF8	intracellular+surface	True	surface	True	
+Gfra2	O08842	canonical	True	57A3B965749DEE351A0ADF47ABD00162	surface	True	surface	True	9182803
+Gfra3	O35118	canonical	True	D27299F261CC45ED8E95068D7F57BBC5	surface	True	surface	True	
+Gfra4	Q9JJT2	Q9JJT2-1	True	6FBF8A676026DEAD58436BB4AB758C52	surface	True	surface	True	10860579
+Gfra4	Q9JJT2	Q9JJT2-4	False	330EA9687376E7EBC2617B412B048FB2	surface	True	intracellular	False	10860579
+Gfra4	Q9JJT2	Q9JJT2-3	False	FFB24964C879B12CF83461BA1E431981	secreted	True	secreted	True	10860579
+Gfra4	Q9JJT2	Q9JJT2-6	False	8C5EE0FE54AA163ACC1428732F5C23FC	secreted	True	intracellular	False	10860579
+Gh	P06880	canonical	True	7BABECC6E480ABEA11450EA477B41920	secreted	True	secreted	True	
+Ghr	P16882	canonical	True	49EE0A6699751E0BDBD38DF06970FB03	surface	False		False	
+Ghrh	P16043	canonical	True	D27AB5AF0FDCE3D5D2C02A9C923E9976	secreted	True	secreted	True	
+Ghrhr	P32082	canonical	True	B12C1C7D5A340FE078AA2E9B0E2CB131	surface	True	surface	True	
+Ghrl	Q9EQX0	canonical	True	14D73DE35770CDC180FF527FEA9B4393	secreted	True	secreted	True	10930375
+Ghsr	Q99P50	canonical	True	FF7A0063FBD7099813E66A7F29EE933B	surface	True	surface	True	
+Gip	P48756	canonical	True	11097626655B5AC860EB25C2D2607F4D	secreted	True	secreted	True	
+Gipr	Q0P543	canonical	True	51328E0AA76FF84167927FCD74EC65AB	surface	True	surface	True	
+Gja1	P23242	canonical	True	12908BB3AD70FDA854C2DF669913F2C4	intracellular+surface	True	surface	True	18079109;20940304;26403541;28507509;29959233
+Gja3	Q64448	canonical	True	D77E1728F3BCE7AF912A10891EC53706	surface	True	surface	True	
+Gja5	Q01231	canonical	True	E96103115CB19437029E161AA60E508B	surface	True	surface	True	
+Gja6	Q6S5G4	canonical	True	549FB84BBC97D9CA0F10529EB95AC530	surface	True	surface	True	
+Gjc1	P28229	canonical	True	B36B233C78A7D3A32AC5D4FCC48856AC	surface	True	surface	True	
+Glg1	Q61543	canonical	True	F6B7831C04D6567CD80FBA2500B10928	intracellular+surface	True	surface	True	9099943
+Glp1r	O35659	canonical	True	3231979AFF8DEB94007257E7B03BEBFC	surface	True	surface	True	9568699
+Glp2r	Q5IXF8	canonical	True	AF1769B223EECFC513AEEFCE5CE50BC2	surface	True	surface	True	
+Glra1	Q64018	canonical	True	ACE01E331E2CB7B9C2A5917634993E4D	intracellular+surface	True	surface	True	12975813;16672662;17114051;24801766;9145798
+Glra2	Q7TNC8	canonical	True	3D82A1324C8AE5D2B133883A0DC95CC9	surface	True	surface	True	15329889
+Glrb	P48168	canonical	True	B8FBE30FF39FA7127CFF2F21A34A0A97	intracellular+surface	True	surface	True	12809985;19723286;22592841
+Glycam1	Q02596	canonical	True	6680D0ED87301477287E45F605523C53	surface	True	secreted	False	
+Gnrh1	P13562	canonical	True	40A1F476A9DF724D0E81550BCBD4E50C	secreted	True	secreted	True	37189369
+Gnrhr	Q01776	canonical	True	37C8283B2FF1892DB537912EAA0BCC51	surface	True	surface	True	
+Gp1ba	O35930	canonical	True	4992CBC284103F38C2577C25D40A2F3D	surface	True	surface	True	
+Gp1bb	P56400	canonical	True	DD3CABA888A1754CA9177FAF64A2D9A1	surface	True	surface	True	
+Gp5	O08742	canonical	True	9B5379B31291B81E49DD48091C61D7E9	surface	False		False	
+Gp6	P0C191	canonical	True	1C8B7095F6B5A9F8791BF76090211A15	surface	True	surface	True	24368846
+Gp9	O88186	canonical	True	2AF1706FA20057709AC1CAEA2B02473A	surface	True	surface	True	
+Gpc4	P51655	canonical	True	5DE903DF3E821C6AFF6B4BCB1665AFEA	surface	True	surface	True	
+Gper1	Q8BMP4	canonical	True	EC65E041F5A294B42BF3B04F670F3897	intracellular+surface	True	surface	True	
+Gpr19	Q61121	canonical	True	F374515D02789205951B4FB02F68CE60	surface	True	surface	True	
+Gpr37	Q9QY42	canonical	True	86CD8ED919815BA56CB4CDE5ADBACE16	intracellular+surface	True	surface	True	
+Gpr37l1	Q99JG2	canonical	True	3DA7E48C36F3D44B1BF1E604BB73C238	surface	True	surface	True	24062445;27072655
+Gpr55	Q3UJF0	canonical	True	1483D9A8EF3B37618A2403C9F940BDDF	surface	True	surface	True	
+Gpr83	P30731	canonical	True	A932B6FA0964F30FFA72D894482DA043	surface	True	surface	True	27117253
+Grem1	O70326	canonical	True	4D465F66124EC1A0AB79808A37A5D6C6	secreted	True	secreted	True	
+Grem2	O88273	canonical	True	27F4C5413165D5D29BDC752430418345	secreted	True	secreted	True	
+Gria1	P23818	canonical	True	A436116BB95CD0CC6006E6B494BC210B	intracellular+surface	True	surface	True	21172611;28334377;28642476;31651360
+Gria2	P23819	canonical	True	757D7279E9381B9893B5E30AEA0972A1	intracellular+surface	False		False	20547133
+Gria3	Q9Z2W9	canonical	True	E692A238704FBA97662EDB976AD8688D	intracellular+surface	True	surface	True	
+Gria4	Q9Z2W8	canonical	True	D18A6950A1DE3A89A2C8C653E598817D	surface	True	surface	True	
+Grid2	Q61625	canonical	True	18EFF2BC3C8A0A517BA5E9CF808EBDA6	surface	True	surface	True	24357660
+Grik1	Q60934	canonical	True	FF429C65FE230985EF8BCF9177CCB34B	surface	False		False	
+Grik2	P39087	canonical	True	20826118B175BB0F1B92B7BD7E6616D6	surface	True	surface	True	17620617
+Grik3	B1AS29	canonical	True	053F0570B5F8FE3251A42A9B76CE67D1	surface	True	surface	True	17620617
+Grik4	Q8BMF5	canonical	True	83D59379F9E75425225CABA874E7D4DA	surface	True	surface	True	12954862
+Grik5	Q61626	canonical	True	3D848AFF1456339322DE3D5089D4FAE8	surface	True	surface	True	12954862
+Grin1	P35438	canonical	True	DA06D2689A92EAF93B89B271A55919DE	intracellular+surface	True	surface	True	12008020;1532151;26041915;36058615;37142655;8060614
+Grin2a	P35436	canonical	True	99E1F8F8D01B2B42C6B042F47A56EFCB	intracellular+surface	True	surface	True	1374164;28469074
+Grin2b	Q01097	canonical	True	E4F8A767E000DF2A8996C8F1902A5D42	intracellular+surface	False		False	10846156;1377365;26912815;31424425
+Grin2c	Q01098	canonical	True	BF800930A6AA39E090F9EEC1A0701B33	surface	True	surface	True	1377365
+Grin2d	Q03391	canonical	True	BF77A7F68751D4BBC561DA3EEE27DEF1	surface	True	surface	True	1385220;8774946
+Grm1	P97772	canonical	True	2E07F54C9C60FE3BD71C701672E20294	surface	True	surface	True	27276689;33488348
+Grm2	Q14BI2	canonical	True	BF8A545C0BB543B833F6FF1AF2C63C81	surface	True	surface	True	
+Grm3	Q9QYS2	canonical	True	8F2F9395167CDB96A59C4C319CDD7465	surface	True	surface	True	
+Grm4	Q68EF4	canonical	True	745C003F985D736701CB167C9EE3E575	surface	False		False	
+Grm5	Q3UVX5	canonical	True	7843545488E234E42916E8808D1F027F	surface	True	surface	True	
+Grm6	Q5NCH9	canonical	True	7D43CBD8E2F14219826E2FAB77BF813B	intracellular+surface	True	surface	True	21832182
+Grm7	Q68ED2	canonical	True	D7A53F35C91ABB12AB53611FAE5F3C80	surface	True	surface	True	
+Grm8	P47743	canonical	True	2418AD3838CF37174949B4E79000FC42	surface	True	surface	True	
+Grn	P28798	canonical	True	C5C0A4E00C4AF8EB4AD0BC7433BEE954	intracellular+secreted	True	secreted	True	27789271;28073925;28541286;8496151
+Grp	Q8R1I2	canonical	True	2D84BD23BE6C0D1B25629BBE34B47823	intracellular+secreted+surface	True	secreted	True	26855425
+Grpr	P21729	canonical	True	2ADD34178039354EDBA07745DC673BCC	surface	True	surface	True	1671171;1707129
+Guca2a	P33680	canonical	True	1E0E0FE36EBB2A36BB671E8FE46ED88B	secreted	True	secreted	True	
+Guca2b	O09051	canonical	True	0433C5D8F9CFB0E159AB3E275A269770	secreted	True	secreted	True	
+Gucy2c	Q3UWA6	canonical	True	FD353C59B981C4E32B541947ACD115A1	intracellular+surface	True	surface	True	
+Gzma	P11032	canonical	True	3103BE4E11F89CA6E81F67AB6ADA48AE	intracellular+secreted	True	secreted	True	3555842
+H2-Aa	P01910	canonical	True	ED04B3CA442CFC011D08321F4C7BC924	surface	False		False	
+H2-Ab1	P01921	canonical	True	139147BDB06E6D9994D9BC7081F415B7	surface	False		False	
+H2-D1	P14426	canonical	True	2C4743D211C6D4804F20FF20759DE0C5	surface	False		False	
+H2-DMa	P28078	canonical	True	C98371671E3ADD5BB0C00A17C4752797	intracellular	False		False	
+H2-DMb1	P35737	canonical	True	40217464C2EA9CC27B0F3DD26D451A76	intracellular	False		False	7584146
+H2-Ea	P01904	canonical	True	606431BCAD01F8C5C8DCEEDA31BA01AA	surface	False		False	
+H2-Eb1	P04230	canonical	True	EEF5704070A2C9363EA79FCA51014F26	surface	False		False	
+H2-K1	P01901	canonical	True	3B0C8324DF90D5BC5C66E53DA4ECBACA	surface	True	surface	True	
+H2-L	P01897	canonical	True	5690D7C4727E2FE332D1178F8DBEB3FA	surface	False		False	
+H2-Q10	P01898	canonical	True	401C28F7499D01548A2753C907C4C0C2	surface	True	surface	True	
+H2-Q7	P14429	canonical	True	2E017B712FA9829E87D6B898A77A0D32	surface	True	surface	True	
+H2-Q8	P14430	canonical	True	658FCC47E36132D8120823B5357673B3	surface	False		False	
+H2-Q9	P14431	canonical	True	D11E8F53FD4C28916F6B66029E850BC3	surface	False		False	
+H2-T23	P06339	canonical	True	F425F63C023E4F166D3CFAE5BC566084	surface	True	surface	True	
+H2-T3	P14432	canonical	True	7B7A9DB7F2A1D252C74B5A27146C1C72	surface	False		False	
+H60b	B1B212	canonical	True	3E14797535056687AB74C18809DEB9E1	surface	True	surface	True	18209064
+H60c	B1B213	canonical	True	15F3F58DEE55C7C5D0B3B7A1FDD97C7F	surface	True	surface	True	18209064
+Havcr2	Q8VIM0	Q8VIM0-1	True	7F4561497BABB0424620F16253DDD0B3	surface	True	surface	True	
+Havcr2	Q8VIM0	Q8VIM0-2	False	A00C101378BF7F530A4EA22DC366A606	secreted	False		False	14556006
+Hc	P06684	canonical	True	BAC071F8C7E73E511DA8DCD89579F96C	secreted	True	secreted	True	
+Hcrt	O55241	canonical	True	BD4BD659A4E140F16EB8388880236424	intracellular+surface	True	secreted	False	
+Hcrtr1	P58307	canonical	True	044A95A3200423345362D8322C62832D	surface	True	surface	True	
+Hcrtr2	P58308	canonical	True	990157127F09083E06AD3EBBAA7D4C36	surface	True	surface	True	
+Hcst	Q9QUJ0	canonical	True	9226D6C38B0966ACEA9087034138943D	surface	True	surface	True	17100879
+Hhip	Q7TN16	canonical	True	919E35C24FDCA9378FB6A4C7FF3D3489	secreted+surface	True	secreted	True	10050855
+Hrh1	P70174	canonical	True	FFBD655A4FC80481538A3CB2E31EC868	surface	True	surface	True	8917588
+Hrh2	P97292	canonical	True	27C93D04CB41ED27EC187A38A681D5E2	surface	True	surface	True	
+Hrh3	P58406	canonical	True	E71544E573283BEA6345ABB74D96FB42	surface	True	surface	True	
+Hrh4	Q91ZY2	canonical	True	060DA2CF18F5C2FD6B37C607FCE0BAC6	surface	True	surface	True	
+Hsp90aa1	P07901	canonical	True	3DFDFDBE3590A3C27B684DE37560622E	intracellular+surface	True	intracellular	True	11751894;22431752;27496612;27686098
+Hspg2	Q05793	canonical	True	4C88E2DD1ED5307EC68A3FFF90656A21	secreted	False		False	
+Htr1a	Q64264	canonical	True	8B6D058C5383B19D219007E3FF876B31	surface	True	surface	True	8254366
+Htr1b	P28334	canonical	True	1913848BED4545B3FE23009337E2AD89	surface	True	surface	True	1557407;17325130
+Htr1d	Q61224	canonical	True	4D7DC4A5C1A6762B4268A8CCF63C0D88	surface	True	surface	True	
+Htr1f	Q02284	canonical	True	313F9DC78B0A50584E68AC68A2B1C55B	surface	True	surface	True	1328180
+Htr2a	P35363	canonical	True	20CD2AB9027D869E694F2BB2059D0A9A	intracellular+surface	True	surface	True	11960784;21645528
+Htr2b	Q02152	canonical	True	73C8E279C6EA346A03BA59DA0FF74828	surface	True	surface	True	1426253;17325130;18337424
+Htr2c	P34968	canonical	True	EE0EBECCCDDFCD5AFFE11ED1A6368F73	surface	True	surface	True	
+Htr3a	P23979	canonical	True	AA7951FA7D96A380C3CB3F480722F0B0	surface	True	surface	True	25119048
+Htr3b	Q9JHJ5	canonical	True	AA48701D503D372805C397B0DFAA7996	surface	True	surface	True	
+Htr4	P97288	canonical	True	8AB795D41060F40FDCC184B02F676BA8	intracellular+surface	True	surface	True	15466885
+Htr5a	P30966	canonical	True	A08E51438D5E54B44B75E13CB1243648	surface	True	surface	True	
+Htr6	Q9R1C8	canonical	True	9EC12EC7449CCD9F8A8BC4D346527D29	surface	True	surface	True	
+Htr7	P32304	canonical	True	A0E7061AFAA72BEE7B66149849422422	surface	True	surface	True	
+Iapp	P12968	canonical	True	6B52011B7E1BAF45E3854994A653D7BA	secreted	True	secreted	True	
+Ibsp	Q61711	canonical	True	2BF3C226F55354508DC4197F1704A84E	secreted	True	secreted	True	
+Icam1	P13597	canonical	True	778B22E29357CCA02A795BE476B0A867	surface	True	surface	True	
+Icam2	P35330	canonical	True	3FFFFD3A8F8EBA2FA7635497A8B5E88B	surface	True	surface	True	9472040
+Icam5	Q60625	canonical	True	30917A74E89460266DBCC79242F73107	surface	True	surface	True	22187327;23897576
+Icos	Q9WVS0	canonical	True	4E58A4638D80EB18B30DF954199263B4	surface	True	surface	True	
+Icosl	Q9JHJ8	canonical	True	D2018414D7E93DBB1228086015A0BD1A	surface	True	surface	True	10549624;10657606;11390480
+Icosl	Q9JHJ8	Q9JHJ8-2	False	3FFB2DCEF70964E0C6E19EE7518E434A	surface	False		False	11390480
+Ifna1	P01572	canonical	True	DDBF093E46C920CF3E2FF6BE5686DE29	secreted	True	secreted	True	
+Ifna11	Q61716	canonical	True	03211729EBAA15FFE9A0F2B2271B30E3	secreted	True	secreted	True	
+Ifna12	Q80SS5	canonical	True	70F5B82436EA10D85497359325353602	secreted	True	secreted	True	
+Ifna13	Q80SU4	canonical	True	CF4500333CE6B38706ADCDF6FCD07E79	secreted	True	secreted	True	
+Ifna2	P01573	canonical	True	D7DAA5DE15193135E51B7E498675260D	secreted	False		False	
+Ifna4	P07351	canonical	True	2A4BFC035B49470BD30320E141A3E0E3	secreted	True	secreted	True	
+Ifna5	P07349	canonical	True	4B59D994BA6F68169E39A5A4449924D6	secreted	False		False	
+Ifna6	P07350	canonical	True	5C46FE7598FB21C5C1725697274F5D1C	secreted	False		False	
+Ifna7	P06799	canonical	True	A22260BA283D0A6CF71FE23D2769E2DF	secreted	False		False	
+Ifna9	P09235	canonical	True	53A274E03258740D2F935E75DCFC8A27	secreted	True	secreted	True	
+Ifnar1	P33896	canonical	True	52888BD610A8BF912E7B719247B499D5	intracellular+surface	True	surface	True	14532120;1533935;24075985
+Ifnar2	O35664	O35664-1	True	5D9F8DFB52AA4F0F2F2F7FA7FC662F65	surface	True	surface	True	9295335;9322767
+Ifnar2	O35664	O35664-2	False	C6CB2B07739614487C2E63A72E356209	secreted	True	secreted	True	9322767
+Ifnar2	O35664	O35664-3	False	4B535967F86C9E4CC22E9872DB410CA4	secreted	True	secreted	True	9295335;9322767
+Ifnb1	P01575	canonical	True	2A95ECF376F3E27FDDFDF850AEA55B76	secreted	True	secreted	True	
+Ifne	Q80ZF2	canonical	True	34E400AB8E6444BF2700C064851F07BF	secreted	True	secreted	True	
+Ifng	P01580	canonical	True	791578F55B65CF7305F5E8C3C39380F4	secreted	True	secreted	True	
+Ifngr1	P15261	canonical	True	0DC2D557A182F2C229D93C2162F2B184	surface	True	surface	True	2137461;2530216;2530582;2531896;2532365
+Ifnk	Q7TSL0	canonical	True	B6CD98B0683BFC29CB3DD49F45481C6F	secreted	True	secreted	True	
+Ifnl2	Q4VK74	canonical	True	1D5BB4DE1794B43CB39AE9DF2CC77227	secreted	True	secreted	True	
+Ifnl3	Q8CGK6	canonical	True	9837DBAA4B1297838D53FE37758D1D7D	secreted	True	secreted	True	
+Ifnlr1	Q8CGK5	canonical	True	9BD5CF76EB7889524B485EDA42CCE3F0	surface	True	surface	True	
+Igf1	P05017	canonical	True	175DC04BDE6876EF3C0F66AB55927FAB	secreted	True	secreted	True	21496647
+Igf1r	Q60751	canonical	True	761AF9B3A560F431EBF281D3C366E0E9	surface	False		False	
+Igf2	P09535	canonical	True	34628C7407A0341D2986B17D8CC2C0AA	secreted	True	secreted	True	28522536
+Igf2r	Q07113	canonical	True	433AC1CF0D5CEFD92B8A09588678F8DB	intracellular	True	surface	False	
+Igfbp1	P47876	canonical	True	EBEF0D4732A31E72394263198D6E361F	secreted	True	secreted	True	
+Igfbp2	P47877	canonical	True	0442B6240F3436F25CE659F7F526261F	secreted	True	secreted	True	
+Igfbp3	P47878	canonical	True	AE9E4AE9F802E1ED250EBB0532B4404B	secreted	True	secreted	True	
+Igfbp4	P47879	canonical	True	106F2A4D70957B8D4A935C44C867C993	secreted	True	secreted	True	
+Igfbp5	Q07079	canonical	True	83F68552642E3BD30E6EF8D37F4A49BA	intracellular+secreted	True	secreted	True	26854565
+Igfbp6	P47880	canonical	True	95A8E1754226606C8252502B26E9B4A2	secreted	True	secreted	True	
+Igfl3	Q6B9Z0	canonical	True	3D72A50ED89F5609E220A43C766FA774	secreted	True	secreted	True	21454693
+Igflr1	Q3U4N7	canonical	True	527089F16A1256E86231C8A6261ED18D	surface	True	surface	True	21454693
+Ighm	P01872	P01872-1	True	3AA2A49266D7888381A08FC76FBDB737	secreted	False		False	10899913;11062505
+Ighm	P01872	P01872-2	False	BAD72485539B6AF3B71D08B741001C1A	surface	False		False	10899913
+Igsf11	P0C673	canonical	True	D971D715FD3B7A3037952CDB605D7621	surface	True	surface	True	
+Il10	P18893	canonical	True	897993F672EED028CABF72A5CB72CFDA	secreted	True	secreted	True	
+Il10ra	Q61727	canonical	True	A5401BA0DF91E69A4835FCBB82176F37	intracellular+surface	True	surface	True	
+Il10rb	Q61190	canonical	True	47C1C346D9E4A67960B786D0403DD714	surface	False		False	
+Il11	P47873	canonical	True	1E5BC98A0989EFD24CA2A96E5D0A1E5B	secreted	True	secreted	True	22253262
+Il11ra2	P70225	canonical	True	65F8AC25101FCB790E4331AD257B5AE0	surface	True	surface	True	
+Il12a	P43431	canonical	True	1AF3F9B673031C53A26731487F575AB6	secreted	True	secreted	True	1350290;34374750
+Il12b	P43432	canonical	True	48C89DB386A4ACCFB5439346C955D76F	secreted	True	secreted	True	34374750
+Il12rb1	Q60837	canonical	True	F59724B717030EAC9D845DF07267CF3F	surface	True	surface	True	
+Il12rb2	P97378	canonical	True	79EC5E3DC949F4D4AD83938144F1C72C	surface	True	surface	True	
+Il13	P20109	canonical	True	3481C93287EB5BEAD469C85B4287ACFB	secreted	True	secreted	True	
+Il13ra1	O09030	canonical	True	8E36B274B48FF1EBFFF59D64C2412B62	surface	True	surface	True	
+Il13ra2	O88786	O88786-1	True	ADE03965D1497AD6D882C353415BBDC3	surface	True	surface	True	
+Il13ra2	O88786	O88786-2	False	90964A5C81DBC8C49FAB8895FD08A72A	secreted	False		False	
+Il15	P48346	canonical	True	E0E600BA487C339ECEB27145F3030A3F	secreted	True	secreted	True	
+Il15ra	Q60819	canonical	True	4BC6AFF8799DECBF02BEE69CF86C1A0D	intracellular+surface	True	surface	True	
+Il16	O54824	canonical	True	CD9DCE5CA5B83340101E3913F377C5D3	intracellular+secreted	True	secreted	True	10479680
+Il16	O54824	O54824-2	False	DAF2E2AB233D44AB9C2E46CE0439F98A	intracellular	True	secreted	False	
+Il17a	Q62386	canonical	True	32923D958C3FAE650F6D9545AD92C208	secreted	True	secreted	True	18025225
+Il17b	Q9QXT6	canonical	True	5727CB16FF9C0D90F81F7810457F357F	secreted	True	secreted	True	
+Il17c	Q8K4C5	canonical	True	09487E0949715712B768176E7F5DF8E9	secreted	False		False	
+Il17f	Q7TNI7	canonical	True	106ABBFD67EBF857CE1444654E1A667A	secreted	True	secreted	True	18025225
+Il17ra	Q60943	canonical	True	6F5D0CC0F7F25EAC81B5215E18F63EE8	surface	True	surface	True	17911633
+Il17rb	Q9JIP3	Q9JIP3-1	True	89A1F4D63DC40E659F570EEA638D9CDA	surface	True	surface	True	
+Il17rb	Q9JIP3	Q9JIP3-2	False	4607852F9DF4925DBE1883FF09973641	secreted	False		False	
+Il17rc	Q8K4C2	Q8K4C2-3	True	943161741791F5895AB776B70BEB65C1	surface	False		False	17911633
+Il17rc	Q8K4C2	Q8K4C2-4	False	E9CFE41EDD0A90EA4CD41C77EF2F8298	surface	False		False	17911633
+Il17rc	Q8K4C2	Q8K4C2-1	False	5837CDAF2B8B659EB99AA96E11B01490	surface	True	surface	True	17911633
+Il17rc	Q8K4C2	Q8K4C2-5	False	B5DEDD166CD990A2BE2AF43A207C63B8	surface	False		False	17911633
+Il17rd	Q8JZL1	canonical	True	7E6644C3EFB3BFC6F8973FB5E3CE3F7E	intracellular+surface	True	surface	True	
+Il17re	Q8BH06	Q8BH06-1	True	213F3480FBC5A141D7780ABA82A8A4E4	surface	True	surface	True	
+Il17re	Q8BH06	Q8BH06-2	False	B475E65057562EAEA670AF6A904CA813	secreted	True	secreted	True	
+Il17re	Q8BH06	Q8BH06-3	False	1942DBF51133FE14E9780A01A32D7110	secreted	True	secreted	True	
+Il17re	Q8BH06	Q8BH06-4	False	4F66A7F4F31759FF177F58988F43F1E7	intracellular	True	intracellular	True	
+Il17re	Q8BH06	Q8BH06-5	False	79DB92599AA56D723D987F555CC2BA04	intracellular	False		False	
+Il18	P70380	canonical	True	E33E3E2C93DBD497E10F33CDB35F8822	intracellular+secreted	True	secreted	True	30392956
+Il18r1	Q61098	canonical	True	470D8054FF0DE6A8A33F3B854477C6FF	surface	True	surface	True	
+Il18rap	Q9Z2B1	canonical	True	08105D3C1320D84FB6850FCB4A66B9A4	surface	True	surface	True	
+Il19	Q8CJ70	canonical	True	3FD235B77CD5CD796C63E2DC13604B00	secreted	True	secreted	True	
+Il1a	P01582	canonical	True	50214918B1B2A38658B20299967959EA	intracellular+secreted	True	secreted	True	
+Il1b	P10749	canonical	True	BA826E8FA1EA13BBA0FBAB9C551C4376	intracellular+secreted	True	secreted	True	17284521;17641058
+Il1f10	Q8R459	canonical	True	B45242A1E4F69AC2909D7C1396D9E968	intracellular+secreted	True	secreted	True	
+Il1r1	P13504	canonical	True	4F5D409DA6D9BE3F901DF5431D0F08AF	secreted+surface	True	surface	True	
+Il1r2	P27931	canonical	True	BA1AD108C6B035994C5ABA2C789BB577	secreted+surface	True	surface	True	
+Il1rap	Q61730	Q61730-1	True	CD437ADBDA54219BB3B02134DBE46A05	surface	True	surface	True	
+Il1rap	Q61730	Q61730-2	False	65E71DD552AA3D7928D0AEE525E4DCEF	secreted	True	secreted	True	
+Il1rl1	P14719	canonical	True	9C0F89560421D8D93B1F6296EFEB540E	surface	True	surface	True	
+Il1rl1	P14719	P14719-2	False	EAACDD330280B58F7CB204A6076B4F77	secreted	True	secreted	True	
+Il1rl2	Q9ERS7	canonical	True	0120F65743FC144E6CEDD7964C4D0BAD	surface	True	surface	True	
+Il1rn	P25085	P25085-1	True	4FDA9DE7C3552CA692BB859025CFCA93	secreted	True	secreted	True	
+Il1rn	P25085	P25085-2	False	A6173179AE758DDFF328FBCBB75678EE	intracellular	True	intracellular	True	
+Il2	P04351	canonical	True	DCC3FBB777BEB714D18EA0892813EC8A	secreted	True	secreted	True	
+Il20	Q9JKV9	canonical	True	9E0C9601A83DFAC7A7501ACA3CD7FACC	secreted	True	secreted	True	
+Il20ra	Q6PHB0	canonical	True	9AFF591AC40EC0527D56D4CE60CDB902	surface	True	surface	True	
+Il21	Q9ES17	canonical	True	F74A79B5EBBFE4D66AE07EB0DEF98B93	secreted	True	secreted	True	11970879
+Il21r	Q9JHX3	canonical	True	55372E39FD60E31E3B95D6F828169167	surface	True	surface	True	
+Il22	Q9JJY9	canonical	True	4F298593C91DF60D6C2A5DC7531D2C45	secreted	True	secreted	True	
+Il22ra1	Q80XZ4	canonical	True	F654BD7477DFF8E9ECE17A3339BB41BF	surface	True	surface	True	
+Il23a	Q9EQ14	canonical	True	C456392FA81C142FAB3E68FE651D8BCA	secreted	True	secreted	True	11114383
+Il23r	Q8K4B4	canonical	True	66EB5D827A86999156231C14908AF5B4	surface	True	surface	True	
+Il24	Q925S4	Q925S4-1	True	831BA50DBE38AAE15212E62E3AF09BAF	secreted	True	secreted	True	18708357
+Il24	Q925S4	Q925S4-2	False	E91C685D1BA9984AFA4F7C96866AFBBA	intracellular	True	secreted	False	18708357
+Il25	Q8VHH8	canonical	True	C33CC65703D3A9D09E66814A943D39E4	secreted	True	secreted	True	
+Il27	Q8K3I6	canonical	True	48C7AE9BF09A8787F5E68B8D2C19DE3E	secreted	True	secreted	True	12121660
+Il27ra	O70394	canonical	True	CB1775D6724E82DD8794E6B72582DD37	surface	True	surface	True	
+Il2ra	P01590	canonical	True	7EA9626616455BCB518ADFF445B1154A	surface	True	surface	True	
+Il2rb	P16297	canonical	True	29558543153A5599087CFE68C52205AE	surface	True	surface	True	
+Il2rg	P34902	canonical	True	A180B31BABBDF7B1E1765F38836AD759	surface	True	surface	True	
+Il3	P01586	canonical	True	2490AA480076372632A0BCC5EA158612	secreted	True	secreted	True	
+Il31	Q6EAL8	canonical	True	0C349C9D347D38DA77AA920D78BB07F0	secreted	True	secreted	True	
+Il31ra	Q8K5B1	canonical	True	59BA4733425E88E1035320247F3C1885	surface	True	surface	True	25381841;25847241
+Il33	Q8BVZ5	canonical	True	58FF9C45DF9BA2581D5240FC7AA01A30	intracellular+secreted	True	secreted	True	29045903;34644537;35749514;35794369
+Il34	Q8R1R4	canonical	True	0B1719D08A0167A35F1DD0390C3F8E37	secreted	True	secreted	True	
+Il36a	Q9JLA2	canonical	True	DB3E7971E6AE37FB8ADAF9AD3F822489	intracellular+secreted	True	secreted	True	
+Il36b	Q9D6Z6	canonical	True	80DE7121D7DA829DCD424B1AA4C719EF	intracellular+secreted	True	secreted	True	19717513
+Il36g	Q8R460	canonical	True	203F7C91FEEE08EB42809EFF435A59EA	intracellular+secreted	False		False	
+Il36rn	Q9QYY1	canonical	True	9ACC330426C3646554D53B48CF2C1FA6	intracellular+secreted	True	secreted	True	
+Il3ra	P26952	P26952-1	True	D6AC7253EAA6C1C4544F6FE5A15AAD12	surface	True	surface	True	
+Il3ra	P26952	P26952-3	False	55348A6B7C64B3E8ED2C666BFDF694AF	intracellular	True	surface	False	
+Il4	P07750	canonical	True	38A5153BC8795B027000E3AA1B273A2A	secreted	True	secreted	True	
+Il4ra	P16382	canonical	True	02F4BD466A716A53ADF4C1BE66883F7F	surface	True	surface	True	
+Il4ra	P16382	P16382-2	False	2225F944868D66FD009A69571432FCCC	secreted	True	secreted	True	
+Il5	P04401	canonical	True	FB3374AC3E90FA81F52797457618CDCE	secreted	True	secreted	True	32211550
+Il5ra	P21183	canonical	True	C2655F685ED170D1702158755F49806F	surface	True	surface	True	
+Il6	P08505	canonical	True	3D56F5A169FA218BD2D614FD5569F314	secreted	True	secreted	True	27893700
+Il6st	Q00560	canonical	True	A5C25306F9A089F227EF14018A274E18	surface	True	surface	True	
+Il7	P10168	canonical	True	9688A45D1D784E1839C7FD836ADE7ACE	secreted	True	secreted	True	
+Il7r	P16872	canonical	True	6A2958492E1484C4D2322EE22E17F77F	surface	True	surface	True	
+Il9	P15247	canonical	True	8B2462302679FE08ABF8ECC513E06529	secreted	True	secreted	True	
+Il9r	Q01114	canonical	True	B4075DE68F75DF33227B1F8EB6041447	secreted+surface	True	surface	True	
+Inha	Q04997	canonical	True	3F24AA456F5A94A679E797DD86DFCBD3	secreted	True	secreted	True	
+Inhba	Q04998	canonical	True	8673EACFFE535E365B444DB54199CE6C	secreted	True	secreted	True	
+Inhbb	Q04999	canonical	True	8D21F700189225808ADD2A4B2AB288AF	secreted	True	secreted	True	
+Inhbc	P55104	canonical	True	68246C37501A03932C1A0AF760B2C2B6	secreted	True	secreted	True	
+Inhbe	O08717	canonical	True	1980312E90935F9C8CC2F18346E16F9E	secreted	True	secreted	True	
+Ins1	P01325	canonical	True	089AC0B8F491B781F99CCAD9E1AD21E3	secreted	True	secreted	True	
+Ins2	P01326	canonical	True	50A2CC8EDC4AA90E67107E4130AFE5CD	secreted	True	secreted	True	
+Insl3	O09107	canonical	True	6BA440E4CB49F159A255B082590310E1	secreted	False		False	
+Insl5	Q9WUG6	canonical	True	A5C9A6BF7FFBDD65A77F1E3B34B6A6F0	secreted	True	secreted	True	
+Insr	P15208	canonical	True	60C1C3B10907A8C89B3C6A875B7E5A82	intracellular+surface	True	surface	True	27322061
+Itga1	Q3V3R4	canonical	True	8EA3AD695F8E69139872D3AB263BED62	surface	True	surface	True	
+Itga11	P61622	canonical	True	6FAF4131B622958477485C7259DCC7C2	surface	False		False	
+Itga2	Q62469	canonical	True	49216B3566CBBAB179D66B8ACB2CD6EE	surface	True	surface	True	
+Itga2b	Q9QUM0	canonical	True	3AC2212701FFA6CA6B39E58C7388F177	surface	True	surface	True	
+Itga3	Q62470	canonical	True	14B920DDD2D35EAD7D945C1D76152BBD	surface	True	surface	True	
+Itga4	Q00651	canonical	True	EC90FC566F4A38A62E8C47B2B4F349DC	surface	False		False	
+Itga5	P11688	canonical	True	5434AD1E69AA6330DBA2B6069DB23626	surface	True	surface	True	
+Itga6	Q61739	canonical	True	E695530711E81E9FF7FD69CED17A9509	surface	True	surface	True	
+Itga7	Q61738	canonical	True	DD25BA64A98C9A4A9A83D97B3EC4BDC4	surface	False		False	
+Itga8	A2ARA8	canonical	True	049D5F8C819FE2F86E3FA68F9F5FC7FF	surface	True	surface	True	10742111
+Itga9	B8JK39	canonical	True	AF12E515B207876E06E8FB1F3FFF6B83	surface	True	surface	True	
+Itgad	Q3V0T4	canonical	True	EC922853BF2E69FF6C2CB312773E73BD	surface	True	surface	True	
+Itgae	Q60677	canonical	True	00B3E82B2FEBBD77C601DEF3040767FF	surface	True	surface	True	
+Itgal	P24063	canonical	True	80499B916E6C34D23E9A1C287B240714	surface	True	surface	True	
+Itgam	P05555	canonical	True	4B135AD8CEB92FD929BA86C8415BBA9C	surface	False		False	8986723;9862668
+Itgav	P43406	canonical	True	AA5C2B7898DCEB42A7CD2DD13A855B5F	surface	True	surface	True	
+Itgax	Q9QXH4	canonical	True	BB5555E8BC1F704CD41BCBD7AC36D80A	surface	True	surface	True	
+Itgb1	P09055	canonical	True	2AA685067A9B4A3C69E5E584B9F9AA0B	intracellular+surface	True	surface	True	21768292;8567725
+Itgb1	P09055	P09055-2	False	264D7802E1160F0857DFC4F706DC435B	surface	False		False	8567725
+Itgb2	P11835	canonical	True	BCB2AF76CC3EFD8909152D5AC25B4CA3	surface	False		False	
+Itgb2l	Q3UV74	canonical	True	3693C7CFB32F25BB0C23109A89BF7495	surface	True	surface	True	11461913;14662885;9535848
+Itgb3	O54890	canonical	True	67B74846B1B741DC87EF8CD100E0D48E	surface	True	surface	True	18549786;29038237
+Itgb4	A2A863	canonical	True	AC72C60D4776625E0C54ACAB2FF261C6	surface	True	surface	True	
+Itgb5	O70309	canonical	True	B4B9D664CFF9111D1255177077587B7C	surface	False		False	
+Itgb6	Q9Z0T9	canonical	True	EC5CA1F4BF4227E8AAE2E1E0A4BEB2BB	surface	True	surface	True	36268721
+Itgb7	P26011	canonical	True	A7587F235474D8C591DE35E3102C3949	surface	True	surface	True	
+Itgb8	Q0VBD0	canonical	True	D17BE74DA8E2917769FA06B1BD214507	surface	True	surface	True	
+Jag1	Q9QXX0	canonical	True	0001C5D32DCCB8E03267C370872E1694	surface	True	surface	True	
+Jag2	Q9QYE5	canonical	True	FA158E57F8C08400BB64930D7F3A2D22	surface	True	surface	True	
+Jam2	Q9JI59	canonical	True	BA9AD65C1C1032C47A094594E19C91E9	surface	True	surface	True	11036763;15372036;16093349;25817991
+Jam3	Q9D8B7	canonical	True	00A9015826FA3D634CDF9193B4D51E14	surface	True	surface	True	11053409;11739175;16093349
+Kdr	P35918	canonical	True	D220BEDA4E9E3D48F6783F50B4102AFD	intracellular+surface	True	surface	True	15673613;19635461;19668192
+Kdr	P35918	P35918-2	False	DBFB2E583E64644320BC692A1A10EBA9	secreted	False		False	
+Kir3dl1	P83555	canonical	True	8498963C02DC7EB3E978BF12BF4C789D	surface	False		False	
+Kiss1	Q6Y4S4	canonical	True	C858877FC27846C9203249478A8D9232	secreted	False		False	
+Kiss1r	Q91V45	canonical	True	00A5BD2B49F301996F8F798188E8D6BC	surface	True	surface	True	
+Kit	P05532	P05532-1	True	F258544343197EE87E0841391434250A	surface	True	surface	True	
+Kit	P05532	P05532-2	False	84DB70BC9051E6AF77FA16F2BA517FE1	surface	True	surface	True	
+Kit	P05532	P05532-3	False	A480748508BE9244808AAE36E85D5327	intracellular	False		False	
+Kitl	P20826	P20826-1	True	6B4B9AA7517B8091BC04E8BAB7656E3E	surface	True	surface	True	
+Kitl	P20826	P20826-2	False	E14173653E80456B8EE1CEBA2A712CE2	intracellular+surface	True	surface	True	
+Kl	O35082	O35082-1	True	407533D594759A6768A0FDD667513354	surface	True	surface	True	10631108;12204354;15135068;15665504;9363890
+Kl	O35082	O35082-2	False	A82EE09D5C981FFD4F4E43CB38590F8C	secreted	False		False	10631108;15135068
+Klb	Q99N32	canonical	True	FB1A3896849A7419B760ED36328ED24B	surface	True	surface	True	
+Klk14	Q8CGR5	canonical	True	13C2A606D07CDCB6F553F86A8762C76A	secreted	True	secreted	True	
+Klk4	Q9Z0M1	canonical	True	BC377DAE34D10A19766ABBD85D6EAFED	secreted	True	secreted	True	
+Klk7	Q91VE3	canonical	True	6ED2BA78C899189A6FC809066B52DAE9	secreted	True	secreted	True	
+Klk8	Q61955	canonical	True	B6B2B23972256864627113036ED4665D	intracellular+secreted	True	secreted	True	
+Klrb1	Q0ZUP1	canonical	True	B5F1D93A5AD966266BE7F4DC2B8E0706	surface	True	surface	True	
+Klrb1a	P27811	canonical	True	F34580128DCBB428538363EDA0302F3F	surface	False		False	
+Klrb1b	P27812	canonical	True	4EE59BF27FD8DC5FA306D0EC5DF1971A	surface	False		False	
+Klrb1c	P27814	canonical	True	1A1DE971207A80B64D24CD4875F722BB	surface	True	surface	True	
+Klrb1f	Q8VD98	canonical	True	CB2209726A4831563B6CA8D1E085F5CB	surface	True	surface	True	
+Klrd1	O54707	canonical	True	315EC3CA532DAC12D99713F746150C8C	surface	True	surface	True	
+Klrg1	O88713	canonical	True	906F74AA088F83B5C9F84BE1957E61FA	surface	True	surface	True	19604491
+Klrk1	O54709	canonical	True	F07BE2033DE6BD806FB2C989A5F1D47F	surface	True	surface	True	12426565;15294961
+Kng1	O08677	canonical	True	727EF699A740378CF7A2F88BAE6C1839	secreted	False		False	
+L1cam	P11627	canonical	True	DA2E81F9D8C429BB1A7FF9F7465CC1CE	surface	False		False	
+Lair1	Q8BG84	canonical	True	05A1C25B08092B361AFD4432CA645B04	surface	True	surface	True	
+Lama1	P19137	canonical	True	5EF2116C074E2D07FF01F00B79F3E5C2	secreted	True	secreted	True	11798066
+Lama2	Q60675	canonical	True	04263F82494AA57B9E6A5235EC56EE22	secreted	True	secreted	True	
+Lama3	Q61789	canonical	True	F02FFB55F683156A952A70F756ACF273	secreted	True	secreted	True	
+Lama4	P97927	canonical	True	1B52FF354B59DFB97C94C30FA30EB876	secreted	True	secreted	True	
+Lama5	Q61001	canonical	True	BB91FAD19F4A33643E9FFED92293A5B2	secreted	True	secreted	True	
+Lamb1	P02469	canonical	True	38F49C83573B28EE258F2AB82FA651F2	secreted	True	secreted	True	
+Lamb2	Q61292	canonical	True	2304261E64567DC0B54C6960435AED14	secreted	True	secreted	True	
+Lamb3	Q61087	canonical	True	66590DEA25FD7183E26E752A9B7E6F2F	secreted	True	secreted	True	
+Lamc1	P02468	canonical	True	8DC4796CFD796439A61609D198605EF1	secreted	False		False	
+Lamc2	Q61092	canonical	True	9D5EA734392B9114E7895178583DCC20	secreted	False		False	
+Lamc3	Q9R0B6	canonical	True	F774B22724F637C92F41FA6FFE823804	secreted	True	secreted	True	
+Lck	P06240	canonical	True	239E1AEE961B899E35AF29B656BAA83F	intracellular+surface	True	intracellular	True	12218089
+Leap2	Q91V13	canonical	True	99F7F6AFA5577DB132F9FECF5E051C0F	secreted	True	secreted	True	
+Lefty1	Q64280	canonical	True	F3F75F56AAA83349E4A751CF302948E3	secreted	True	secreted	True	
+Lefty2	P57785	canonical	True	DD59109412080F842EDAC479CB885A1A	secreted	True	secreted	True	
+Lep	P41160	canonical	True	521F0A8843EDF5A2B420EF386940CBD5	secreted	True	secreted	True	25232147
+Lepr	P48356	canonical	True	613A2EB45763A072B4BD6614B7BC703A	surface	True	surface	True	
+Lepr	P48356	P48356-5	False	69A6064C411BA49F5DC929C1290E1169	secreted	False		False	17620316
+Lgals9	O08573	canonical	True	1B15D079B72DBDD3823FDA27A4945C15	intracellular+secreted	False		False	23242525
+Lhb	O09108	canonical	True	2B0D9AEEEC40383C8224B6F60D33C9DC	secreted	False		False	
+Lhcgr	P30730	canonical	True	EFD981A0CAC583AF6716C654C870ED3B	surface	True	surface	True	
+Lif	P09056	canonical	True	25937CA9A0A979A7A77929D8D306B893	secreted	True	secreted	True	
+Lifr	P42703	P42703-1	True	2696EF9B8F0D9ECF6F86E3609672FC63	surface	True	surface	True	1915266
+Lifr	P42703	P42703-2	False	DAA711A390B91954E77374DAE4A161E5	secreted	True	secreted	True	1915266;7901054;8056772
+Lilrb4a	Q64281	canonical	True	5E300B066D6E3920D06D5A68E6895166	surface	True	surface	True	10982834;11323698;8855262;8977169
+Lpar1	P61793	canonical	True	E57582A1F93A748E76671FA439A3D1F7	intracellular+surface	True	surface	True	18157949;21821728;8922387;9600933
+Lpar2	Q9JL06	canonical	True	8915A6E940DB3B25041519325C14599E	surface	True	surface	True	
+Lpar3	Q9EQ31	canonical	True	8F3A020350693F74D8E9776D19B649F2	surface	True	surface	True	
+Lrfn4	Q80XU8	canonical	True	5A6AFCB247799F19FACBF8AE031CA424	surface	True	surface	True	16828986;18227064
+Lrfn5	Q8BXA0	canonical	True	294DD6BC59F60482E59121CCB749AE89	surface	True	surface	True	16828986
+Lrp1	Q91ZX7	canonical	True	3C6825CBB14F1E87157D6A2996F9B6F9	intracellular	False		False	
+Lrp2	A2ARV4	canonical	True	81B45B3737C13EB73B3599DFC92B7C76	intracellular+surface	True	surface	True	16143106;20460439;20637285;22340494;22354480
+Lrp5	Q91VN0	canonical	True	0D4CBF40C512F0C33A78846503E1C21D	intracellular+surface	True	surface	True	12581525
+Lrp6	O88572	canonical	True	A826828B6221B1027E2994B173F8D3E8	intracellular+surface	False		False	12581525
+Lrp8	Q924X6	canonical	True	42046CF86BF162617A5E7432D01811EA	secreted+surface	True	surface	True	12426372;12871934
+Lrrc4	Q99PH1	canonical	True	AE3F56C255FAD48D339FCD86FEEE5F57	surface	True	surface	True	
+Lrrc4b	P0C192	canonical	True	B3A86A3198A569FD974400D9BB5B0F60	surface	True	surface	True	
+Lrrc4c	Q8C031	canonical	True	4D59C6D6DA481BBFC24292F3A75CDC42	surface	True	surface	True	22922712
+Lrrtm1	Q8K377	canonical	True	4D94B15CEACBD3AED896C7372DA8CFF1	surface	True	surface	True	
+Lrrtm2	Q8BGA3	canonical	True	C8218BA1A8D1C70B27B101E882EEEF85	surface	True	surface	True	
+Lrrtm3	Q8BZ81	canonical	True	33176E6CD553FE724CBBCEE2D72B77AB	surface	True	surface	True	
+Lrrtm4	Q80XG9	canonical	True	4AC593959B568D58769FF1C2C061191B	surface	True	surface	True	
+Lta	P09225	canonical	True	491EC3CD91ED74FDF5B6114B92891D01	secreted+surface	True	secreted	True	
+Ltb	P41155	canonical	True	5804CE316B4D6312F93667065893E6C2	surface	True	surface	True	
+Ltb4r1	O88855	canonical	True	CDA870117245EAE6EFC0D29DC3D4763D	surface	True	surface	True	
+Ltb4r2	Q9JJL9	canonical	True	33628CEBCFD502FF11C60200C33BF728	surface	True	surface	True	
+Ltbp1	Q8CG19	canonical	True	49B1ACD78305B10DB71DA81A28CF94A0	secreted	True	secreted	True	
+Ltbr	P50284	canonical	True	68C115A24227ED093490FE38FBF636EF	surface	True	surface	True	
+Madcam1	Q61826	canonical	True	D725022AD79F48BB36210A48DDB7E48B	surface	False		False	
+Mag	P20917	canonical	True	5F6C0F510EBB16B19932BA1B1C298580	surface	True	surface	True	39327467;7533044;9482783
+Marco	Q60754	canonical	True	BFCF83923EB178E8018ABDD335E18B42	surface	True	surface	True	7867067
+Mas1	P30554	canonical	True	6E3C822B8063412155D9002A246298B2	surface	True	surface	True	
+Mc1r	Q01727	canonical	True	467410422DFF67E93E090908451CFECE	surface	True	surface	True	
+Mc2r	Q64326	canonical	True	BAC70ADFA59995CE5CADB8A4DFA476BE	surface	True	surface	True	
+Mc3r	P33033	canonical	True	31C8682E6ADCA47BC4F88E930D00BCA0	surface	True	surface	True	
+Mc4r	P56450	canonical	True	3E90C57335653C9311D55897EE6B12EE	surface	True	surface	True	
+Mc5r	P41149	canonical	True	DEA16196AD93399EB4F2ADCC7B740927	surface	True	surface	True	
+Mcam	Q8R2Y2	canonical	True	D9DBD4CF3FEF7F6A57A31F690F4D9F3C	surface	True	surface	True	
+Mchr1	Q8JZL2	canonical	True	EF732D240CE806487EC2001E650F2FC3	surface	True	surface	True	
+Mdk	P12025	canonical	True	3473E3DBF4DB43143AA260FF8EFD7729	secreted	True	secreted	True	
+Mertk	Q60805	canonical	True	3FA19E5DAD4027B40539C72DC910EDD5	surface	True	surface	True	
+Met	P16056	canonical	True	9C27F3222C905CD03D4B8C5DF8DBC030	surface	False		False	
+Mif	P34884	canonical	True	8D43C1DCF90C3EDD5526FF7E9FBF92E3	intracellular+secreted	True	secreted	True	17526494;8234256
+Mmp14	P53690	canonical	True	F4A31EDBFFDAA0AC40C5BC2C1C162FFF	intracellular+surface	True	surface	True	
+Mmp2	P33434	P33434-1	True	79CB3D89AA1D546F87743DB97FF36348	intracellular+secreted+surface	True	secreted	True	
+Mmp2	P33434	P33434-2	False	076456C83B2E87836F65C39612432A27	intracellular	False		False	
+Mpl	Q08351	canonical	True	E6F0F2183BE99FA18589D041DD674FDF	intracellular+surface	True	surface	True	
+Mpz	P27573	canonical	True	D29BB6C951A5633C9505472C52E772C1	surface	False		False	
+Mpzl1	Q3TEW6	canonical	True	94CF3D7D3F07F37842F2E980F963E14E	surface	True	surface	True	
+Mrc1	Q61830	canonical	True	0C390E7B1F1E1B598BA317227AC92619	intracellular+surface	True	surface	True	
+Mstn	O08689	canonical	True	131FD196EE6308BE24C52E40806B2880	secreted	True	secreted	True	14671324
+Mtnr1a	Q61184	canonical	True	7670BF0E1FE6D1B3E706069EF052731C	surface	True	surface	True	
+Mtnr1b	Q8CIQ6	canonical	True	19691391A3284B9A05C89F45D00579C5	surface	False		False	
+Nampt	Q99KQ4	canonical	True	B4F989738550D6B545772D44B8E0B3B1	intracellular+secreted	True	secreted	True	12555668
+Nbl1	Q61477	canonical	True	7944ACB2549AA64280DDCA07C091FB10	secreted	True	secreted	True	23063586
+Ncam1	P13595	P13595-1	True	D7CFA695FB0CA42378406DE4FC8150F0	surface	False		False	
+Ncam1	P13595	P13595-2	False	2A6F68ED615D89CA5567E4E6D87D29DC	surface	False		False	
+Ncam1	P13595	P13595-3	False	DA450686ECDFD7872BF61D077191EE5E	surface	False		False	
+Ncam2	O35136	O35136-1	True	DBFCC0DA83B4AA995D747F3DD15BF072	surface	True	surface	True	
+Ncam2	O35136	O35136-2	False	B624BD186648CC9AA6ED0AAD014C910A	surface	True	surface	True	
+Ncl	P09405	canonical	True	FF664107ECAECD95A61E5B19CC3C228E	intracellular	True	intracellular	True	
+Nectin1	Q9JKF6	canonical	True	089D272B8381FB26C53F13183E9CB946	surface	True	surface	True	11827984;15328010;15728677;21798896
+Nectin2	P32507	canonical	True	61E45DC1AFEB0A99A8011F481CA6FC2B	surface	True	surface	True	
+Nectin3	Q9JLB9	canonical	True	245CD19C77FCEE785C2C2235B805D1D6	surface	True	surface	True	11827984;15328010;21798896
+Nectin4	Q8R007	canonical	True	1F93C8AE9F5AC4F9EEEF289497A14115	surface	True	surface	True	
+Negr1	Q80Z24	canonical	True	9E9519DDAD069E9F1BCA50F3A5FD4DE2	surface	True	surface	True	
+Nfasc	Q810U3	canonical	True	C3C9D7EF552CC4EA09A52DF4A6EB8CF0	surface	True	surface	True	
+Ngf	P01139	canonical	True	0FEDBCD6051E1A3D488EC3096B7EE735	intracellular+secreted	True	secreted	True	1284621;20036257
+Ngfr	Q9Z0W1	canonical	True	ADD70DF003FA3EA0857FF0A5AFEC926A	intracellular+surface	True	surface	True	11559852;1317267;22155786;29909994;9857182
+Nlgn1	Q99K10	canonical	True	3084A7A519B425152B1227558D3356BD	intracellular+surface	True	surface	True	
+Nlgn2	Q69ZK9	canonical	True	ECD966CFD3EAABEA4250FB8D9F9891F2	surface	True	surface	True	19859968;29742426;37865312
+Nlgn3	Q8BYM5	canonical	True	095F9DBF76F9CB2E8A0CC8E09717BA22	surface	True	surface	True	17897391;37865312
+Nmb	Q9CR53	canonical	True	671CD9A7E4ED31EE04B50FFAA4F73369	secreted+surface	True	secreted	True	26855425;34133943
+Nmbr	O54799	canonical	True	05B318D91FDE6EE25C940880D5C9C86A	surface	True	surface	True	
+Nms	Q5H8A1	canonical	True	66581A60CCEA080ACBBCF2D96AC1788E	secreted	True	secreted	True	
+Nmur1	O55040	canonical	True	EEABB9FE94EA2C9DF526DBD225EF8AE7	surface	True	surface	True	
+Nmur2	Q8BZ39	canonical	True	E0F2B273753D02A1BB17B82F8D85C002	surface	True	surface	True	
+Nodal	P43021	canonical	True	9E2314EB641EE13B3AFBB3CAF8F2E079	secreted	True	secreted	True	
+Nog	P97466	canonical	True	CE43CCE478105ED9D2B592A19E9C1A16	secreted	True	secreted	True	
+Notch1	Q01705	canonical	True	B6B30AE14B948774BD3E3D551D2328A3	intracellular+surface	True	surface	True	10882062;22778262;28498977
+Notch3	Q61982	canonical	True	DE62B1A86256B144DCEC6E6A8E7CCD49	surface	True	surface	True	
+Notch4	P31695	canonical	True	E144A5C53A9A5EA745B9E066433859A1	surface	True	surface	True	
+Notum	Q8R116	canonical	True	367986E8C130FDDEF9C5B988058903B7	secreted	True	secreted	True	
+Npb	Q8K4P1	canonical	True	B19FE7754E14508E13022F5449757451	secreted	True	secreted	True	
+Npbwr1	P49681	canonical	True	19FC51CA77FF9FE12FDFA689D33229F4	surface	True	surface	True	
+Npff	Q9WVA8	canonical	True	D7B1D8E09F9A4344D34E75251EDAFA4B	secreted	True	secreted	True	
+Npffr2	Q924H0	canonical	True	5E74305FAE10B79B32AC025CA8C2D87B	surface	True	surface	True	
+Npnt	Q91V88	canonical	True	CBC3F91BC7524938B0264BAB8B5047FB	secreted	True	secreted	True	11470831;11546798
+Nppc	Q61839	canonical	True	074BB48957AB9AB305636F9C14575A2E	secreted	True	secreted	True	
+Npr1	P18293	canonical	True	1449633E2FFF5087CF0B817ED296D681	surface	True	surface	True	
+Npr2	Q6VVW5	canonical	True	CDE0EB12A12FACAC6ADA8058EB5894A9	surface	True	surface	True	
+Npr3	P70180	canonical	True	16D48BD69A1CB6881A8868F805E3877A	surface	True	surface	True	
+Nps	P0C0P8	canonical	True	2EB5370CB00BE3FC20A39FF6560A0B0E	secreted	True	secreted	True	
+Npsr1	Q8BZP8	canonical	True	7D9027283A303B7C84433E81470530E2	surface	True	surface	True	
+Npvf	Q9ESQ8	canonical	True	A6C5B3055A9342FCDF404C91ACD5CD9E	secreted	True	secreted	True	
+Npy	P57774	canonical	True	E45463D1BBEDC638E89A405E52AC1968	intracellular+secreted	True	secreted	True	37545877
+Npy1r	Q04573	canonical	True	1F2B35BCA30AD62EB1CBC9650AD79E0E	surface	True	surface	True	
+Npy2r	P97295	canonical	True	9E1B6E7663EAE39E20D2E5CB6ED81FB5	surface	True	surface	True	
+Npy4r	Q61041	canonical	True	9B0501DAD0183FFDDAB3E9E5DC317115	surface	True	surface	True	8641440
+Npy5r	O70342	canonical	True	461CD62E8B9A3928ED9803009CB17492	surface	True	surface	True	
+Npy6r	Q61212	canonical	True	877A30169E5CE83552BAD410FC70E164	surface	True	surface	True	
+Nr1h2	Q60644	canonical	True	91E6AD39C266948C53E3B551011694BA	intracellular	True	intracellular	True	
+Nr1h3	Q9Z0Y9	canonical	True	D7A9DB959434EE6DFD352057C9AC477B	intracellular	True	intracellular	True	27383786
+Nr1h4	Q60641	canonical	True	F4A2CC2F4AA4AA752DA208B089A6CCC4	intracellular	True	intracellular	True	19864602
+Nr1i2	O54915	canonical	True	CDFAB01B47C29AE837D66BAF63F375D9	intracellular	True	intracellular	True	
+Nr3c1	P06537	canonical	True	6598FE8FE3526CCD93480103D6C73D18	intracellular	True	intracellular	True	10678832;11278753;25676786;27686098;30698747
+Nr3c1	P06537	P06537-5	False	AF675EC44115DF24343AAEA54C19DCA4	intracellular	False		False	20660300
+Nr3c2	Q8VII8	canonical	True	3CB4766403C95849A9905A5CFE4F56CA	intracellular	False		False	19029984
+Nrcam	Q810U4	canonical	True	61C5E52F5B0C7B15CE0BB6E87576C889	secreted+surface	True	surface	True	14602817;20188654
+Nrp1	P97333	canonical	True	786B5B30059DC1A2A55373B0D62FF1C9	intracellular+surface	True	surface	True	
+Nrp2	O35375	canonical	True	8F5F1DCCAF114B1C25B8EE395D0C9EEA	surface	True	surface	True	
+Nrtn	P97463	canonical	True	FC17CB4B8CF57BB941D72529988141A5	secreted	True	secreted	True	8945474
+Nrxn1	Q9CS84	canonical	True	55CF7D29A0BEE1E79367D7F7D83B823E	surface	True	surface	True	21410790
+Nrxn2	E9PUN2	canonical	True	BA00DFD9AC68B11DC600F2CB6D8EF564	surface	True	surface	True	
+Nrxn3	Q8C985	canonical	True	D239BF98AFFC60194BE07D8D17D2A338	surface	True	surface	True	34135511
+Ntf3	P20181	canonical	True	7A5F20778511D241CE9CDFFB72088514	secreted	True	secreted	True	
+Ntf5	Q80VU4	canonical	True	ADCC9E05C27312841DBEFDB79B1AB981	secreted	True	secreted	True	
+Ntn1	O09118	canonical	True	9175AF37AA6C921FF5D1FEB096A89AB1	intracellular+secreted	True	secreted	True	7604039
+Ntn4	Q9JI33	canonical	True	95AB2B9E38C8BD541EF1A35D103646E1	secreted	True	secreted	True	
+Ntng1	Q8R4G0	canonical	True	6200AAF4D7CE61780D4A3CD294F96D6F	surface	True	surface	True	10964959
+Ntng2	Q8R4F1	canonical	True	32E4F2BFFF102D9ED7A0DFCBF71C7737	surface	True	surface	True	11804778
+Ntrk1	Q3UFB7	canonical	True	2356100DEA2B2269624130D291EA9CCD	intracellular+surface	True	surface	True	21816277
+Ntrk2	P15209	canonical	True	B92312A438CDAA52DFFF2334C9BFBF6F	intracellular+surface	True	surface	True	14581459;21849472;27457814
+Ntrk3	Q6VNS1	canonical	True	ADD9D49832E77D3DC4CE81FB45F163FC	surface	True	surface	True	
+Nts	Q9D3P9	canonical	True	82F02E674900A05C74D7BB7E1BCA7F40	intracellular+secreted	True	secreted	True	
+Ntsr1	O88319	canonical	True	7BF5A88F2AAFB0FCC9CE4C337E3D32FD	surface	True	surface	True	
+Ntsr2	P70310	canonical	True	7C9A28A7117A740E011507C95DD998C9	surface	True	surface	True	
+Ocln	Q61146	canonical	True	767E3FB76B007F0B429FFF6217E6B06C	surface	True	surface	True	23239027;24588076
+Oprd1	P32300	canonical	True	8424E78F0C026128E0F0109F1315B2D0	surface	True	surface	True	10677041;1334555;1335167;18836069;22596164
+Oprk1	P33534	canonical	True	09DE0D6495CEAE24CAC9B611172EF34A	surface	True	surface	True	8393575;9463367
+Oprl1	P35377	canonical	True	45233A711F3A7BE279D30BE6ACD002D5	intracellular+surface	True	surface	True	
+Oprm1	P42866	canonical	True	F322B34E1611B2E64CBDB88D61D5F985	intracellular+surface	True	surface	True	12642578;22437502;26245379;7797593
+Osm	P53347	canonical	True	BF2A7BC656718DDDC8EBCB786EDA97DC	secreted	True	secreted	True	
+Osmr	O70458	canonical	True	CF7D1FA31FD3E6DE095ECD39F9642D01	surface	False		False	
+Ostn	P61364	canonical	True	CE866D9E7514430FD3FEC51B1B1824A5	secreted	True	secreted	True	14523025;15044443;26668395
+Oxt	P35454	canonical	True	D2A94E423463E1624492C69FC6CD506A	intracellular	True	secreted	False	
+Oxtr	P97926	canonical	True	CCD77D6D2F6A9CCAE81840C1638E8504	surface	True	surface	True	
+P4hb	P09103	canonical	True	CFB41AAA6C038543340CE44CA36D18B3	intracellular+surface	True	secreted	False	21670307
+Pard3	Q99NH2	canonical	True	DC775237BBB86DE42B5872A3B5A74082	intracellular+surface	False		False	10934475;20080746
+Pcdha10	Q91Y20	canonical	True	11CB5A0328A5134F413744A457242B35	surface	True	surface	True	11230163
+Pcdha4	O88689	canonical	True	711E8E4353F21B03EF95C29AA49190FC	surface	True	surface	True	27161523;9655502
+Pcdha7	Q91Y13	canonical	True	6CBEC80D3AED76F99A9E53B133FB54D6	surface	True	surface	True	27161523
+Pcdha9	Q91Y11	canonical	True	6F866E930BC6CACA90DC29FE4B0625D9	surface	True	surface	True	11230163
+Pcdhb18	Q91Y02	canonical	True	41BF2385268045203DEFFF580B410559	surface	True	surface	True	
+Pcdhb6	Q91XZ4	canonical	True	B82CAA82A3739CA3F2CFC9504C238B47	surface	True	surface	True	27161523
+Pcdhb8	Q91XZ2	canonical	True	58BD0065B0BAA6490828246F4D88B9FF	surface	True	surface	True	27161523
+Pcdhga4	Q91XY4	canonical	True	348AFF37F730BF00DD171DF217CBC833	surface	True	surface	True	
+Pdcd1	Q02242	canonical	True	ABC9D0C5693227E1272AFC1F07F9616D	surface	True	surface	True	22641383;30487606
+Pdcd1lg2	Q9WUL5	canonical	True	2F1DB83F68F8D3D9DA4F35EA6E041C8F	surface	True	surface	True	18641123
+Pdgfa	P20033	canonical	True	56B48F883081224DB1FF85C4336116B8	secreted	True	secreted	True	
+Pdgfb	P31240	canonical	True	9093B8CBF32B14BDB0C0A67D304E507C	secreted	False		False	
+Pdgfc	Q8CI19	canonical	True	1A83FBA8528ADCB0481BD0929DBE4D4B	intracellular+secreted+surface	True	secreted	True	15372073;16443219
+Pdgfd	Q925I7	canonical	True	F902E980356835352A293CA56C085A73	secreted	True	secreted	True	
+Pdgfra	P26618	canonical	True	F5DCECE9EDABA48053E6A229D05C2F0B	intracellular+surface	True	surface	True	29237719
+Pdgfrb	P05622	canonical	True	214AB69EFEAA1B205932F53CECF72036	intracellular+surface	True	surface	True	
+Pdyn	O35417	canonical	True	E79F0CC6E122B476C10FA3C9FC903A39	secreted	False		False	
+Pecam1	Q08481	canonical	True	0E10A6BE16FAD791F2D8BA95259FC0B9	surface	True	surface	True	
+Penk	P22005	canonical	True	A20DAB89D8F18A5CEDB51FA806542370	intracellular+secreted	True	secreted	True	
+Pf4	Q9Z126	canonical	True	39449552C0BE68B1DF52382BD95C99E3	secreted	True	secreted	True	
+Pgf	P49764	canonical	True	AF3D748CC3D9AB1DFF8473F49C028F47	secreted	True	secreted	True	
+Pgr	Q00175	canonical	True	E81FD95622BF372F04233035DA9F1E9E	intracellular	True	intracellular	True	
+Pilra	Q2YFS3	canonical	True	3A7F82AF20FBECC539C3F802D34A6642	surface	True	surface	True	
+Pilrb1	Q2YFS2	canonical	True	DC6A04E4644A22D64F391D4D1E627CB9	surface	True	surface	True	
+Pilrb2	Q2YFS1	canonical	True	5DB44DE66517680B72600B73141D926D	surface	True	surface	True	
+Pirb	P97484	canonical	True	B50AEC402078CDA42613C05358EED399	surface	True	surface	True	10327049;9054430;9482905
+Plau	P06869	canonical	True	6E947E7FF0BC5B1226FAD4F7E78A693C	secreted	True	secreted	True	
+Plaur	P35456	P35456-1	True	7A1CA74F77724FEF29DCA7D57E77EFEF	surface	True	surface	True	
+Plaur	P35456	P35456-2	False	04F259C53F0F889051BDF193F694B45D	secreted	False		False	
+Plxna1	P70206	canonical	True	88B86568434EAB478F90DC5321D3C287	surface	True	surface	True	16715077
+Plxna2	P70207	canonical	True	FA0F10F4F4A912AFBC2658083FFA54CA	surface	True	surface	True	20877282;20881961
+Plxna3	P70208	canonical	True	9F97E3E74D0E2D59C9DBF6BB19BE06D2	surface	True	surface	True	
+Plxna4	Q80UG2	canonical	True	CF833592615BBDF825E9F9D03789CD41	surface	True	surface	True	
+Plxnb1	Q8CJH3	canonical	True	59FFCA025C5B8183688E71FBE67C82C8	surface	True	surface	True	
+Plxnb2	B2RXS4	canonical	True	23CFE153089D064D53DB4C9610260FAC	surface	True	surface	True	21966369
+Plxnb3	Q9QY40	canonical	True	A0AB8CB662E219AA6DDCE8B70FFE892F	surface	True	surface	True	
+Plxnc1	Q9QZC2	canonical	True	452FEB27FCFDA5AAE1ABB14E6443939F	surface	True	surface	True	
+Plxnd1	Q3UH93	canonical	True	CB58752D681B3D36AE38B82AACF4727C	surface	True	surface	True	17318185;19027330
+Podxl	Q9R0M4	canonical	True	5DB6BCE83F70E00CC666EE154678C652	surface	True	surface	True	17311105
+Pomc	P01193	canonical	True	19FC9E719B286292FD7C1809D3D91542	secreted	True	secreted	True	25707796
+Porcn	Q9JJJ7	canonical	True	79CAD4CB19848B58079B299A4202DAC3	intracellular	True	surface	False	10866835;24798332
+Postn	Q62009	canonical	True	C51266C63F5FB9CAF6010EA498E5E134	intracellular+secreted	True	secreted	True	10404027;18450759;20181949
+Ppara	P23204	canonical	True	D8C927E524E62FF35965CD559C6D6529	intracellular	True	intracellular	True	20159955
+Ppard	P35396	canonical	True	69D8B519BFF5708DD035BF0347E97D9D	intracellular	True	intracellular	True	35675826
+Pparg	P37238	canonical	True	FC3E6E301587C2DBAFD4DE27A3B5A72B	intracellular	False		False	20498072;23525231;8001151
+Ppia	P17742	canonical	True	86D840EA27B9DD381720F76B6DAAAB50	intracellular+secreted	True	secreted	True	
+Ppy	P10601	canonical	True	17E1B582F56EEED74D4CE115F13FD900	secreted	True	secreted	True	
+Prl	P06879	canonical	True	9C67C2F9C355EB468A9326D3EE22DE31	secreted	True	secreted	True	
+Prlhr	Q6VMN6	canonical	True	42C3A420A19BC276533517EAFE8F70F5	surface	True	surface	True	
+Prlr	Q08501	canonical	True	2FD753F83B78F42F35CBFDB379D45733	surface	True	surface	True	
+Prnp	P04925	canonical	True	037DBA2E73E28222489119AEE76F5546	intracellular+surface	True	surface	True	11571277;11756421;9837873
+Proc	P33587	canonical	True	69D3FFCA0729BCC5ED2E3ABAD07BD646	intracellular+secreted	True	secreted	True	
+Procr	Q64695	canonical	True	D52BA4A110CA234F0C366B6EE9F0CFE0	surface	True	surface	True	
+Prok1	Q14A28	canonical	True	E6C110B698F5D2BC4E78D11703051C05	secreted	True	secreted	True	
+Prok2	Q9QXU7	canonical	True	2414DDB0F20AD26B583A7CC24FB11AFD	secreted	True	secreted	True	
+Prokr1	Q9JKL1	canonical	True	AAAAD0EAE927B68605A1ABB1BCDA6C80	surface	True	surface	True	
+Prokr2	Q8K458	canonical	True	C3AEC7397969C2826802AC58C09D7D35	surface	True	surface	True	
+Pros1	Q08761	canonical	True	73E345ABC6E1FE669F57E04D743173D9	secreted	True	secreted	True	
+Prss2	P07146	canonical	True	0EFA2E5E6D46D50A1782893EA021B6DB	secreted	True	secreted	True	
+Psap	Q61207	canonical	True	96008CB871E4CF25E9BD128777A37063	intracellular	True	secreted	False	
+Pspn	O70300	canonical	True	70E1D788E21C1863806B4059368E0856	secreted	False		False	
+Ptch1	Q61115	canonical	True	975D8FACD72FC7FB9D4ECF364EE7A5FD	surface	True	surface	True	17641202;21931618;24062445;24925320;30415841;30819883;33139559;34174188
+Ptch2	O35595	canonical	True	1D41B78BEE045F190720CB9AABDF3D18	surface	True	surface	True	
+Ptgdr	P70263	canonical	True	1CF6DD187FF830C6B21CA5850A71AD14	surface	True	surface	True	
+Ptgdr2	Q9Z2J6	canonical	True	2E9802DAC7E300B901F3869734CC62D1	surface	True	surface	True	
+Ptger1	P35375	canonical	True	2458493C592D1EF5644A6FE32FA45E1E	surface	True	surface	True	
+Ptger2	Q62053	canonical	True	66B400C4346D34CDCE4BACBCEFA239B3	surface	True	surface	True	
+Ptger3	P30557	canonical	True	D6B2D1B5C14FE687BE9EFCE5309D62F5	surface	False		False	1372606;8223569;8381413
+Ptger4	P32240	canonical	True	0126B7D18C14E527AAFFD9DC8CE1F9E9	surface	True	surface	True	
+Ptgfr	P43117	canonical	True	F6E40729B2198BD99866FBA62AA9594D	surface	True	surface	True	
+Ptgir	P43252	canonical	True	0C47387D267FB0F37123E1AF89DEC0DE	surface	True	surface	True	
+Pth	Q9Z0L6	canonical	True	5714FBB269B2383FCED75CC6486765C0	secreted	True	secreted	True	11606467
+Pth1r	P41593	canonical	True	D46754712F17ABB517C3A4619B9DADD3	surface	True	surface	True	8197183
+Pth2	Q91W27	canonical	True	D7181930B745FED8D72170F26A328662	secreted	True	secreted	True	
+Pth2r	Q91V95	canonical	True	0CC1919A33C92016B66B740B1D6F290E	surface	True	surface	True	
+Pthlh	P22858	canonical	True	B004BE3DF0B209EF152C0A5D344E16CD	intracellular+secreted	False		False	
+Ptn	P63089	canonical	True	41DE0983CA721A199CF52EFEEA0D1E27	secreted	True	secreted	True	
+Ptprb	B2RU80	canonical	True	ED9C9087711A3F6A005563B384B03C38	surface	True	surface	True	
+Ptprc	P06800	canonical	True	07E8992FF2BA475F5EAAAF11FD099449	surface	True	surface	True	
+Ptprd	Q64487	canonical	True	05B96FB9D46A3C2B9C01241C2869D470	surface	True	surface	True	
+Ptprf	A2A8L5	canonical	True	16559B59FF67AFFCCD5090204890FF8C	surface	True	surface	True	
+Ptprm	P28828	canonical	True	A9FF80B7CF9E9A3770070538573F1EA7	surface	True	surface	True	
+Ptprs	B0V2N1	canonical	True	2042399872625B4E690CD09FFAA1FB29	intracellular+surface	True	surface	True	21454754;26231120
+Ptprz1	B9EKR1	canonical	True	CC022484AA94D741026F8E7B4AA73175	secreted+surface	True	surface	True	21969550
+Pvr	P32507	canonical	True	61E45DC1AFEB0A99A8011F481CA6FC2B	surface	False		False	
+Qrfp	Q8CE23	canonical	True	8C3030C254B8FD00A4A80525A691771B	secreted	True	secreted	True	
+Qrfpr	P83861	canonical	True	7C6718356EA0CEC3FEB6807D73A0D8F7	surface	True	surface	True	
+Raet1a	O08602	canonical	True	E52F3168300E5BEEFFE944C6C418325A	surface	False		False	10894171;8982867
+Raet1b	O08603	canonical	True	C6B9587F7D77277E80785F05F7D0155B	surface	False		False	10894171;8982867
+Raet1c	O08604	canonical	True	7937E2225B3B416BAD0785F516ED4B4A	surface	False		False	10894171;8982867
+Raet1d	Q9JI58	canonical	True	A90BEF4EE79E3D3D7F7024A2EB3005F7	surface	True	surface	True	10894171
+Raet1e	Q9CZQ6	canonical	True	42D3619334C85185F53E052D8FE0357A	surface	True	surface	True	
+Ramp1	Q9WTJ5	canonical	True	1BD12E0B79A10740BA06836BAECC9244	surface	True	surface	True	
+Ramp2	Q9WUP0	canonical	True	1DE0BF9B69A2677D14C73FFB5AD93861	surface	True	surface	True	
+Ramp3	Q9WUP1	canonical	True	FC7031DAF704C0EC027829EAB5A8710D	surface	True	surface	True	23674134
+Rara	P11416	canonical	True	821236C4B31D6C27C67A0698148205D8	intracellular	True	intracellular	True	10660575;12079996
+Rarb	P22605	canonical	True	01EDD47D495C1AABD9569B77986EB785	intracellular	False		False	
+Rarg	P18911	canonical	True	DE58225B9A9670629B7A23EAC33D51C0	intracellular	True	intracellular	True	15327771
+Rarres2	Q9DD06	canonical	True	3390E0A0C1044D6AEACDF04C3D93AACE	secreted	True	secreted	True	17635925;18242188
+Rbp4	Q00724	canonical	True	85F5A60E92BBE5AA2828AA54B3CBB5FC	secreted	True	secreted	True	
+Reln	Q60841	canonical	True	554D02A0BF682A3CB4D96971226B320D	secreted	True	secreted	True	11689558;8987733
+Ret	P35546	canonical	True	DCB35B7B02296B4FE4C6E74616CBADD7	intracellular+surface	True	surface	True	
+Retn	Q99P87	canonical	True	732322C975BE64BF87DB45B0BAC8835F	secreted	True	secreted	True	11201732
+Rln1	P47932	canonical	True	ED9055CFCCE3E3A270C402E8A4A4548E	secreted	False		False	
+Rln3	Q8CHK2	canonical	True	F8410B320D1EFFDC6B4613AF87284167	secreted	True	secreted	True	
+Rnf43	Q5NCP0	canonical	True	A5371753489CB308F635031BA27ABC9C	intracellular+surface	True	surface	True	
+Robo1	O89026	canonical	True	88A41619AC856812F6613E02F7E6C5E1	intracellular+surface	False		False	24560577
+Robo2	Q7TPD3	canonical	True	AB9E43265601CFF784CF1A6E8244E7FA	surface	True	surface	True	
+Ror1	Q9Z139	canonical	True	33E95427DC7F3FA47D64FD9E5C9F52C3	surface	True	surface	True	27162350
+Ror2	Q9Z138	canonical	True	67A3ED825A02980734815B4A32105F33	surface	True	surface	True	19785987
+Rora	P51448	canonical	True	7CA6684832869114809C9190546F821C	intracellular	True	intracellular	True	22753030;23723244
+Rorb	Q8R1B8	canonical	True	3AF45C850FA8FB7A4C6DB448E7114CAA	intracellular	True	intracellular	True	16574740
+Rorc	P51450	canonical	True	E508205FD7933C2F20755B4274137811	intracellular	False		False	18368049;21853531;22753030
+Rspo1	Q9Z132	canonical	True	3E6C5032946215D86266AEF0D4BAF879	intracellular+secreted	False		False	14732490;16543246
+Rspo2	Q8BFU0	canonical	True	4C79BB1E3690FA9326D518F0C08E5AFD	secreted	True	secreted	True	16543246
+Rspo3	Q2TJ95	canonical	True	C87E26D81D11730A4A4F366B9B0C918D	secreted	True	secreted	True	16543246
+Rspo4	Q8BJ73	canonical	True	FE168D8856744BD1E47EC83D5417B12A	secreted	True	secreted	True	
+Rtn4r	Q99PI8	canonical	True	E4F08879EC45F04FE26697181210BF18	intracellular+surface	True	surface	True	11201742;22325200
+Rxfp1	Q6R6I7	canonical	True	04A776687E3FE421709041D7D23A3964	surface	True	surface	True	
+Rxfp2	Q91ZZ5	canonical	True	C34F9B5C559CE6C91B9EACBF33EB6E42	surface	True	surface	True	
+Rxfp3	Q8BGE9	canonical	True	321CB4C8FEC186E4DBD86107C7864976	surface	True	surface	True	
+Rxfp4	Q7TQP4	canonical	True	F48C11AA20854A0271EF21C1B865D48D	surface	True	surface	True	
+Rxra	P28700	canonical	True	35E80B91C8DF653AE68462D3F7A01CAE	intracellular	True	intracellular	True	26463675
+Rxrb	P28704	canonical	True	3BD0AB16B237CEB3AA68E09A47D98F4D	intracellular	True	intracellular	True	
+Rxrg	P28705	canonical	True	306B990E7ACC60CD30BA1C971F460371	intracellular	True	intracellular	True	
+Ryk	Q01887	canonical	True	D6141C1D7D2C234A1A6D9A093B15C3BE	intracellular+surface	True	surface	True	19000841
+Saa2	P05367	canonical	True	AC70DDA25705DEB4A41E7558FC2EED76	secreted	True	secreted	True	
+Scgb3a2	Q920H1	canonical	True	61AF81618CA234526C7019A455F45EDD	secreted	True	secreted	True	11682631
+Sct	Q08535	canonical	True	4A06633281418D3E34BCA79D3643CEB9	secreted	True	secreted	True	
+Sctr	Q5FWI2	canonical	True	1D124DD74C19E4D42D918136253BF756	surface	True	surface	True	17283064
+Sdc1	P18828	canonical	True	8DBACEB581459F7A4059F983F65F1730	secreted+surface	True	surface	True	10684261
+Sdc2	P43407	canonical	True	91FB7BB96AF4D330BFAD20A9AE7C9313	surface	True	surface	True	
+Sdc3	Q64519	canonical	True	C79638E68A035015A310EAE6F4EE4EC3	surface	True	surface	True	
+Sdc4	O35988	canonical	True	B1978399063C44608F287A61621AE53B	secreted+surface	True	surface	True	10684261
+Sele	Q00690	canonical	True	31BD1E34AD72E4C7B8BC01A39EE4B44F	surface	True	surface	True	1375914
+Sell	P18337	canonical	True	1504BB6FDAE21AF0ACB86F471DE3360F	surface	True	surface	True	1693096;2646713
+Selp	Q01102	canonical	True	866BC993B54F0DB78B3B8F107418F18A	surface	True	surface	True	
+Selplg	Q62170	canonical	True	D5D9092CE4A87CE2BA45D74B1CBF1EF6	surface	False		False	
+Sema3a	O08665	canonical	True	1E12DE14900AB42B0249A23BC1A90179	secreted	True	secreted	True	
+Sema3b	Q62177	canonical	True	3444F93E661C9EB742175CFF4C35C1A9	secreted	False		False	
+Sema3c	Q62181	canonical	True	9D094FB97D9F37CD108EBFECFF648717	secreted	True	secreted	True	
+Sema3d	Q8BH34	canonical	True	6CCEA83B58DFB3DC8CB9A03BBBA5309F	secreted	True	secreted	True	
+Sema3e	P70275	canonical	True	04C068C5325A06984A29660DAD618072	secreted	True	secreted	True	
+Sema3f	O88632	canonical	True	1EEBC9AB5459CCDFD4E14EEC3918A332	secreted	True	secreted	True	
+Sema3g	Q4LFA9	canonical	True	9B38F0921FEA047C82A0E9B43D9578B1	secreted	True	secreted	True	
+Sema4a	Q62178	canonical	True	4DB4596FFD59BDA968F736024DEB38CF	surface	True	surface	True	12374982;15780988;17318185;20043131
+Sema4c	Q64151	canonical	True	9DDBACD1032B64F35E073AC081F608FC	intracellular	True	surface	False	11134026
+Sema4d	O09126	canonical	True	E53729E1C841D50D32BC909EBF79E5E9	surface	True	surface	True	8969198
+Sema4g	Q9WUH7	canonical	True	2DDD107929034FE5F9E9198DE992F256	surface	True	surface	True	
+Sema5a	Q62217	canonical	True	32C5FE074F7137A22886ECD56A713583	surface	False		False	
+Sema5b	Q60519	canonical	True	D137C95099E41607E259F9A918626754	surface	True	surface	True	
+Sema6a	O35464	canonical	True	F7B3B6F70FFCD2FE38EBE510925491B9	surface	True	surface	True	20881961
+Sema6b	O54951	canonical	True	1B984983DE17FD0E155FDEBFBC7814B4	surface	True	surface	True	20484647
+Sema6d	Q76KF0	canonical	True	C1D6F7F423F71256DE825E218C281C2A	surface	True	surface	True	16715077
+Sema7a	Q9QUR8	canonical	True	5B6F45AB97F8EB33FF332D792AA2EE73	surface	True	surface	True	17377534
+Serpinf1	P97298	canonical	True	69676A3C348833E557E4E2656CAB66DF	intracellular+secreted	True	secreted	True	
+Sfrp1	Q8C4U3	canonical	True	4F8E84BA1315BE0773F8E376E736617E	secreted	True	secreted	True	
+Sfrp2	P97299	canonical	True	73ECBCFFEB4FD1D19E58B47D68811DA7	secreted	True	secreted	True	
+Sfrp4	Q9Z1N6	canonical	True	47F2E127A4A54A5312D978DA5AFD14E8	secreted	True	secreted	True	
+Sfrp5	Q9WU66	canonical	True	B5EC0D82147A48E9EB36FD3AEE067251	secreted	False		False	
+Sftpd	P50404	canonical	True	F9B25360FAB5C278E12C6C3750795EB7	secreted	True	secreted	True	
+Siglec1	Q62230	Q62230-1	True	DE3FBF123E21AF487D8B4E09E3C509C4	surface	False		False	
+Siglec1	Q62230	Q62230-2	False	351BFA0D2612B207BDB23A32C3E5FF01	secreted	False		False	
+Siglec1	Q62230	Q62230-3	False	17C3FE0356C7461CF32E89921F60A05C	secreted	False		False	
+Siglecg	Q80ZE3	canonical	True	F92EC0E371D2E78CC0DBA91BAA0C097B	surface	True	surface	True	
+Slc17a6	Q8BLE7	canonical	True	9F8732E263E83250AA74D3C9DB55AF9F	intracellular+surface	False		False	15103023;16942593;33440152
+Slc18a3	O35304	canonical	True	CC3A16FC566FB514678BA1ED314C5C5B	intracellular	False		False	
+Slc6a12	P31651	canonical	True	9569076B400003102DB3175ED17C58C3	surface	False		False	22071246
+Slc6a5	Q761V0	canonical	True	57E86D74286FC5E9B38E4A29AFF3DC5E	surface	False		False	
+Slc6a9	P28571	canonical	True	6D10C8D39AD0EF59025B6FE1533BDC5B	surface	False		False	
+Slit1	Q80TR4	canonical	True	148255C8E2A6055083A062FA0D88E613	secreted	True	secreted	True	
+Slit2	Q9R1B9	canonical	True	4A268755C35DD474F98542CE8D0057C1	secreted	True	secreted	True	
+Slitrk1	Q810C1	canonical	True	9ED8904926DC9D3C9CEF826B71D13CC0	secreted+surface	True	surface	True	27273464
+Slitrk2	Q810C0	canonical	True	31BAD3CBCF03F50806795320299B579A	surface	True	surface	True	
+Slitrk3	Q810B9	canonical	True	B8C555485B2A0EFBE740D612FBB01BDE	surface	True	surface	True	
+Slitrk4	Q810B8	canonical	True	184F049E9929D4EA02D11C9392C02C0B	surface	True	surface	True	
+Slitrk5	Q810B7	canonical	True	5866C88DD39F85953004C03F918B600F	surface	True	surface	True	
+Slitrk6	Q8C110	canonical	True	7EFC0A1E760152795AEB47A9C960DE8C	surface	True	surface	True	
+Slurp1	Q9Z0K7	canonical	True	17D5B994C8F203D4A5B3AC3D4976EA71	secreted	True	secreted	True	
+Slurp2	P0DP59	canonical	True	917C7BD9C917F5602CE19F6A3C695859	secreted	True	secreted	True	
+Smo	P56726	canonical	True	9D673BF0D021B15D94260745209DB4CC	surface	True	surface	True	16136078;17641202;18497258;19464178;21659505;22231273;23831757;25644602;31263273;33886552;35658032;39138140
+Sorl1	O88307	canonical	True	0927B7BF0EABE21DA4EA2A2B2AD695E0	intracellular+secreted+surface	True	surface	True	11082041;26584636
+Sort1	Q6PHU5	canonical	True	CA597DD7A8D5AC9E478853EF651F685A	intracellular+surface	True	surface	True	
+Sost	Q99P68	canonical	True	82A267CD7C108BE5D0097C449A10F633	secreted	True	secreted	True	
+Sostdc1	Q9CQN4	canonical	True	2B9C422FD275077FDA28003442178FB6	secreted	True	secreted	True	14623234
+Sparc	P07214	canonical	True	A8F4C1F99E15EFC3CE57FC42C6FB47EC	secreted	True	secreted	True	3427055
+Spn	P15702	canonical	True	AB35C5B12224E57CB444422B0310BE8B	surface	True	surface	True	21289089
+Spp1	P10923	canonical	True	E7458ACFFE394A8FB694FB0542E5BB18	secreted	True	secreted	True	
+Srd5a1	Q68FF9	canonical	True	516512E26157933DF82866B05F007BBD	intracellular	False		False	
+Sst	P60041	canonical	True	585307AD7CF812D2F1F0A7E85BD065C3	secreted	True	secreted	True	
+Sstr1	P30873	canonical	True	5DC0D7780C4DCB99C2BBCBD9ACC32274	surface	True	surface	True	
+Sstr2	P30875	canonical	True	6379A35223D8ADF6B7C97E2BE2396846	intracellular+surface	True	surface	True	8104154
+Sstr3	P30935	canonical	True	F7C7CCB9DC65AB8D8633B550C387A750	surface	True	surface	True	
+Sstr4	P49660	canonical	True	F5BB049FA6B4ADD38DAE5B63E4066522	surface	True	surface	True	
+Sstr5	O08858	canonical	True	73022CAB58396941117B225D4AE1BDB7	surface	True	surface	True	21820437
+Stra6	O70491	canonical	True	FF1E31952F65C934CC337772C37229E4	surface	False		False	9203140
+Sult1a1	P52840	canonical	True	B68E736CB70E726866D94214136CA3DF	intracellular	False		False	
+Sult1e1	P49891	canonical	True	7E28D1E84877696EFC4E7FFEAB59E887	intracellular	False		False	
+Sv2a	Q9JIS5	canonical	True	4FA833C6256FEC71AEAE45E43A96D72F	intracellular	True	surface	False	12209837
+Sv2b	Q8BG39	canonical	True	1D699392719BB63F8E63CE464CE8BEDF	intracellular	True	surface	False	
+Sv2c	Q69ZS6	canonical	True	E8F1F13579E13D7D4F3C43D6D50637B6	intracellular	True	surface	False	
+Tac1	P41539	canonical	True	50815C3F5850647AE8196B2A45E9D6F2	secreted	True	secreted	True	
+Tac2	P55099	canonical	True	BC47521861AAF279C533B4DDF0B1F8F9	secreted	True	secreted	True	
+Tac4	Q99N14	canonical	True	1EF88F4419640FF9389169E27B45676A	secreted	True	secreted	True	
+Tacr1	P30548	canonical	True	ED35899340FAE36C957E14766A05D58C	intracellular+surface	True	surface	True	
+Tacr2	P30549	canonical	True	D403F21B8C3BE8F09F70186AA0160D1D	surface	True	surface	True	
+Tacr3	P47937	canonical	True	E6BF1C415B1572ABA364B8CDDBFAD792	surface	True	surface	True	
+Tafa4	Q7TPG5	canonical	True	C60B7A95B606D94F4D0EFEC49DB85589	secreted	True	secreted	True	
+Tax1bp3	Q9DBG9	canonical	True	4D31295DEA85627FF08AD45E72949288	intracellular+surface	True	intracellular	True	12874278
+Tbxa2r	P30987	canonical	True	971B7EF3448FDC953FAF459CF80EEBA3	surface	True	surface	True	
+Tek	Q02858	canonical	True	763CE0B761EC51D5FAE2F476B74CED1A	intracellular+secreted+surface	True	surface	True	
+Tenm1	Q9WTS4	Q9WTS4-1	True	1DC423D92A01A7C90342E96483B95D80	surface	True	surface	True	23026563
+Tenm1	Q9WTS4	Q9WTS4-2	False	E18F1C61541B150B21D67D1449D13BC7	intracellular+secreted+surface	False		False	
+Tenm2	Q9WTS5	canonical	True	8ABB4A0CA9475680BD6E85C91A0E4129	intracellular+surface	False		False	30792275
+Tenm3	Q9WTS6	canonical	True	1365F3F0058388D48C47435B20CF6122	surface	False		False	17478416;29414938
+Tenm4	Q3UHK6	canonical	True	4A90CF67DAE8FE0492A470F2AC691512	intracellular+surface	False		False	22915103
+Tgfbr1	Q64729	canonical	True	0756B109408E9DDDE903380F6DEBBD38	surface	True	surface	True	
+Tgfbr2	Q62312	canonical	True	46678AD063D1A074B40AD3375DAB5E1A	surface	True	surface	True	
+Tgm2	P21981	canonical	True	BB947E3FABF384DF14E83D19233E661D	intracellular+secreted+surface	True	intracellular	True	19644512;20489165
+Thbs1	P35441	canonical	True	2255CCA8B7AD0D6890591A02D2C1AC83	intracellular+secreted+surface	False		False	22682248
+Thbs4	Q9Z1T2	canonical	True	4227E3AC24014F4417DD34517B9324E7	intracellular+secreted	True	secreted	True	22362893;22682248
+Thpo	P40226	canonical	True	459F37E5A602B9D705B203B38F29E55F	secreted	True	secreted	True	
+Thra	P63058	canonical	True	0B59C8727432C16AB60CE132441C43C2	intracellular	True	intracellular	True	20078863
+Thra	P63058	P63058-4	False	01A65EBEC7A90336446F8C4BF95F9128	intracellular	False		False	
+Thrb	P37242	canonical	True	ABE3048EBABA55989083F1F0BAECEAC2	intracellular	True	intracellular	True	
+Thy1	P01831	canonical	True	796DB94CA9247D567C31712F4143A157	surface	True	surface	True	
+Tie1	Q06806	canonical	True	F85CE0B8FABAED306058C1FFE4E87805	surface	True	surface	True	
+Tigit	P86176	canonical	True	BB05407BEAD6AC062FC9A0D4CAA8CFA9	surface	False		False	
+Timd2	Q8R183	canonical	True	E33F7AB5C6B3BC30FE5720ACDD678F16	surface	False		False	17363299;21886823
+Tlr4	Q9QUK6	canonical	True	8F646D3E9F5C731A4295F8C710EB7208	intracellular+surface	True	surface	True	20133493;28098138;35896747
+Tmem219	Q9D123	canonical	True	AB73C44AB22B3DF5DA110BDB62F9A297	surface	True	surface	True	
+Tmigd3	G3X8R9	canonical	True	8DCA64556A2320A3AFBABC67AAFB0681	surface	True	surface	True	
+Tnc	Q80YX1	canonical	True	8D6B3941CA5FC7B158A66C6F16094B31	secreted	True	secreted	True	
+Tnf	P06804	canonical	True	402DA8B910B59D61D10360199FDAD27D	surface	True	surface	True	
+Tnfrsf10b	Q9QZM4	canonical	True	EBA32017C75C109A4676E55148AE7300	surface	True	surface	True	
+Tnfrsf11a	O35305	canonical	True	D7AF07C2063E5C78CAFF9BD8FF728E3B	surface	True	surface	True	23478294;29348675
+Tnfrsf11b	O08712	canonical	True	945D40D3092368D841DFEEF55D0EDFC7	secreted	True	secreted	True	
+Tnfrsf12a	Q9CR75	canonical	True	11163CD8DEE5CF5D3A6931856F57D594	surface	True	surface	True	
+Tnfrsf13b	Q9ET35	canonical	True	107A467238B229128615C451B7F50B4F	surface	True	surface	True	
+Tnfrsf13c	Q9D8D0	canonical	True	E90CE70672180829D5C5CF4B69C868B4	surface	True	surface	True	
+Tnfrsf14	Q80WM9	canonical	True	5FF92BC10FFA7FF497DE0A25FD7728F8	surface	True	surface	True	15568026
+Tnfrsf17	O88472	canonical	True	67D4CD0ABD5ADC09ABEE20E55E17C805	surface	True	surface	True	
+Tnfrsf18	O35714	O35714-1	True	D370A4739667C6375022436118987EE7	surface	True	surface	True	
+Tnfrsf18	O35714	O35714-2	False	AFF4B3056CFA8615F13E9DB135B703D5	surface	False		False	
+Tnfrsf18	O35714	O35714-3	False	07122956C9781DC97EC77092D49D9B4C	surface	False		False	
+Tnfrsf18	O35714	O35714-4	False	50DBDE1DE2AFDC3BDFC31D1F78DE8D85	secreted	True	secreted	True	
+Tnfrsf1a	P25118	canonical	True	7A6AB7DDFFC80C42FB92001AACA93A8F	intracellular+surface	True	surface	True	
+Tnfrsf1b	P25119	canonical	True	0304E5E6252B150A5EB41AE748A54D2B	surface	True	surface	True	
+Tnfrsf21	Q9EPU5	canonical	True	9D4120057B7C43301E4DC45606D57129	surface	True	surface	True	12515813
+Tnfrsf4	P47741	canonical	True	45FD5B5DAED8BE10A1451D2E45D7570C	surface	False		False	
+Tnfrsf8	Q60846	canonical	True	F1545F54F53C7702B076CB5D0C5220D2	surface	True	surface	True	8543792
+Tnfrsf9	P20334	canonical	True	A460DE82E8524D3497C994F1A048F93A	surface	True	surface	True	7678621
+Tnfsf10	P50592	canonical	True	04E1B4708CD9EA64C63CCD9DC398998B	secreted+surface	True	surface	True	
+Tnfsf11	O35235	O35235-1	True	F18989CB322FAA70741512228C4C479A	surface	True	surface	True	
+Tnfsf11	O35235	O35235-2	False	96CD8E74F0ADD66074FCC5B32EB27D92	surface	False		False	
+Tnfsf11	O35235	O35235-3	False	F61EA7C2105539258F9662E58F25D998	intracellular	False		False	
+Tnfsf12	O54907	canonical	True	894E02275ADE378BB134D41457ACF384	surface	True	surface	True	
+Tnfsf13	Q9D777	canonical	True	9CD2BE7D791288516390D0B964AE6B7E	secreted	False		False	
+Tnfsf13b	Q9WU72	canonical	True	51AD2687C3C3031998FAF5704AC408AD	surface	True	surface	True	
+Tnfsf14	Q9QYH9	canonical	True	54656FB6708FE974903CC2F0873BBB53	surface	True	surface	True	
+Tnfsf15	Q5UBV8	canonical	True	5D054DA929D85EE92C078F45F741DC46	surface	True	surface	True	
+Tnfsf18	Q7TS55	canonical	True	DE033744F46AFDE10C97AE13B6BD03BD	surface	True	surface	True	14521928;14608036
+Tnfsf4	P43488	canonical	True	0B4AE979E897873F07C0CE538A0C4B47	surface	True	surface	True	
+Tnfsf8	P32972	canonical	True	74840384877553E4BE755DCA9C5F7C99	surface	True	surface	True	
+Tnfsf9	P41274	canonical	True	385AA1FED7ABAAA0C246AD4330548BF3	surface	True	surface	True	
+Tnn	Q80Z71	canonical	True	0FE753989D510D21018AB21068579693	secreted	True	secreted	True	15592496
+Tnr	Q8BYI9	canonical	True	1CB7C8FF23834FAB07B4162336627F21	secreted	True	secreted	True	
+Trem2	Q99NH8	Q99NH8-1	True	45D615934E84D5A5673D28E6BA01BDCA	surface	True	surface	True	16715077;24990881
+Trem2	Q99NH8	Q99NH8-2	False	9261E24346FB8B4D0A6049259CC29FA7	secreted	True	secreted	True	
+Treml2	Q2LA85	canonical	True	DF903D9D3993BFBC94DF66874AC6125F	surface	True	surface	True	
+Trh	Q62361	canonical	True	02C4AE7E1E5793B7EC20CF4AF9BD0282	secreted	True	secreted	True	
+Trhr	P21761	canonical	True	3121E1F5F20CBA55FDA14101F8C11A3C	surface	True	surface	True	11181534;2175902
+Try4	Q9R0T7	canonical	True	8D564F89116B2AEC1D8D09DD5A7DB7F3	secreted	True	secreted	True	
+Try5	Q9QUK9	canonical	True	5EE9556BD31936AE7E7C6E53394E24D8	intracellular	True	secreted	False	10506205
+Tshb	P12656	canonical	True	78249B69E8FAB3A939FF5F36AFEBE571	secreted	False		False	
+Tshr	P47750	canonical	True	3AEAA68BB4E08A56E7B02CEF366A2895	surface	True	surface	True	
+Tslp	Q9JIE6	canonical	True	B2159AAA2B8219797560C983EE83C958	secreted	True	secreted	True	10974033
+Tub	P50586	canonical	True	6CC3628800268B0F70BEC723C72AB64B	intracellular+secreted+surface	True	secreted	True	
+Tulp1	Q9Z273	canonical	True	B4E72F4D1565C5E9DE42C989408E17D7	intracellular+secreted+surface	True	secreted	True	
+Tulp2	P46686	canonical	True	83392F2E75642A00A9424C3C5BE2B964	intracellular+secreted	True	intracellular	True	19695251
+Tyro3	P55144	canonical	True	621D466D3C3F483F2AD0A2388E0FF1C3	surface	True	surface	True	
+Tyrobp	O54885	canonical	True	C3F86893426A2E5925ADC5F4F00955F5	surface	True	surface	True	9647200
+Ucn2	Q99ML8	canonical	True	C9B054469B6298731A35DDE3E3C70B4E	secreted	True	secreted	True	23493376
+Ucn3	Q924A4	canonical	True	B2236071DE7DB2482F2802A869D9D09B	secreted	True	secreted	True	17360501
+Unc5a	Q8K1S4	canonical	True	26348F071AE2A62979D839547C2F8755	surface	True	surface	True	28202721
+Unc5b	Q8K1S3	canonical	True	BE5763AE6482BAD76874BA32D907F43D	surface	True	surface	True	19492039;21673655;25374360
+Unc5c	O08747	canonical	True	288AE98F74A22C2B2507FBB531C0B681	surface	True	surface	True	22405201;22685302;28483977
+Unc5d	Q8K1S2	canonical	True	3F0DC6AAE10BB28A0541A478F13BCD47	surface	True	surface	True	21216843;21673655;26235030
+Uts2	Q9QZQ3	canonical	True	0E16FF1F7CFEA321D84E75BEBDF0558B	secreted	True	secreted	True	
+Uts2b	Q765I1	canonical	True	DA8D5FD202E4738EA9284814F89BA521	secreted	True	secreted	True	
+Uts2r	Q8VIH9	canonical	True	45008E32A81A37AC408FDF8EA665B82D	surface	True	surface	True	
+Vdr	P48281	canonical	True	810A838EF8AAACE7294B34A1582B3F75	intracellular	True	intracellular	True	
+Vegfa	Q00731	Q00731-7	True	9885E15D48E43B6C3C32013C699581FE	intracellular+secreted	True	secreted	True	
+Vegfa	Q00731	Q00731-2	False	13F93A920F8AD8885E326DEC61294B4E	secreted	False		False	
+Vegfa	Q00731	Q00731-3	False	971A9E053F0C2AF0511F701B5A70E5F5	secreted	True	secreted	True	
+Vegfa	Q00731	Q00731-1	False	FA4FD49B613FCF41C60C8CB96431B163	surface	False		False	
+Vegfb	P49766	canonical	True	93E2A430139777DAD52AD2779A92FA65	secreted	True	secreted	True	
+Vegfc	P97953	canonical	True	8113DA37A963CA6CD8F9508ED37918F6	secreted	True	secreted	True	
+Vegfd	P97946	canonical	True	496B287FECFCCEDE456EC12210F4441E	secreted	True	secreted	True	
+Vip	P32648	canonical	True	71174EB5E6E470B6742520A8A5495E9F	secreted	True	secreted	True	
+Vipr1	P97751	canonical	True	4C13A265400C3A5679BAD41D935FBC38	surface	True	surface	True	
+Vipr2	P41588	canonical	True	4D31C5F9C2DF1108510BB62656C5D8BE	surface	True	surface	True	
+Vldlr	P98156	canonical	True	161154FF8A45EBA107DD0748DB85ED13	surface	True	surface	True	
+Vsir	Q9D659	canonical	True	FAF7CD8EA05BA421D86E7BEA174CBB0C	surface	True	surface	True	20042595;21768399
+Vtn	P29788	canonical	True	767B507BF9F202BE93644E9D893A2F3A	secreted	True	secreted	True	
+Vwf	Q8CIZ8	canonical	True	9D64ED0F9BC2FEDC85CE6BFEE9591369	secreted	False		False	
+Wif1	Q9WUA1	canonical	True	A99ECEBAF96C86FD20094666CC687555	secreted	True	secreted	True	
+Wnt1	P04426	canonical	True	4129683A4AC9822572DEA8F989F9858E	secreted	True	secreted	True	
+Wnt10a	P70701	canonical	True	34ADA16FD42447E5B32EFB6A08B75AB6	secreted	True	secreted	True	
+Wnt10b	P48614	canonical	True	5FE40D50927ABA32E6C604A09F19312C	secreted	True	secreted	True	
+Wnt11	P48615	canonical	True	3306185CD78640581DF967FD6E231448	secreted	True	secreted	True	
+Wnt16	Q9QYS1	canonical	True	773C054A8FF3E8867ED2E2A7FF058EE0	secreted	True	secreted	True	
+Wnt2	P21552	canonical	True	4EC6F378D6900ACD4193A3A0B33A04D9	secreted	True	secreted	True	
+Wnt2b	O70283	canonical	True	85FFE05DCF4DE0DEFCF5064BFEB8FC0E	secreted	True	secreted	True	
+Wnt3	P17553	canonical	True	6934ED236675F0393DBE4BB7752E150E	secreted	True	secreted	True	
+Wnt3a	P27467	canonical	True	89BE17FCE468614951E11F338B6096B9	secreted	True	secreted	True	17141155;26902720
+Wnt4	P22724	canonical	True	0903D1A56275EE242C127C59164EA6AD	secreted	True	secreted	True	
+Wnt5a	P22725	canonical	True	EF790623127CD493BC4379463774F101	secreted	True	secreted	True	17117926
+Wnt5b	P22726	canonical	True	70D5137CFA8D60ECE0E5F8865EE60C41	secreted	True	secreted	True	
+Wnt6	P22727	canonical	True	5DBB53E9F86AFD4A36E437BE3888412B	secreted	True	secreted	True	
+Wnt7a	P24383	canonical	True	3977FE7919EDF1FA5E5BD4152A7BC61F	secreted	True	secreted	True	20530549
+Wnt7b	P28047	canonical	True	CA253C229996B393CCAB43CAFA6ACCEA	secreted	True	secreted	True	15923619
+Wnt8a	Q64527	canonical	True	E09BA53924F3FEF6B8E84F334822FCC8	secreted	True	secreted	True	
+Wnt8b	Q9WUD6	canonical	True	B84CFB27772D3E98D1DD0A5A85F48478	secreted	False		False	
+Wnt9a	Q8R5M2	canonical	True	9C3925F3EE663CB257796C61F65C719A	secreted	True	secreted	True	
+Wnt9b	O35468	canonical	True	9245C525AF7D82A1ECFCD32AB767F24E	secreted	True	secreted	True	
+Xcl1	P47993	canonical	True	1C1AFF0CBFB199B4FC7404BF3D7AEF3A	secreted	True	secreted	True	
+Xcr1	Q9R0M1	canonical	True	B550D3230DD38C2CF58EBA8B98633150	surface	True	surface	True	
+Znrf3	Q5SSZ7	canonical	True	185F4A3696D61ECD180521994FBAD2F1	surface	True	surface	True	

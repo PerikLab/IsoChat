@@ -1,0 +1,60 @@
+gene	isoform	uniprot_isoform	gold_class	expected	structure_can_tell	mapped	predicted	reason	binding_basis	failed_elements	pmids	agree	agree_weight
+Kdr	sVegfr-2	P35918-2	decoy_soluble	decoy_soluble	True	UniProt isoform not among Ensembl proteins					19668192	False	False
+Fgfr1	Fgfr1-IIIb	P16092-5	competent	competent	True	in DB	competent		interface		1309595	True	True
+Fgfr1	Fgfr1-IIIa (secreted)		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					1309595	False	False
+Fgfr3	Fgfr3-IIIb	Q61851-2	competent	competent	True	UniProt isoform not among Ensembl proteins					7512569	False	False
+Ret	RET9	P35546-2	competent	competent	True	in DB	competent		interface		11562352	True	True
+Ntrk2	TrkB-T1 (gp95-TrkB)	P15209-2	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	domain:IPR001245#1;pirsr_site:ACT_SITE:675;pirsr_site:ACT_SITE:693;active:675-675	8627351;16815329;22209410	True	True
+Ntrk3	TrkC-T1 (TK-, NC2)	Q6VNS1-3	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	domain:IPR001245#1;pirsr_site:ACT_SITE:679;pirsr_site:ACT_SITE:697;active:679-679	9880597;16636148	True	True
+Lepr	Ob-Ra (short form, OBRs)	P48356-2	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	cytoplasmic_tail:1	8692797;9405487	True	True
+Lepr	Ob-Re (soluble leptin receptor)	P48356-5	decoy_soluble	decoy_soluble	True	UniProt isoform not among Ensembl proteins					17620316	False	False
+Il13ra2	sIL-13Ralpha2 (deltaEx10)	O88786-2	decoy_soluble	decoy_soluble	True	UniProt isoform not among Ensembl proteins					17114462	False	False
+Il4r	secreted IL-4R	P16382-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;motif:263-271;motif:707-712;cytoplasmic_tail:1	2805066	True	True
+Epha7	EphA7-T1 (MDK1-T1, truncated)	Q61772-4	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	domain:IPR027936#1;domain:IPR001245#1;domain:IPR001660#1;pirsr_site:ACT_SITE:758;pirsr_site:ACT_SITE:776;active:758-758	11089974	True	True
+Drd2	D2S (short D2 receptor)	P61168-2	competent	competent	True	in DB	competent		domains		11089973	True	True
+Ifnar2	Ifnar-2a (soluble)	O35664-3	soluble_agonist	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;cytoplasmic_tail:1	11154225	True	True
+Flt1	sFlt-1 (soluble VEGFR-1)		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					17051153	False	False
+Flt4	sVEGFR-3 (soluble VEGFR-3)		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					23476047	False	False
+Ghr	GHBP (GH-binding protein, LMW GHR)	P16882-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	domains	transmembrane:1;domain:IPR025871#1	9172786;7835269	True	True
+Adgrg1	GPR56 S4	Q8K209-2	competent	competent	True	UniProt isoform not among Ensembl proteins					32452062	False	False
+Adgrl3	Lphn3 E32(+)	Q80TS3-7	competent	competent	True	UniProt isoform not among Ensembl proteins					38233523	False	False
+Ceacam1	CEACAM1-4S (mmCGM1a)	P31809-2	competent	competent	True	in DB	competent		interface		1633107;23123061	True	True
+Ighm	membrane mu (mu-m)	P01872-2	competent	competent	True	UniProt isoform not among Ensembl proteins					1901381;1545868	False	False
+Il1rap	IL-1RAcPb (AcPb)	Q61730-3	competent	competent	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	domain:IPR000157#1;active:482-482	22159118;22778412	False	False
+Il1rap	soluble IL-1RAcP (sAcP)	Q61730-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;domain:IPR000157#1;active:482-482	15986350;18450470	True	True
+Ptger3	EP3beta	P30557-2	competent	competent	True	UniProt isoform not among Ensembl proteins					8381413;8223569	False	False
+Ptger3	EP3gamma	P30557-3	competent	competent	True	UniProt isoform not among Ensembl proteins					8223569	False	False
+Amhr2	Amhr2-delta2	Q8K592-2	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					23624077	False	False
+Amhr2	Amhr2-delta9/10	Q8K592-3	decoy_membrane	decoy_membrane	True	UniProt isoform not among Ensembl proteins					23624077	False	False
+Nr3c1	GRbeta	P06537-5	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					20660300	False	False
+Ngfr	s-p75NTR	Q9Z0W1-2	loss_of_function	no_signal	True	no UniProt isoform accession					11559852	False	False
+Rorc	RORgammat	P51450-2	competent	competent	True	UniProt isoform not among Ensembl proteins					14691482;16990136	False	False
+Csf2ra	GMRalpha delta223-247	Q00941-2	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					17694571	False	False
+Csf2ra	GMRalpha truncated	Q00941-3	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					17694571	False	False
+Acvr2b	ActR-IIB4 (Acvr2b-4)	P27040-4	competent	competent	True	in DB	competent		interface		16991118	True	True
+Alcam	ALCAM Delta13aa stalk isoform (exon13-skipped, shedding-susceptible variant)		competent	competent	True	no UniProt isoform accession					32580944	False	False
+Epor	DA-EpoR (N-terminally truncated EpoR isoform, alternative transcription start site)		loss_of_function	no_signal	True	no UniProt isoform accession					27488413	False	False
+Epor	EPOR-S (soluble form)	P14753-2	decoy_soluble	decoy_soluble	True	UniProt isoform not among Ensembl proteins					2175360;12859190	False	False
+Ctla4	soluble CTLA-4 (sCTLA-4, TM-exon skip)	Q5SSM0 (TrEMBL	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;cytoplasmic_tail:1	21602513	True	True
+Fgfr2	"FGFR2-IIIc (Ig domain III alternative half, ""Short"")"	P21803-2	competent	competent	True	UniProt isoform not among Ensembl proteins					8576175	False	False
+Fshr	Exon-lacking mFSHR splice variants (delta-exon2; delta-exon2+5; delta-exon5+6; delta-exon2+5+6)		loss_of_function	no_signal	True	no UniProt isoform accession					10330114	False	False
+Nrp1	sNrp1 (soluble Neuropilin-1, intron-10 read-through isoform)	A0ACP0BGM0 (unreviewed TrEMBL/UniParc UPI00001F6D50	decoy_soluble	decoy_soluble	True	no UniProt isoform accession					24977735	False	False
+Prlr	PRL-R1 (short-form prolactin receptor, PRLR-S)	Q08501-2	competent	competent	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	cytoplasmic_tail:1	2725531;19703295	False	False
+Thra	TRalpha2 (c-erbA-alpha2)	P63058-1	loss_of_function	no_signal	True	in DB	competent		domains		2537467;12475367	False	False
+Vldlr	VLDLR-III (lacks third complement-type/LDLRA repeat in the ligand-binding domain)		competent	competent	True	no UniProt isoform accession					19393635	False	False
+Calcr	insert-positive calcitonin receptor (16-aa insert in first intracellular loop) - ortholog-based call		competent	competent	True	no UniProt isoform accession					7476993	False	False
+Flt3l	Flt3l intron-retention isoform (5H)	P49772-2	membrane_only	competent	True	in DB	competent		interface		7824267	True	True
+Ccl27a	PESKY (nuclear CCL27)	Q9Z1X0-2	trap_intracellular	trap_intracellular	True	no UniProt isoform accession					10559234;12133963	False	False
+Lif	LIF-M (matrix-associated LIF)		competent	competent	True	no UniProt isoform accession					2119255	False	False
+Lif	LIF-T (truncated intracellular LIF)		trap_intracellular	trap_intracellular	True	no UniProt isoform accession					10202003;10749936	False	False
+Il1rn	icIL-1Ra (type 1)	P25085-2	trap_intracellular	trap_intracellular	True	in DB	trap_intracellular	signal peptide lost: retained	interface	signal_peptide:1	9550387;11346884	True	True
+Cxcl12	Sdf-1gamma nucleolar form		trap_intracellular	trap_intracellular	True	no UniProt isoform accession					19859557	False	False
+Tnfsf11	RANKL3	O35235-3	trap_intracellular	trap_intracellular	True	UniProt isoform not among Ensembl proteins					13679377	False	False
+Galp	alarin	Q810H5-2	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					17535903	False	False
+Mmp2	NTT-MMP-2 (65 kDa)	P33434-2	trap_intracellular	trap_intracellular	True	UniProt isoform not among Ensembl proteins					22509276	False	False
+Il24	FISP-sp	Q925S4-2	loss_of_function	no_signal	True	in DB	no_signal	ligand core lost (interface)	interface	interface:partner	18708357	True	True
+Lgals9	galectin-9 D5 (short)	O08573-2	competent	competent	True	in DB	competent		domains		23242525	True	True
+Slc6a9	GlyT-1A	P28571-1	competent	competent	True	in DB	competent				1618338	True	True
+Angpt2	ANGPT2443 and its proteolytic fragment ANGPT2-DAP		ligand_antagonist	competent	False	no UniProt isoform accession					33037065	False	False
+Btla	sBTLA (alternative 3' splice site before exon 4; premature stop codon; exons 1-3 translated)		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					30134817;19923459	False	False
+Icam1	isoform 2 (alternative N-terminal exon; non-surface-expressing MALA-2/ICAM-1 clone)	P13597-2	trap_intracellular	trap_intracellular	True	UniProt isoform not among Ensembl proteins					2573511	False	False

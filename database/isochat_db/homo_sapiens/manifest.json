@@ -1,0 +1,293 @@
+{
+  "isochat": "0.1.0.dev0",
+  "species": "homo_sapiens",
+  "releases": [
+    "Human_GRCh38_e98",
+    "Human_GRCh38_e99",
+    "Human_GRCh38_e100",
+    "Human_GRCh38_e101",
+    "Human_GRCh38_e102",
+    "Human_GRCh38_e103",
+    "Human_GRCh38_e104",
+    "Human_GRCh38_e105",
+    "Human_GRCh38_e106",
+    "Human_GRCh38_e107",
+    "Human_GRCh38_e108",
+    "Human_GRCh38_e109",
+    "Human_GRCh38_e110",
+    "Human_GRCh38_e111",
+    "Human_GRCh38_e112",
+    "Human_GRCh38_e113",
+    "Human_GRCh38_e114",
+    "Human_GRCh38_e115",
+    "Human_GRCh38_e116"
+  ],
+  "release": [
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "assembly": [
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38",
+    "GRCh38"
+  ],
+  "gencode": [
+    "GENCODE 32",
+    "GENCODE 33",
+    "GENCODE 34",
+    "GENCODE 35",
+    "GENCODE 36",
+    "GENCODE 37",
+    "GENCODE 38",
+    "GENCODE 39",
+    "GENCODE 40",
+    "GENCODE 41",
+    "GENCODE 42",
+    "GENCODE 43",
+    "GENCODE 44",
+    "GENCODE 45",
+    "GENCODE 46",
+    "GENCODE 47",
+    "GENCODE 48",
+    "GENCODE 49",
+    "GENCODE 50"
+  ],
+  "per_release": {
+    "Human_GRCh38_e98": {
+      "release": 98,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 32",
+      "n_transcripts": 227368,
+      "n_cellchat_transcripts": 9440,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5610
+    },
+    "Human_GRCh38_e99": {
+      "release": 99,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 33",
+      "n_transcripts": 227818,
+      "n_cellchat_transcripts": 9452,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5618
+    },
+    "Human_GRCh38_e100": {
+      "release": 100,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 34",
+      "n_transcripts": 227954,
+      "n_cellchat_transcripts": 9468,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5619
+    },
+    "Human_GRCh38_e101": {
+      "release": 101,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 35",
+      "n_transcripts": 229487,
+      "n_cellchat_transcripts": 9491,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5627
+    },
+    "Human_GRCh38_e102": {
+      "release": 102,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 36",
+      "n_transcripts": 232024,
+      "n_cellchat_transcripts": 9578,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5665
+    },
+    "Human_GRCh38_e103": {
+      "release": 103,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 37",
+      "n_transcripts": 234393,
+      "n_cellchat_transcripts": 9807,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5744
+    },
+    "Human_GRCh38_e104": {
+      "release": 104,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 38",
+      "n_transcripts": 236920,
+      "n_cellchat_transcripts": 10006,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5789
+    },
+    "Human_GRCh38_e105": {
+      "release": 105,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 39",
+      "n_transcripts": 244825,
+      "n_cellchat_transcripts": 10124,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5793
+    },
+    "Human_GRCh38_e106": {
+      "release": 106,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 40",
+      "n_transcripts": 246511,
+      "n_cellchat_transcripts": 10289,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5867
+    },
+    "Human_GRCh38_e107": {
+      "release": 107,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 41",
+      "n_transcripts": 251121,
+      "n_cellchat_transcripts": 10444,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5939
+    },
+    "Human_GRCh38_e108": {
+      "release": 108,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 42",
+      "n_transcripts": 252301,
+      "n_cellchat_transcripts": 10495,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5974
+    },
+    "Human_GRCh38_e109": {
+      "release": 109,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 43",
+      "n_transcripts": 252798,
+      "n_cellchat_transcripts": 10536,
+      "n_cellchat_genes": 1442,
+      "n_cellchat_proteins": 5981
+    },
+    "Human_GRCh38_e110": {
+      "release": 110,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 44",
+      "n_transcripts": 252894,
+      "n_cellchat_transcripts": 10555,
+      "n_cellchat_genes": 1448,
+      "n_cellchat_proteins": 5957
+    },
+    "Human_GRCh38_e111": {
+      "release": 111,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 45",
+      "n_transcripts": 252989,
+      "n_cellchat_transcripts": 10557,
+      "n_cellchat_genes": 1450,
+      "n_cellchat_proteins": 5958
+    },
+    "Human_GRCh38_e112": {
+      "release": 112,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 46",
+      "n_transcripts": 254129,
+      "n_cellchat_transcripts": 10685,
+      "n_cellchat_genes": 1450,
+      "n_cellchat_proteins": 6057
+    },
+    "Human_GRCh38_e113": {
+      "release": 113,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 47",
+      "n_transcripts": 387944,
+      "n_cellchat_transcripts": 10712,
+      "n_cellchat_genes": 1450,
+      "n_cellchat_proteins": 6069
+    },
+    "Human_GRCh38_e114": {
+      "release": 114,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 48",
+      "n_transcripts": 387954,
+      "n_cellchat_transcripts": 10716,
+      "n_cellchat_genes": 1450,
+      "n_cellchat_proteins": 6073
+    },
+    "Human_GRCh38_e115": {
+      "release": 115,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 49",
+      "n_transcripts": 509650,
+      "n_cellchat_transcripts": 17620,
+      "n_cellchat_genes": 1450,
+      "n_cellchat_proteins": 9513
+    },
+    "Human_GRCh38_e116": {
+      "release": 116,
+      "assembly": "GRCh38",
+      "gencode": "GENCODE 50",
+      "n_transcripts": 646577,
+      "n_cellchat_transcripts": 23648,
+      "n_cellchat_genes": 1450,
+      "n_cellchat_proteins": 12899
+    }
+  },
+  "n_records": 1046958,
+  "n_rows_one_table_per_release": 5555657,
+  "n_cellchat_records": 39177,
+  "n_cellchat_genes": 1451,
+  "n_proteins": 13539,
+  "evidence": {
+    "matches_api": 13537,
+    "interproscan": 2
+  },
+  "reference_choice": {
+    "uniprot_canonical": 1425,
+    "ensembl_canonical": 19,
+    "": 6,
+    "uniprot_canonical+sp": 1
+  },
+  "modes": {
+    "membrane": 717,
+    "secreted": 372,
+    "membrane_and_soluble": 118,
+    "small_molecule": 106,
+    "ecm": 51,
+    "membrane_gpi": 35,
+    "intracellular": 27,
+    "secreted_unconventional": 22,
+    "unknown": 3
+  },
+  "needs_literature": 31,
+  "min_domain_coverage": 0.8,
+  "classes": "pending (isochat.rules)",
+  "cellchatdb": "CellChat 2.2.0",
+  "interpro": "110.0",
+  "date": "2026-11-13 00:12:55"
+}

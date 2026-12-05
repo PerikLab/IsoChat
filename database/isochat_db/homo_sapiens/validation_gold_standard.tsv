@@ -1,0 +1,147 @@
+gene	isoform	uniprot_isoform	gold_class	expected	structure_can_tell	mapped	predicted	reason	binding_basis	failed_elements	pmids	agree	agree_weight
+FLT1	sFlt1 (sVEGFR-1, i13)	P17948-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;domain:IPR041348#1;domain:IPR001245#1;pirsr_site:ACT_SITE:1022;active:1022-1022	8248162	True	True
+FLT1	sFlt1-14 (sVEGFR1-e15a)	P17948-3	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;domain:IPR041348#1;domain:IPR001245#1;pirsr_site:ACT_SITE:1022;active:1022-1022	18515749	True	True
+FLT1	VEGFR1-541	P17948-4	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;domain:IPR041348#1;domain:IPR001245#1;pirsr_site:ACT_SITE:1022;active:1022-1022	18593464	True	True
+FLT1	i21VEGFR-1 (intracellular VEGFR-1, i21)	P17948-7	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					20512933	False	False
+KDR	VEGFR2-712	P35968-3	decoy_soluble	decoy_soluble	True	UniProt isoform not among Ensembl proteins					18593464	False	False
+FLT4	VEGFR3-765 (sVegfr3)	P35916-3	decoy_soluble	decoy_soluble	True	UniProt isoform not among Ensembl proteins					18593464	False	False
+NRP1	sNRP1 (s12NRP1)	O14786-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;cytoplasmic_tail:1	10688880	True	True
+NRP1	sIIINRP1		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					15203206	False	False
+NRP1	sIVNRP1		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					15203206	False	False
+MET	Met-877		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					18593464	False	False
+ERBB2	herstatin		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					10485918	False	False
+ERBB3	p85-sErbB3		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					11389077;9681822	False	False
+ERBB4	ErbB4 JM-b (JM-b CYT-1)	Q15303-2	competent	competent	True	UniProt isoform not among Ensembl proteins					9334263	False	False
+ERBB4	ErbB4 CYT-2 (JM-a CYT-2)	Q15303-3	competent	competent	True	in DB	competent		interface		10353604	True	True
+FGFR1	FGFR1-beta (2-Ig, H2)	P11362-3	competent	competent	True	in DB	competent		interface		2167437	True	True
+FGFR3	FGFR3-deltaTM	P22607-3	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;domain:PF21165#1	11703096	True	True
+NTRK1	TrkAIII	P04629-4	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					15488758	False	False
+INSR	IR-A (HIR-A, short)	P06213-2	competent	competent	True	in DB	competent		interface		10207053	True	True
+PRLR	SF1b (S1b)	P16471-6	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	cytoplasmic_tail:1	11518703;12580759	True	True
+PRLR	SF1a (S1a)	P16471-4	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	cytoplasmic_tail:1	11518703;12580759	True	True
+PRLR	intermediate PRLR	P16471-5	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	cytoplasmic_tail:1	10585417;33772010	True	True
+PRLR	deltaS1 PRLR	P16471-2	competent	competent	True	in DB	competent		interface		12351696	True	True
+PRLR	delta7/11 (secreted PRL-binding protein)	P16471-7	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;motif:267-275;cytoplasmic_tail:1	12580759	True	True
+EPOR	EPOR-T (truncated)	P19235-3	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	pirsr_site:SITE:368;pirsr_site:SITE:426;pirsr_site:SITE:454;pirsr_site:SITE:456;pirsr_site:SITE:485;motif:452-457;cytoplasmic_tail:1	1324524;8160019;8573132	True	True
+IL5RA	soluble IL5Ralpha (S1)	Q01344-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;motif:371-379;cytoplasmic_tail:1	1833065;1495999	True	True
+IL6ST	gp130-RAPS (soluble gp130)	P40189-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;motif:651-659;cytoplasmic_tail:1	10880057	True	True
+IL1RAP	sIL-1RAcP (soluble IL-1RAcP)	Q9NPH3-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;domain:IPR000157#1;active:482-482	12530978;10799889	True	True
+IL1RAP	AcPb (IL-1RAcPb, CNS isoform)	Q9NPH3-5	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	domain:IPR000157#1;active:482-482	19481478	True	True
+IL7R	soluble IL7Ralpha (exon 6-skipped, sCD127)		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					17660817;20304824;23610432	False	False
+IL3RA	IL-3Ralpha SP2	P26951-2	competent	competent	True	in DB	competent		interface		19109256	True	True
+IL23R	IL-23R delta9 (soluble)		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					21076058	False	False
+OSMR	sOSMR (soluble OSMR)	Q99650-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;motif:770-778;cytoplasmic_tail:1	17028186	True	True
+FAS	FasTMDel (soluble Fas, exon 6-skipped)	P25445-6	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1	7510905;7533181;8648105	True	True
+FAS	FasDel2 (soluble Fas variant D)	P25445-2	loss_of_function	no_signal	True	in DB	no_signal	binding lost (interface)	interface	transmembrane:1;domain:IPR000488#1;interface:partner	7533181;8648105;10608899	True	True
+FAS	FasDel3 (soluble Fas variant E)	P25445-3	loss_of_function	no_signal	True	in DB	no_signal	binding lost (interface)	interface	transmembrane:1;domain:IPR000488#1;interface:partner	7533181;8648105	True	True
+FAS	FasExo8Del	P25445-7	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	domain:IPR000488#1	8598453	True	True
+TNFRSF1A	delta6-TNFR1 (soluble TNFR1)	P19438-4	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;domain:IPR000488#1	22801493	True	True
+TNFRSF1B	DS-TNFR2 (delta7,8)	P20333-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;cytoplasmic_tail:1	14688072	True	True
+CTLA4	sCTLA-4 (exon 3-skipped)	P16410-5	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;cytoplasmic_tail:1	10831323;23400950	True	True
+PDCD1	sPD-1 (PD-1deltaex3)		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					17142787	False	False
+TNFRSF11A	RANK-c (delta7,8,9)	Q9Y6Q6-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;cytoplasmic_tail:1	22824341	True	True
+TNFRSF11A	RANK-e5a	Q9Y6Q6-6	competent	competent	True	in DB	competent		interface		23664977	True	True
+TGFBR2	TbetaRII-B (TGFBR2 isoform B)	P37173-2	competent	competent	True	in DB	competent		interface		11157754	True	True
+TGFBR2	TbetaRII-SE (soluble endogenous)	P37173-3	decoy_soluble	decoy_soluble	True	UniProt isoform not among Ensembl proteins					34568316	False	False
+DRD3	D3nf		decoy_membrane	decoy_membrane	True	no UniProt isoform accession					11039730	False	False
+IL31RA	GPL short isoform (GPL560)	Q8NI17-9	decoy_membrane	decoy_membrane	True	UniProt isoform not among Ensembl proteins					15627637	False	False
+ACVR1B	ALK4 kinase-truncated variant (ALK4-2 / SKR2-2)	P36896-2	decoy_membrane	decoy_membrane	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	domain:IPR000719#1	11117535;8058741	True	True
+CRHR1	CRH-R1d	P34998-4	loss_of_function	no_signal	True	in DB	no_signal	core / binding / membrane helices lost	interface	transmembrane:7	10598591;18772229;19006179;20083850	True	True
+CRHR1	CRF-R3 (40-aa N-terminal deletion variant)	P34998-3	loss_of_function	no_signal	True	in DB	no_signal	core / binding / membrane helices lost	interface	interface:partner	7811272	True	True
+PTPRC	CD45RO	P08575-4	competent	competent	True	in DB	competent		domains		12134145	True	True
+ESR2	ERbeta-cx (ERbeta2)	Q92731-2	loss_of_function	no_signal	True	in DB	no_signal	core / binding / membrane helices lost		domain:IPR000536#1	9671811	True	True
+IL15RA	Delta2-IL-15Ralpha (delta2E1E7)	Q13261-6	loss_of_function	no_signal	True	in DB	no_signal	binding lost (interface)	interface	interface:partner	10480910	True	True
+IL15RA	Delta2-IL-15Ralpha (delta2E1E7')	Q13261-7	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					10480910	False	False
+IL15RA	Delta2Delta3-IL-15Ralpha (E7)	Q13261-8	loss_of_function	no_signal	True	in DB	no_signal	binding lost (interface)	interface	interface:partner	10480910	True	True
+IL15RA	Delta2Delta3-IL-15Ralpha (E7')	Q13261-9	loss_of_function	no_signal	True	in DB	no_signal	binding lost (interface)	interface	interface:partner;cytoplasmic_tail:1	10480910	True	True
+OPRM1	SV1 (hMOR intron-1-retaining variant 1)	P35372-16	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					16580639	False	False
+OPRM1	SV2 (hMOR intron-1-retaining variant 2)	P35372-17	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					16580639	False	False
+OPRM1	MOR-1K (MOR-1G1, 6TM)	P35372-12	loss_of_function	no_signal	True	in DB	no_signal	core / binding / membrane helices lost	interface	transmembrane:1;domain:IPR000276#1;interface:partner	20525224	True	True
+IL17RD	hSef-b (Sef isoform b)	Q8NFM7-4	trap_intracellular	trap_intracellular	True	UniProt isoform not among Ensembl proteins					14742870	False	False
+CNR1	hCB1a	P21554-2	competent	competent	True	UniProt isoform not among Ensembl proteins					15620723;18761332;22014238	False	False
+CNR1	hCB1b	P21554-3	competent	competent	True	in DB	competent		domains		15620723;18761332;22014238	True	True
+ESR1	ERalpha46 (hERalpha46, ER46)	P03372-3	competent	competent	True	UniProt isoform not among Ensembl proteins					10970861;21937726	False	False
+NR1H4	FXRalpha2(-)	Q96RI1-4	competent	competent	True	in DB	no_signal	core / binding / membrane helices lost	domains	domain:IPR001628#1	23928191	False	False
+NR1H4	FXRalpha1(+)	Q96RI1-1	competent	competent	True	in DB	competent		domains		23928191	True	True
+NR1H4	FXRalpha1(-)	Q96RI1-2	competent	competent	True	in DB	no_signal	core / binding / membrane helices lost	domains	domain:IPR001628#1	23928191	False	False
+NR3C1	GR-Delta313-338	P04150-10	competent	competent	True	in DB	competent		domains		20484466	True	True
+NR3C1	GR-beta	P04150-2	loss_of_function	no_signal	True	in DB	competent		domains		7769088;8621628;20484466	False	False
+AR	AR3 (AR-V7)	P10275-3	loss_of_function	no_signal	True	in DB	no_signal	core / binding / membrane helices lost	domains	domain:IPR000536#1;binding:706-706;binding:753-753;binding:878-878	19244107;25008967	True	True
+AR	AR4	P10275-4	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					19244107	False	False
+BSG	Basigin-2 (CD147, HAb18G)	P35613-2	competent	competent	True	in DB	competent		interface		15688292;11353871	True	True
+PECAM1	Delta15 PECAM-1	P16284-6	competent	competent	True	in DB	competent		interface		18388311	True	True
+CD40	CD40-6 (exon 6 skipped)	P25942-2	decoy_soluble	decoy_soluble	True	in DB	decoy_soluble	membrane anchor lost, signal peptide and binding kept	interface	transmembrane:1;cytoplasmic_tail:1	18849075	True	True
+CD40	CD40-5 (exon 5 skipped)		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					18849075	False	False
+CD40	CD40-5+6 (exons 5 and 6 skipped)		loss_of_function	no_signal	True	no UniProt isoform accession					18849075	False	False
+GHRHR	truncated GHRHR (intron 11 retention)		loss_of_function	no_signal	True	no UniProt isoform accession					16423869	False	False
+TNFRSF25	truncated soluble DR3 (intron 5 retention)		decoy_soluble	decoy_soluble	True	no UniProt isoform accession					29180447	False	False
+ADGRL1	ADGRL1 SSB+ (SSB-containing LPHN1)		competent	competent	True	no UniProt isoform accession					31339586	False	False
+ADGRL2	ADGRL2 v4 (NCBI transcript variant 4, short C-tail)		competent	competent	True	no UniProt isoform accession					41794036	False	False
+ADGRL3	ADGRL3/LPHN3 pancreatic islet-specific splice variant(s) (Gi-coupled)		competent	competent	True	no UniProt isoform accession					30726739	False	False
+ADORA1	ADORA1-VAR (delta-exon3, N-terminally truncated, dominant-negative)		loss_of_function	no_signal	True	no UniProt isoform accession					24264405	False	False
+CCR7	CCR7B (splice variant V2)		loss_of_function	no_signal	True	no UniProt isoform accession					42550812	False	False
+EDNRA	ET-AR Delta-3,4 (truncated endothelin receptor A, exons 3+4 skipped)	P25101-4	loss_of_function	no_signal	True	in DB	no_signal	core / binding / membrane helices lost	interface	transmembrane:3;transmembrane:4;domain:IPR000276#1;interface:partner	9820169	True	True
+EPHA7	sEphA7 (soluble EphA7 ectodomain, isoform EPHA7-S)		loss_of_function	no_signal	True	no UniProt isoform accession					32914261	False	False
+ALK	ALK T1312fs*0 (ALKdel27, kinase-domain exon 27 skip)		loss_of_function	no_signal	True	no UniProt isoform accession					24419423	False	False
+AXL	AXL3		unresolved		True	no UniProt isoform accession					37339584	False	False
+CADM1	SP4 (CADM1 exons 7/8/11)	Q9BY67-1	competent	competent	True	in DB	competent		interface		22438059	True	True
+CADM1	SP1 (CADM1 exons 7/8/9/11)	Q9BY67-4	competent	competent	True	in DB	competent		interface		22438059	True	True
+CEACAM1	CEACAM1-4L / CC1-L (long cytoplasmic domain; isoform 1, canonical)	P13688-1	competent	competent	True	in DB	competent		interface		36719377	True	True
+IL4R	Isoform 2 (soluble IL-4Ralpha, sIL4Ralpha/splice, shuIL-4Ralpha/splice)	P24394-2	decoy_soluble	decoy_soluble	True	UniProt isoform not among Ensembl proteins					10590262;11491529;10219247	False	False
+IL11RA	Isoform HCR2 (soluble IL-11 receptor alpha, sIL11RA)	Q14626-2	soluble_agonist	decoy_soluble	True	in DB	decoy_membrane	signalling module lost, anchor and binding kept	interface	cytoplasmic_tail:1	7670098;26876177	False	True
+VEGFA	VEGF121	P15692-9	competent	competent	True	in DB	competent		interface		9529250;18086921	True	True
+VEGFA	VEGF189	P15692-2	competent	competent	True	in DB	competent		interface		8167412	True	True
+VEGFA	VEGF206	P15692-1	competent	competent	True	in DB	competent		interface		8167412	True	True
+VEGFA	VEGF145	P15692-6	competent	competent	True	UniProt isoform not among Ensembl proteins					9054410	False	False
+VEGFA	VEGF111	P15692-10	competent	competent	True	in DB	competent		interface		18086921	True	True
+VEGFA	VEGF165b	P15692-8	ligand_antagonist	competent	False	in DB	competent		interface		12124351;15520188	True	True
+VEGFA	VEGF121b		ligand_antagonist	competent	False	no UniProt isoform accession					19707198	False	False
+HGF	HGF/NK2	P14210-4	ligand_antagonist	competent	False	UniProt isoform not among Ensembl proteins					1720571	False	False
+HGF	HGF/NK1	P14210-6	ligand_antagonist	competent	False	in DB	competent		interface		8662798	True	True
+HGF	dHGF (delta5 kringle 1)	P14210-3	competent	competent	True	in DB	competent		interface		1280830;8179615;1824873	True	True
+FGF2	FGF2 HMW 24 kDa (CUG-initiated)	P09038-1	trap_intracellular	trap_intracellular	False	UniProt isoform not among Ensembl proteins					1986249;7698988	False	False
+FGF2	FGF2 18 kDa (AUG-initiated, LMW)	P09038-2	competent	competent	False	in DB	competent		interface		1986249;7698988	True	True
+IL1RN	icIL-1Ra type 1	P18510-2	trap_intracellular	trap_intracellular	True	in DB	trap_intracellular	signal peptide lost: retained	interface	signal_peptide:1	1827201	True	True
+IL1RN	icIL-1Ra type 2	P18510-3	trap_intracellular	trap_intracellular	True	in DB	trap_intracellular	signal peptide lost: retained	interface	signal_peptide:1	7629520	True	True
+IL1RN	icIL-1Ra type 3 (Malyak icIL-1RaII, 16 kDa)	P18510-4	trap_intracellular	trap_intracellular	False	in DB	trap_intracellular	signal peptide lost: retained	interface	signal_peptide:1	9712072	True	True
+IL33	spIL-33 (delta exon 3)	O95760-3	competent	competent	True	in DB	competent		interface		21454686	True	True
+IL33	IL-33 delta exon 3,4		competent	competent	True	no UniProt isoform accession					27432971	False	False
+CSF1	CSF-1 short membrane-spanning precursor (256 aa)	P09603-3	membrane_only	competent	True	in DB	competent		interface		2145044	True	True
+TNFSF13	TWE-PRIL (TNFSF12-TNFSF13 readthrough)	O43508-2	membrane_only	competent	True	UniProt isoform not among Ensembl proteins					12411489	False	False
+CXCL12	CXCL12-alpha (SDF-1alpha)	P48061-2	competent	competent	True	in DB	competent		interface		17507482	True	True
+CXCL12	CXCL12-gamma	P48061-3	competent	competent	True	in DB	competent		interface		17507482;18648536	True	True
+CXCL12	CXCL12-delta	P48061-4	competent	competent	True	in DB	competent		interface		17507482	True	True
+CXCL12	CXCL12-epsilon	P48061-5	competent	competent	True	UniProt isoform not among Ensembl proteins					17507482	False	False
+CXCL12	CXCL12-theta (phi)	P48061-6	competent	competent	True	UniProt isoform not among Ensembl proteins					17507482	False	False
+FGF8	FGF-8b	P55075-3	competent	competent	True	in DB	competent		interface		8582274;16384934	True	True
+FGF8	FGF-8a	P55075-2	competent	competent	True	in DB	competent		interface		16384934;8582274	True	True
+GH1	20K-hGH (20 kDa variant)	P01241-2	competent	competent	True	in DB	competent		interface		9406855;9440818	True	True
+GH1	17.5K-hGH (del32-71, exon 3 skipped)	P01241-5	loss_of_function	no_signal	True	in DB	no_signal	ligand core lost (interface)	interface	interface:partner	10698162;12720086;10372722;11707520;12538635;16491012	True	True
+EDA	EDA-A2	Q92838-3	competent	competent	True	in DB	competent		interface		11039935	True	True
+ANGPT2	Ang2-443	O15123-2	ligand_antagonist	competent	False	in DB	competent		interface		10766762	True	True
+ANGPT1	Ang-1 0.9-kb splice isoform		ligand_antagonist	competent	False	no UniProt isoform accession					10706866	False	False
+ANGPT1	Ang-1 1.3-kb splice isoform		loss_of_function	no_signal	True	no UniProt isoform accession					10706866	False	False
+CCL23	CKbeta8-1 (CCL23 long form)	P55773-2	competent	competent	True	in DB	competent		interface		9558365	True	True
+CLEC2D	CLEC2D isoform 2	Q9UHP7-3	loss_of_function	no_signal	True	in DB	no_signal	ligand core lost (interface)	interface	interface:partner	20843815	True	True
+CLEC2D	CLEC2D isoform 4	Q9UHP7-5	loss_of_function	no_signal	True	in DB	no_signal	ligand core lost (interface)	interface	interface:partner	20843815	True	True
+TNFSF14	LIGHT deltaTM	O43557-2	trap_intracellular	trap_intracellular	True	in DB	trap_intracellular	signal anchor (type II TM) lost: no entry into the ER	interface	transmembrane:1	11673523	True	True
+CD86	CD86deltaTM (soluble CD86)	P42081-4	secreted_only	competent	True	in DB	competent	membrane anchor lost: secreted soluble form of the ligand	interface	transmembrane:1	11021528	True	True
+RAET1E	RAET1E2 (soluble ULBP4)	Q8TD07-4	ligand_antagonist	competent	False	in DB	decoy_soluble	membrane anchor lost: soluble form curated as decoy / inactive	interface	transmembrane:1	17470428	False	False
+GDNF	beta-pro-GDNF (GDNF delta78)	P39905-2	competent	competent	True	in DB	competent		interface		20739562	True	True
+AGRN	Agrin y0z0 (non-neural agrin)	O00468-6	competent	competent	True	in DB	competent		domains		26290588	True	True
+GALP	Alarin	Q9UBC7-2	loss_of_function	no_signal	True	in DB	no_signal	ligand core lost (domains)	domains	domain:IPR008174#1	17535903;20880399	True	True
+HLA-G	HLA-G5 (soluble HLA-G1)	P17693-5	secreted_only	competent	True	UniProt isoform not among Ensembl proteins					16366734	False	False
+HLA-G	HLA-G2	P17693-2	competent	competent	True	in DB	competent		interface		11290782	True	True
+HLA-G	HLA-G3	P17693-3	competent	competent	True	in DB	no_signal	ligand core lost (interface)	interface	interface:partner	11290782	False	False
+HLA-G	HLA-G4	P17693-4	competent	competent	True	UniProt isoform not among Ensembl proteins					11290782	False	False
+RAET1G	RAET1G2	Q6H3X3-2	secreted_only	competent	True	in DB	decoy_soluble	membrane anchor lost: soluble form curated as decoy / inactive	interface	transmembrane:1;gpi_anchor:1	19223974	False	False
+RAET1G	RAET1G3	Q6H3X3-3	secreted_only	competent	True	UniProt isoform not among Ensembl proteins					18544572	False	False
+TENM2	Lasso	Q9NT68-2	competent	competent	True	UniProt isoform not among Ensembl proteins					21724987	False	False
+GAD1	GAD25	Q99259-3	loss_of_function	no_signal	True	in DB	no_signal	catalytic core lost		domain:IPR002129#1;pirsr_site:MOD_RES:405;binding:567-567	10671565	True	True
+SLC18A1	VMAT1delta15	P54219-2	loss_of_function	no_signal	True	in DB	competent			transmembrane:12	16326835	False	False
+SLC29A2	hENT2A	Q14542-3	loss_of_function	no_signal	True	in DB	competent			transmembrane:7;transmembrane:8;transmembrane:9;transmembrane:10;transmembrane:11;domain:IPR002259#1	12527552	False	False
+SLC6A9	GlyT-1b	P48067-3	competent	competent	True	in DB	competent				8183239	True	True
+CD200	CD200tr		ligand_antagonist	competent	False	no UniProt isoform accession					18946351	False	False
+CD6	CD6delta-d3 (CD6Δd3)	P30203-7	loss_of_function	no_signal	True	UniProt isoform not among Ensembl proteins					17371992;31162836	False	False
+COL2A1	Type IIA procollagen (exon 2 retained; cysteine-rich N-propeptide domain)	P02458-2	competent	competent	True	no UniProt isoform accession					10085302	False	False
+CD46	CD46 CYT-2 (23-aa cytoplasmic tail, exon 13 included)		competent	competent	True	no UniProt isoform accession					10657632	False	False

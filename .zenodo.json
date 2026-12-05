@@ -1,6 +1,6 @@
 {
   "title": "IsoChat: isoform-resolved cell-cell communication analysis for CellChat",
-  "description": "IsoChat (R package with the human and mouse IsoChat databases for CellChatDB genes, Ensembl releases 98-116), the Python package that builds the databases, tutorials for single-cell and spatial data, and the notebooks of the manuscript \"IsoChat enables isoform-resolved analysis of cell-cell communication in single-cell and spatial transcriptomics\".",
+  "description": "IsoChat (R package with the human and mouse IsoChat databases for CellChatDB genes, Ensembl releases 98-116), the complete database matrices M0-M4 with their validation tables, the Python package that builds the databases, tutorials for single-cell and spatial data, and the notebooks of the manuscript \"IsoChat enables isoform-resolved analysis of cell-cell communication in single-cell and spatial transcriptomics\".",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
